@@ -16,6 +16,18 @@ oferecida a outros profissionais como serviço (SaaS).
 | 6 | Extras: painel com funil e taxas de visualização/resposta, lembretes automáticos de **follow-up**, pontuação ATS com palavras-chave ausentes, 3 modelos visuais (PDF e Word), multiusuário com isolamento de dados, senhas SMTP/IMAP criptografadas, exportação e exclusão de dados (**LGPD**). | — |
 | 7 | **Base para monetização**: planos (Gratuito / Profissional / Premium) com limites mensais de envios e gerações com IA já aplicados. | `Planos` |
 
+## Publicar para testar (Render, gratuito)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/renanlopes788-debug/claudecode)
+
+1. Clique no botão acima e entre no Render com sua conta do GitHub (autorize o acesso ao repositório).
+2. Em `ANTHROPIC_API_KEY`, cole sua chave (opcional — sem ela o sistema roda no modo offline).
+3. Clique em **Apply**. Em alguns minutos o endereço fica disponível, no formato `https://curriculopro-xxxx.onrender.com`.
+
+Limitações do plano gratuito: o serviço "dorme" após 15 min sem acesso (o primeiro acesso depois disso
+leva ~1 min) e o disco é temporário — contas e currículos são apagados a cada nova publicação ou reinício.
+Serve para testar; para uso real, adicione um banco PostgreSQL (`DATABASE_URL`) e um disco persistente.
+
 ## Como rodar
 
 ```bash

@@ -1,0 +1,15 @@
+# Blueprint do Render: publica o sistema com um clique (ver README → "Publicar para testar").
+services:
+  - type: web
+    name: curriculopro
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /login
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false

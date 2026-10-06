@@ -1,6 +1,7 @@
 from functools import lru_cache
 from pathlib import Path
 
+from pydantic import AliasChoices, Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
@@ -9,7 +10,10 @@ class Settings(BaseSettings):
 
     app_name: str = "CurrículoPro"
     secret_key: str = "dev-secret-change-me"
-    public_base_url: str = "http://localhost:8000"
+    # No Render, RENDER_EXTERNAL_URL é preenchida automaticamente com o endereço público.
+    public_base_url: str = Field(
+        "http://localhost:8000", validation_alias=AliasChoices("PUBLIC_BASE_URL", "RENDER_EXTERNAL_URL")
+    )
     database_url: str = "sqlite:///./data/app.db"
     storage_dir: Path = Path("./data/files")
 
