@@ -1,0 +1,45 @@
+{% extends "base.html" %}{% block title %}Candidatura{% endblock %}
+{% block content %}
+<div class="row spread">
+  <div><h1>{{ app.position_title or 'Candidatura' }} — {{ app.company or app.to_email }}</h1>
+    <p><span class="badge {{ app.status }}">{{ STATUSES[app.status] }}</span> <span class="muted small">para {{ app.to_email }}</span></p></div>
+  <div class="row">
+    {% if app.status in ['draft', 'failed', 'scheduled'] %}<form method="post" action="/applications/{{ app.id }}/send"><button class="primary">Enviar agora</button></form>{% endif %}
+    <form method="post" action="/applications/{{ app.id }}/delete" onsubmit="return confirm('Remover?')"><button class="danger">Remover</button></form>
+  </div>
+</div>
+{% if app.error %}<div class="flash error">{{ app.error }}</div>{% endif %}
+<div class="grid grid-4">
+  <div class="card stat"><div class="value small">{{ app.sent_at | dt }}</div><div class="label">Enviado</div></div>
+  <div class="card stat"><div class="value small">{{ app.opened_at | dt }}</div><div class="label">E-mail aberto ({{ app.open_count }}x)</div></div>
+  <div class="card stat"><div class="value small">{{ app.resume_viewed_at | dt }}</div><div class="label">Currículo visto ({{ app.resume_view_count }}x)</div></div>
+  <div class="card stat"><div class="value small">{{ app.replied_at | dt }}</div><div class="label">Resposta</div></div>
+</div>
+<div class="grid grid-2">
+  <div class="card">
+    <h2>Linha do tempo</h2>
+    <ul class="timeline">
+      {% for e in app.events | reverse %}<li><strong>{{ event_labels.get(e.kind, e.kind) }}</strong> <span class="muted small">{{ e.created_at | dt }}</span>{% if e.detail %}<div class="small">{{ e.detail }}</div>{% endif %}</li>{% endfor %}
+    </ul>
+    {% if app.reply_snippet %}<h3 style="margin-top:12px">Resposta da empresa</h3><p class="small">{{ app.reply_snippet }}</p>{% endif %}
+  </div>
+  <div class="card">
+    <h2>Atualizar status</h2>
+    <form class="row" method="post" action="/applications/{{ app.id }}/status">
+      <select name="status" style="flex:1">{% for key, label in STATUSES.items() %}<option value="{{ key }}" {% if key == app.status %}selected{% endif %}>{{ label }}</option>{% endfor %}</select>
+      <button type="submit">Salvar</button>
+    </form>
+    <h2 style="margin-top:16px">Anotação</h2>
+    <form method="post" action="/applications/{{ app.id }}/notes">
+      <textarea name="note" required placeholder="Ex.: entrevista marcada para 12/10 às 14h com a Ana (RH)"></textarea>
+      <p><button type="submit">Adicionar</button></p>
+    </form>
+    {% if app.resume %}<p class="small">Currículo: <a href="/resumes/{{ app.resume.id }}">{{ app.resume.title }}</a></p>{% endif %}
+  </div>
+</div>
+<div class="card">
+  <h2>E-mail</h2>
+  <p><strong>Assunto:</strong> {{ app.subject }}</p>
+  <pre style="white-space:pre-wrap; font-family:inherit">{{ app.body }}</pre>
+</div>
+{% endblock %}

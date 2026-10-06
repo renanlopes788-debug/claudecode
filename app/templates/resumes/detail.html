@@ -1,0 +1,64 @@
+{% extends "base.html" %}{% block title %}{{ resume.title }}{% endblock %}
+{% block content %}
+<div class="row spread">
+  <div><h1>{{ resume.title }}</h1>
+    <p class="muted small">{% if resume.job %}Personalizado para <a href="/jobs/{{ resume.job.id }}">{{ resume.job.title }} – {{ resume.job.company }}</a> · {% endif %}
+    {% if resume.original_filename %}Arquivo original: <a href="/resumes/{{ resume.id }}/original">{{ resume.original_filename }}</a> · {% endif %}Atualizado {{ resume.updated_at | dt }}</p></div>
+  <div class="row">
+    <a class="btn primary" href="/applications/new?resume_id={{ resume.id }}">📧 Enviar</a>
+    <a class="btn" href="/resumes/{{ resume.id }}/pdf" target="_blank">PDF</a>
+    <a class="btn" href="/resumes/{{ resume.id }}/docx">Word</a>
+    <a class="btn" href="/resumes/{{ resume.id }}/edit">✏️ Editar</a>
+  </div>
+</div>
+
+<div class="grid" style="grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr)">
+  <div>{% include "resumes/_preview.html" %}</div>
+  <div>
+    {% if report %}
+    <div class="card">
+      <h3>Compatibilidade ATS: {{ report.score }}%</h3>
+      <div class="progress"><span style="width: {{ report.score }}%"></span></div>
+      {% if report.missing %}<p class="small muted" style="margin-top:8px">Palavras-chave ausentes:</p>
+      <div class="chips">{% for k in report.missing %}<span class="chip miss">{{ k }}</span>{% endfor %}</div>{% endif %}
+    </div>
+    {% endif %}
+    <div class="card">
+      <h3>Modelo visual</h3>
+      <form class="row" method="post" action="/resumes/{{ resume.id }}/template">
+        <select name="template" style="flex:1">{% for key, t in templates_available.items() %}<option value="{{ key }}" {% if key == resume.template %}selected{% endif %}>{{ t.label }}</option>{% endfor %}</select>
+        <button type="submit">Aplicar</button>
+      </form>
+    </div>
+    <div class="card">
+      <h3>➕ Incluir mais informações</h3>
+      <p class="small muted">Acrescenta o que está no seu perfil e falta aqui{% if ai_enabled %}, e aplica suas instruções com IA{% endif %}.</p>
+      <form method="post" action="/resumes/{{ resume.id }}/enrich">
+        {% if ai_enabled %}<textarea name="instructions" placeholder="Ex.: destaque minha experiência com liderança; inclua o curso de Power BI que fiz em 2025"></textarea>{% endif %}
+        <p><button type="submit">Incluir</button></p>
+      </form>
+    </div>
+    <div class="card">
+      <h3>🧹 Padronizar</h3>
+      <p class="small muted">Corrige texto, uniformiza datas e bullets e aplica um modelo profissional.</p>
+      <form method="post" action="/resumes/{{ resume.id }}/standardize">
+        <select name="template">{% for key, t in templates_available.items() %}<option value="{{ key }}" {% if key == resume.template %}selected{% endif %}>{{ t.label }}</option>{% endfor %}</select>
+        <p><button type="submit">Padronizar</button></p>
+      </form>
+    </div>
+    {% if jobs %}
+    <div class="card">
+      <h3>🎯 Adaptar para uma vaga</h3>
+      <form method="post" action="/resumes/{{ resume.id }}/tailor">
+        <select name="job_id">{% for j in jobs %}<option value="{{ j.id }}">{{ j.title }} – {{ j.company }}</option>{% endfor %}</select>
+        <p><button type="submit">Criar versão personalizada</button></p>
+      </form>
+    </div>
+    {% endif %}
+    <div class="card row">
+      <form method="post" action="/resumes/{{ resume.id }}/duplicate"><button type="submit">Duplicar</button></form>
+      <form method="post" action="/resumes/{{ resume.id }}/delete" onsubmit="return confirm('Remover este currículo?')"><button class="danger" type="submit">Remover</button></form>
+    </div>
+  </div>
+</div>
+{% endblock %}

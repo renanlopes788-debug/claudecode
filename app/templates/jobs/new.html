@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% block title %}Nova vaga{% endblock %}
+{% block content %}
+<h1>Cadastrar vaga</h1>
+<form class="card" method="post" action="/jobs">
+  <label>Descrição completa da vaga (cole o anúncio inteiro)</label>
+  <textarea class="tall" name="description" required placeholder="Cargo, responsabilidades, requisitos, e-mail para envio..."></textarea>
+  <p class="muted small">Os campos abaixo são opcionais: o sistema tenta extraí-los automaticamente do texto.</p>
+  <div class="grid grid-2">
+    <div><label>Empresa</label><input type="text" name="company"></div>
+    <div><label>Cargo</label><input type="text" name="title"></div>
+    <div><label>E-mail para envio do currículo</label><input type="email" name="contact_email"></div>
+    <div><label>Link do anúncio</label><input type="url" name="url"></div>
+  </div>
+  <p><button class="primary" type="submit">Analisar vaga</button></p>
+</form>
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}{% block title %}Configurações{% endblock %}
+{% block content %}
+<h1>Configurações e integrações</h1>
+<form method="post" action="/settings">
+  <div class="card">
+    <h2>📧 Envio de e-mails (SMTP)</h2>
+    <p class="muted small">Os currículos saem da sua própria caixa de e-mail. Gmail: smtp.gmail.com, porta 587, com uma <em>senha de app</em> (Conta Google → Segurança → Senhas de app). Outlook: smtp.office365.com, porta 587.</p>
+    <div class="grid grid-2">
+      <div><label>Servidor SMTP</label><input type="text" name="smtp_host" value="{{ s.smtp_host }}" placeholder="smtp.gmail.com"></div>
+      <div><label>Porta</label><input type="number" name="smtp_port" value="{{ s.smtp_port }}"></div>
+      <div><label>Usuário (seu e-mail)</label><input type="text" name="smtp_user" value="{{ s.smtp_user }}"></div>
+      <div><label>Senha / senha de app {% if s.smtp_password_enc %}<span class="muted">(salva — deixe em branco para manter)</span>{% endif %}</label><input type="password" name="smtp_password" autocomplete="new-password"></div>
+      <div><label>Nome do remetente</label><input type="text" name="from_name" value="{{ s.from_name }}"></div>
+      <div><label>Responder para (opcional)</label><input type="email" name="reply_to" value="{{ s.reply_to }}"></div>
+    </div>
+    <label class="check"><input type="checkbox" name="smtp_use_ssl" {% if s.smtp_use_ssl %}checked{% endif %}> Usar SSL direto (porta 465)</label>
+    <label class="check"><input type="checkbox" name="cc_myself" {% if s.cc_myself %}checked{% endif %}> Receber cópia (CC) de cada envio</label>
+    <label>Assinatura padrão</label><textarea name="signature" placeholder="Seu nome&#10;(11) 99999-9999 | linkedin.com/in/voce">{{ s.signature }}</textarea>
+  </div>
+  <div class="card">
+    <h2>📬 Detecção de respostas (IMAP)</h2>
+    <p class="muted small">O sistema verifica periodicamente sua caixa de entrada e marca as candidaturas respondidas. Gmail: imap.gmail.com, porta 993.</p>
+    <div class="grid grid-2">
+      <div><label>Servidor IMAP</label><input type="text" name="imap_host" value="{{ s.imap_host }}" placeholder="imap.gmail.com"></div>
+      <div><label>Porta</label><input type="number" name="imap_port" value="{{ s.imap_port }}"></div>
+      <div><label>Usuário</label><input type="text" name="imap_user" value="{{ s.imap_user }}"></div>
+      <div><label>Senha {% if s.imap_password_enc %}<span class="muted">(salva)</span>{% endif %}</label><input type="password" name="imap_password" autocomplete="new-password"></div>
+    </div>
+    <label class="check"><input type="checkbox" name="imap_same_as_smtp"> Usar a mesma senha do SMTP</label>
+  </div>
+  <div class="card">
+    <h2>🔔 Acompanhamento e notificações</h2>
+    <label class="check"><input type="checkbox" name="tracking_enabled" {% if s.tracking_enabled %}checked{% endif %}> Rastrear abertura do e-mail e visualização do currículo</label>
+    <label>Lembrar de fazer follow-up após (dias sem resposta)</label><input type="number" name="follow_up_days" value="{{ s.follow_up_days }}" min="1" style="max-width:120px">
+    <label class="check"><input type="checkbox" name="notify_email" {% if s.notify_email %}checked{% endif %}> Notificar por e-mail</label>
+    <div class="grid grid-2">
+      <div><label>Telegram — seu chat_id</label><input type="text" name="telegram_chat_id" value="{{ s.telegram_chat_id }}"><p class="muted small">Envie /start ao bot da plataforma e informe o chat_id (ex.: via @userinfobot).</p></div>
+      <div><label>Webhook (Slack, Discord, Zapier, Make, n8n)</label><input type="url" name="webhook_url" value="{{ s.webhook_url }}"></div>
+    </div>
+  </div>
+  <p><button class="primary" type="submit">Salvar configurações</button></p>
+</form>
+<div class="card row">
+  <form method="post" action="/settings/test-email"><button type="submit">Enviar e-mail de teste</button></form>
+  <form method="post" action="/settings/test-notification"><button type="submit">Testar notificações</button></form>
+</div>
+<div class="card">
+  <h2>🔒 Privacidade (LGPD)</h2>
+  <p><a class="btn" href="/account/export">Baixar todos os meus dados (JSON)</a></p>
+  <details><summary style="color:var(--error)">Excluir minha conta e todos os dados</summary>
+    <form method="post" action="/account/delete" onsubmit="return confirm('Esta ação é irreversível. Continuar?')">
+      <label>Confirme sua senha</label><input type="password" name="password" required style="max-width:320px">
+      <p><button class="danger" type="submit">Excluir definitivamente</button></p>
+    </form>
+  </details>
+</div>
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends "base.html" %}{% block title %}Painel{% endblock %}
+{% block content %}
+<div class="row spread"><h1>Olá, {{ user.name.split(' ')[0] }} 👋</h1>
+  <div class="row"><a class="btn" href="/jobs/new">+ Nova vaga</a><a class="btn primary" href="/applications/new">Enviar currículo</a></div></div>
+
+{% if not smtp_ok or completeness < 100 %}
+<div class="card">
+  <h2>Primeiros passos</h2>
+  {% if completeness < 100 %}
+  <p>Perfil {{ completeness }}% completo — <a href="/profile">complete seu perfil</a> para currículos melhores.</p>
+  <div class="progress"><span style="width: {{ completeness }}%"></span></div>
+  <p class="muted small">Faltando: {{ missing | join(', ') }}</p>
+  {% endif %}
+  {% if not smtp_ok %}<p>📧 <a href="/settings">Configure seu e-mail de envio (SMTP)</a> para enviar currículos automaticamente.</p>{% endif %}
+  {% if not ai_enabled %}<p class="muted small">🤖 IA desativada: o sistema está no modo offline. Defina ANTHROPIC_API_KEY para personalização com IA.</p>{% endif %}
+</div>
+{% endif %}
+
+<div class="grid grid-4">
+  <div class="card stat"><div class="value">{{ stats.total_sent }}</div><div class="label">Currículos enviados</div></div>
+  <div class="card stat"><div class="value">{{ stats.open_rate }}%</div><div class="label">Taxa de visualização</div></div>
+  <div class="card stat"><div class="value">{{ stats.reply_rate }}%</div><div class="label">Taxa de resposta</div></div>
+  <div class="card stat"><div class="value">{{ stats.interviews }}</div><div class="label">Entrevistas / propostas</div></div>
+</div>
+
+<div class="grid grid-2">
+  <div class="card">
+    <h2>Funil de candidaturas</h2>
+    <table>
+      {% for key in ['scheduled','sent','opened','replied','interview','offer','rejected','failed'] %}
+      <tr><td><a href="/applications?status={{ key }}"><span class="badge {{ key }}">{{ STATUSES[key] }}</span></a></td><td style="text-align:right">{{ counts[key] }}</td></tr>
+      {% endfor %}
+    </table>
+  </div>
+  <div class="card">
+    <h2>Uso do plano {{ usage.plan.name }}</h2>
+    <p>Envios este mês: <strong>{{ usage.sends }}</strong> / {{ usage.sends_limit if usage.sends_limit is not none else '∞' }}</p>
+    <p>Gerações com IA: <strong>{{ usage.ai }}</strong> / {{ usage.ai_limit if usage.ai_limit is not none else '∞' }}</p>
+    <p>Currículos salvos: <strong>{{ resume_count }}</strong></p>
+    <a href="/plans">Ver planos</a>
+    {% if follow_ups %}
+    <h3 style="margin-top:16px">⏰ Aguardando follow-up</h3>
+    <ul>{% for a in follow_ups %}<li><a href="/applications/{{ a.id }}">{{ a.company or a.to_email }}</a> — enviado em {{ a.sent_at | dt }}</li>{% endfor %}</ul>
+    {% endif %}
+  </div>
+</div>
+
+<div class="card">
+  <h2>Candidaturas recentes</h2>
+  {% if recent %}
+  <div class="table-wrap"><table>
+    <tr><th>Empresa</th><th>Vaga</th><th>Status</th><th>Enviado</th></tr>
+    {% for a in recent %}
+    <tr><td><a href="/applications/{{ a.id }}">{{ a.company or a.to_email }}</a></td><td>{{ a.position_title }}</td>
+      <td><span class="badge {{ a.status }}">{{ STATUSES[a.status] }}</span></td><td>{{ a.sent_at | dt }}</td></tr>
+    {% endfor %}
+  </table></div>
+  {% else %}<p class="muted">Nenhuma candidatura ainda. Cadastre uma vaga e gere seu primeiro currículo personalizado.</p>{% endif %}
+</div>
+{% endblock %}

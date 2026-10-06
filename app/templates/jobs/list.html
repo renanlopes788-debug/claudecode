@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% block title %}Vagas{% endblock %}
+{% block content %}
+<div class="row spread"><h1>Vagas</h1><a class="btn primary" href="/jobs/new">+ Nova vaga</a></div>
+<div class="card">
+{% if jobs %}
+  <div class="table-wrap"><table>
+    <tr><th>Cargo</th><th>Empresa</th><th>Contato</th><th>Cadastrada</th></tr>
+    {% for j in jobs %}
+    <tr><td><a href="/jobs/{{ j.id }}">{{ j.title or 'Sem título' }}</a></td><td>{{ j.company }}</td><td>{{ j.contact_email }}</td><td>{{ j.created_at | dt }}</td></tr>
+    {% endfor %}
+  </table></div>
+{% else %}
+  <p class="muted">Cole a descrição de uma vaga para gerar um currículo sob medida.</p>
+{% endif %}
+</div>
+{% endblock %}

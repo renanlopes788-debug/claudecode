@@ -1,0 +1,19 @@
+<div class="preview">
+  <h2>{{ content.full_name or 'Seu nome' }}</h2>
+  {% if content.headline %}<div>{{ content.headline }}</div>{% endif %}
+  {% set c = content.contact %}
+  <div class="small" style="color:#555">{{ [c.email, c.phone, c.location, c.linkedin, c.github, c.portfolio] | select | join('  |  ') }}</div>
+  {% if content.summary %}<h4>Resumo profissional</h4><p>{{ content.summary }}</p>{% endif %}
+  {% if content.experiences %}<h4>Experiência profissional</h4>
+    {% for e in content.experiences %}
+      <strong>{{ [e.role, e.company] | select | join(' — ') }}</strong>
+      <div class="small" style="color:#666">{{ [e.period, e.location] | select | join('  |  ') }}</div>
+      <ul>{% for b in e.bullets %}<li>{{ b }}</li>{% endfor %}</ul>
+    {% endfor %}{% endif %}
+  {% if content.education %}<h4>Formação acadêmica</h4>
+    {% for e in content.education %}<div><strong>{{ [e.degree, e.institution] | select | join(' — ') }}</strong> <span class="small" style="color:#666">{{ [e.period, e.details] | select | join('  |  ') }}</span></div>{% endfor %}{% endif %}
+  {% if content.skills %}<h4>Competências</h4><p>{{ content.skills | join(' • ') }}</p>{% endif %}
+  {% if content.projects %}<h4>Projetos</h4>{% for p in content.projects %}<div><strong>{{ p.name }}</strong> {{ p.description }} {% if p.url %}<span class="small">{{ p.url }}</span>{% endif %}</div>{% endfor %}{% endif %}
+  {% if content.languages %}<h4>Idiomas</h4><ul>{% for l in content.languages %}<li>{{ l }}</li>{% endfor %}</ul>{% endif %}
+  {% if content.certifications %}<h4>Cursos e certificações</h4><ul>{% for l in content.certifications %}<li>{{ l }}</li>{% endfor %}</ul>{% endif %}
+</div>

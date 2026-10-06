@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% block title %}Novo currículo{% endblock %}
+{% block content %}
+<h1>Novo currículo</h1>
+<div class="grid grid-2">
+  <form class="card" method="post" action="/resumes/upload" enctype="multipart/form-data">
+    <h2>📤 Importar currículo pronto</h2>
+    <p class="muted small">PDF, DOCX ou TXT. Depois você pode editar, incluir informações do perfil, padronizar ou enviar o arquivo original como está.</p>
+    <label>Arquivo</label><input type="file" name="file" accept=".pdf,.docx,.txt" required>
+    <label>Título (opcional)</label><input type="text" name="title" placeholder="Ex.: Currículo 2026">
+    <p><button class="primary" type="submit">Importar</button></p>
+  </form>
+  <form class="card" method="post" action="/resumes/from-profile">
+    <h2>🧩 Gerar a partir do meu perfil</h2>
+    <p class="muted small">Monta um currículo geral com todas as informações cadastradas em "Meu perfil". Para personalizar para uma vaga, use a página da vaga.</p>
+    <label>Modelo visual</label>
+    <select name="template">{% for key, t in templates_available.items() %}<option value="{{ key }}">{{ t.label }}</option>{% endfor %}</select>
+    <p><button class="primary" type="submit">Gerar</button></p>
+  </form>
+</div>
+{% endblock %}

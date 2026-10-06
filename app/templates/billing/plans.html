@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block title %}Planos{% endblock %}
+{% block content %}
+<h1>Planos</h1>
+<p class="muted">Uso este mês: {{ usage.sends }} envios e {{ usage.ai }} gerações com IA.</p>
+<div class="grid grid-3">
+  {% for key, p in plans.items() %}
+  <div class="card plan {{ 'current' if key == usage.plan_key }}">
+    <h2>{{ p.name }}</h2>
+    <p class="price">{% if p.price_brl %}R$ {{ '%.2f' | format(p.price_brl) | replace('.', ',') }}<span class="muted small">/mês</span>{% else %}Grátis{% endif %}</p>
+    <ul>{% for f in p.features %}<li>{{ f }}</li>{% endfor %}</ul>
+    {% if key == usage.plan_key %}<p><strong>Plano atual</strong></p>
+    {% else %}<form method="post" action="/plans/{{ key }}"><button class="primary" type="submit">Escolher</button></form>{% endif %}
+  </div>
+  {% endfor %}
+</div>
+<p class="muted small">Pagamentos ainda não estão ativos: a troca de plano funciona em modo demonstração.</p>
+{% endblock %}

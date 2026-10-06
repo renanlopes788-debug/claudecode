@@ -1,0 +1,46 @@
+{% extends "base.html" %}{% block title %}{{ job.title }}{% endblock %}
+{% block content %}
+<div class="row spread">
+  <div><h1>{{ job.title or 'Vaga' }}</h1><p class="muted">{{ job.company }} {% if job.location %}· {{ job.location }}{% endif %} {% if job.url %}· <a href="{{ job.url }}" target="_blank" rel="noopener">anúncio</a>{% endif %}</p></div>
+  <form method="post" action="/jobs/{{ job.id }}/delete" onsubmit="return confirm('Remover esta vaga?')"><button class="danger">Remover</button></form>
+</div>
+<div class="grid grid-2">
+  <div class="card">
+    <h2>✨ Gerar currículo personalizado</h2>
+    <p class="muted small">Cria um currículo sob medida para esta vaga a partir do seu perfil{% if not ai_enabled %} (modo offline: reordena competências e atividades por relevância){% endif %}.</p>
+    <form method="post" action="/jobs/{{ job.id }}/generate">
+      <label>Modelo visual</label>
+      <select name="template"><option value="modern">Moderno</option><option value="classic">Clássico</option><option value="executive">Executivo</option></select>
+      <p><button class="primary" type="submit">Gerar currículo</button></p>
+    </form>
+    {% if resumes %}
+    <h3 style="margin-top:14px">Ou adapte um currículo existente</h3>
+    <form class="row" method="post" action="" onsubmit="this.action='/resumes/'+this.resume.value+'/tailor'">
+      <input type="hidden" name="job_id" value="{{ job.id }}">
+      <select name="resume" style="flex:1">{% for r in resumes %}<option value="{{ r.id }}">{{ r.title }}</option>{% endfor %}</select>
+      <button type="submit">Adaptar</button>
+    </form>
+    {% endif %}
+  </div>
+  <div class="card">
+    <h2>Compatibilidade do seu perfil</h2>
+    <p><span class="price">{{ match.score }}%</span> <span class="muted">das palavras-chave da vaga aparecem no seu perfil</span></p>
+    <div class="progress"><span style="width: {{ match.score }}%"></span></div>
+    <h3 style="margin-top:12px">Presentes</h3><div class="chips">{% for k in match.found %}<span class="chip ok">{{ k }}</span>{% else %}<span class="muted small">nenhuma</span>{% endfor %}</div>
+    <h3 style="margin-top:12px">Ausentes</h3><div class="chips">{% for k in match.missing %}<span class="chip miss">{{ k }}</span>{% else %}<span class="muted small">nenhuma</span>{% endfor %}</div>
+    <p class="muted small">Se você tem experiência com algum item ausente, inclua-o no seu perfil antes de gerar o currículo.</p>
+  </div>
+</div>
+<form class="card" method="post" action="/jobs/{{ job.id }}/update">
+  <h2>Dados da vaga</h2>
+  <div class="grid grid-2">
+    <div><label>Cargo</label><input type="text" name="title" value="{{ job.title }}"></div>
+    <div><label>Empresa</label><input type="text" name="company" value="{{ job.company }}"></div>
+    <div><label>E-mail para envio</label><input type="email" name="contact_email" value="{{ job.contact_email }}"></div>
+    <div><label>Nome do recrutador</label><input type="text" name="contact_name" value="{{ job.contact_name }}"></div>
+  </div>
+  <label>Palavras-chave (separadas por vírgula)</label><textarea name="keywords">{{ job.keywords | join(', ') }}</textarea>
+  <p><button type="submit">Salvar</button> <a class="btn" href="/applications/new?job_id={{ job.id }}">Enviar currículo para esta vaga</a></p>
+  <details><summary>Descrição original</summary><pre style="white-space:pre-wrap">{{ job.description }}</pre></details>
+</form>
+{% endblock %}

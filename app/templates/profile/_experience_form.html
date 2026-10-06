@@ -1,0 +1,14 @@
+<form method="post" action="/profile/experiences">
+  {% if exp %}<input type="hidden" name="exp_id" value="{{ exp.id }}">{% endif %}
+  <div class="grid grid-2">
+    <div><label>Empresa</label><input type="text" name="company" required value="{{ exp.company if exp }}"></div>
+    <div><label>Cargo</label><input type="text" name="role" required value="{{ exp.role if exp }}"></div>
+    <div><label>Início (MM/AAAA)</label><input type="text" name="start" value="{{ exp.start if exp }}"></div>
+    <div><label>Fim (MM/AAAA)</label><input type="text" name="end" value="{{ exp.end if exp }}"></div>
+    <div><label>Local</label><input type="text" name="location" value="{{ exp.location if exp }}"></div>
+    <div><label class="check" style="margin-top:32px"><input type="checkbox" name="current" value="true" {% if exp and exp.current %}checked{% endif %}> Trabalho atual</label></div>
+  </div>
+  <label>Atividades (uma por linha)</label><textarea name="description">{{ exp.description if exp }}</textarea>
+  <label>Conquistas com resultados (uma por linha — ex.: "Reduzi custos em 20%")</label><textarea name="achievements">{{ exp.achievements if exp }}</textarea>
+  <p><button class="primary" type="submit">Salvar experiência</button></p>
+</form>

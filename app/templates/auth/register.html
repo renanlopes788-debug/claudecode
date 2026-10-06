@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% block title %}Criar conta{% endblock %}
+{% block content %}
+<div class="auth">
+  <div class="hero"><h1>Criar conta</h1><p>Leva menos de um minuto.</p></div>
+  <form class="card" method="post" action="/register">
+    <label>Nome completo</label><input type="text" name="name" required value="{{ form.name if form }}">
+    <label>E-mail</label><input type="email" name="email" required value="{{ form.email if form }}">
+    <label>Senha (mín. 8 caracteres)</label><input type="password" name="password" required minlength="8">
+    <label class="check"><input type="checkbox" name="consent" value="true" required>
+      Li e aceito os termos de uso e a política de privacidade. Autorizo o tratamento dos meus dados pessoais para gerar e enviar currículos (LGPD).</label>
+    <p><button class="primary" type="submit">Criar conta</button></p>
+    <p class="muted small">Já tem conta? <a href="/login">Entrar</a></p>
+  </form>
+</div>
+{% endblock %}

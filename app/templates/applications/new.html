@@ -1,0 +1,43 @@
+{% extends "base.html" %}{% block title %}Enviar currículo{% endblock %}
+{% block content %}
+<h1>Enviar currículo</h1>
+<form class="card row" method="get" action="/applications/new">
+  <div style="flex:1"><label>Currículo</label>
+    <select name="resume_id" onchange="this.form.submit()"><option value="">— selecione —</option>
+      {% for r in resumes %}<option value="{{ r.id }}" {% if resume and r.id == resume.id %}selected{% endif %}>{{ r.title }}</option>{% endfor %}</select></div>
+  <div style="flex:1"><label>Vaga (opcional)</label>
+    <select name="job_id" onchange="this.form.submit()"><option value="">— nenhuma —</option>
+      {% for j in jobs %}<option value="{{ j.id }}" {% if job and j.id == job.id %}selected{% endif %}>{{ j.title }} – {{ j.company }}</option>{% endfor %}</select></div>
+</form>
+
+{% if ai_enabled %}
+<form method="post" action="/applications/compose-ai" style="margin-bottom:12px">
+  {% if resume %}<input type="hidden" name="resume_id" value="{{ resume.id }}">{% endif %}
+  {% if job %}<input type="hidden" name="job_id" value="{{ job.id }}">{% endif %}
+  <button type="submit">✨ Escrever apresentação com IA</button>
+</form>
+{% endif %}
+
+<form class="card" method="post" action="/applications">
+  {% if resume %}<input type="hidden" name="resume_id" value="{{ resume.id }}">{% endif %}
+  {% if job %}<input type="hidden" name="job_id" value="{{ job.id }}">{% endif %}
+  <div class="grid grid-3">
+    <div><label>Para (e-mail da empresa)</label><input type="email" name="to_email" required value="{{ form.to_email }}"></div>
+    <div><label>Empresa</label><input type="text" name="company" value="{{ form.company }}"></div>
+    <div><label>Vaga</label><input type="text" name="position_title" value="{{ form.position_title }}"></div>
+  </div>
+  <label>Assunto</label><input type="text" name="subject" required value="{{ form.subject }}">
+  <label>Mensagem de apresentação</label><textarea class="tall" name="body" required>{{ form.body }}</textarea>
+  {% if resume %}
+    <p class="small muted">📎 Anexo: {{ resume.title }} (PDF padronizado)</p>
+    {% if resume.original_path %}<label class="check"><input type="checkbox" name="attach_original" value="true"> Enviar o arquivo original como está ({{ resume.original_filename }})</label>{% endif %}
+  {% else %}<p class="small" style="color:var(--warning)">Nenhum currículo selecionado — o e-mail irá sem anexo.</p>{% endif %}
+  <div class="row" style="margin-top:14px">
+    <button class="primary" type="submit" name="action" value="send">Enviar agora</button>
+    <button type="submit" name="action" value="draft">Salvar rascunho</button>
+    <span class="muted">ou agendar:</span>
+    <input type="datetime-local" name="scheduled_for" style="width:auto">
+    <button type="submit" name="action" value="schedule">Agendar</button>
+  </div>
+</form>
+{% endblock %}

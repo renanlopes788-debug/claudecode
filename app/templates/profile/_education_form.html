@@ -1,0 +1,12 @@
+<form method="post" action="/profile/educations">
+  {% if edu %}<input type="hidden" name="edu_id" value="{{ edu.id }}">{% endif %}
+  <div class="grid grid-2">
+    <div><label>Instituição</label><input type="text" name="institution" required value="{{ edu.institution if edu }}"></div>
+    <div><label>Grau (Bacharelado, MBA, Técnico...)</label><input type="text" name="degree" required value="{{ edu.degree if edu }}"></div>
+    <div><label>Curso / área</label><input type="text" name="field" value="{{ edu.field if edu }}"></div>
+    <div class="row"><div style="flex:1"><label>Início</label><input type="text" name="start" value="{{ edu.start if edu }}"></div>
+      <div style="flex:1"><label>Conclusão</label><input type="text" name="end" value="{{ edu.end if edu }}"></div></div>
+  </div>
+  <label>Detalhes (TCC, honras...)</label><input type="text" name="details" value="{{ edu.details if edu }}">
+  <p><button class="primary" type="submit">Salvar formação</button></p>
+</form>

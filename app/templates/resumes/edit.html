@@ -1,0 +1,54 @@
+{% extends "base.html" %}{% block title %}Editar currículo{% endblock %}
+{% block content %}
+<h1>Editar currículo</h1>
+<form method="post" action="/resumes/{{ resume.id }}/edit">
+  <div class="card">
+    <label>Título interno</label><input type="text" name="title" value="{{ resume.title }}">
+    <div class="grid grid-2">
+      <div><label>Nome</label><input type="text" name="full_name" value="{{ content.full_name }}"></div>
+      <div><label>Título profissional</label><input type="text" name="headline" value="{{ content.headline }}"></div>
+      {% for field, label in [('email','E-mail'),('phone','Telefone'),('location','Localização'),('linkedin','LinkedIn'),('github','GitHub'),('portfolio','Portfólio')] %}
+      <div><label>{{ label }}</label><input type="text" name="contact_{{ field }}" value="{{ content.contact[field] }}"></div>
+      {% endfor %}
+    </div>
+    <label>Resumo profissional</label><textarea name="summary">{{ content.summary }}</textarea>
+  </div>
+  <div class="card"><h2>Experiências</h2>
+    {% for e in content.experiences %}
+    <div class="subitem"><div class="grid grid-2">
+      <div><label>Cargo</label><input type="text" name="exp-{{ loop.index0 }}-role" value="{{ e.role }}"></div>
+      <div><label>Empresa</label><input type="text" name="exp-{{ loop.index0 }}-company" value="{{ e.company }}"></div>
+      <div><label>Período</label><input type="text" name="exp-{{ loop.index0 }}-period" value="{{ e.period }}"></div>
+      <div><label>Local</label><input type="text" name="exp-{{ loop.index0 }}-location" value="{{ e.location }}"></div></div>
+      <label>Atividades e conquistas (uma por linha)</label><textarea name="exp-{{ loop.index0 }}-bullets">{{ e.bullets | join('\n') }}</textarea>
+    </div>
+    {% endfor %}
+    <p class="muted small">Para remover um item, apague todos os seus campos.</p>
+  </div>
+  <div class="card"><h2>Formação</h2>
+    {% for e in content.education %}
+    <div class="subitem grid grid-2">
+      <div><label>Curso / grau</label><input type="text" name="edu-{{ loop.index0 }}-degree" value="{{ e.degree }}"></div>
+      <div><label>Instituição</label><input type="text" name="edu-{{ loop.index0 }}-institution" value="{{ e.institution }}"></div>
+      <div><label>Período</label><input type="text" name="edu-{{ loop.index0 }}-period" value="{{ e.period }}"></div>
+      <div><label>Detalhes</label><input type="text" name="edu-{{ loop.index0 }}-details" value="{{ e.details }}"></div>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="card"><h2>Projetos</h2>
+    {% for p in content.projects %}
+    <div class="subitem grid grid-3">
+      <div><label>Nome</label><input type="text" name="proj-{{ loop.index0 }}-name" value="{{ p.name }}"></div>
+      <div><label>Descrição</label><input type="text" name="proj-{{ loop.index0 }}-description" value="{{ p.description }}"></div>
+      <div><label>Link</label><input type="text" name="proj-{{ loop.index0 }}-url" value="{{ p.url }}"></div>
+    </div>
+    {% endfor %}
+  </div>
+  <div class="card grid grid-3">
+    <div><label>Competências (vírgula ou linha)</label><textarea name="skills">{{ content.skills | join(', ') }}</textarea></div>
+    <div><label>Idiomas (um por linha)</label><textarea name="languages">{{ content.languages | join('\n') }}</textarea></div>
+    <div><label>Certificações (uma por linha)</label><textarea name="certifications">{{ content.certifications | join('\n') }}</textarea></div>
+  </div>
+  <p class="row"><button class="primary" type="submit">Salvar</button><a class="btn" href="/resumes/{{ resume.id }}">Cancelar</a></p>
+</form>
+{% endblock %}

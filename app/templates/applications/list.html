@@ -1,0 +1,19 @@
+{% extends "base.html" %}{% block title %}Candidaturas{% endblock %}
+{% block content %}
+<div class="row spread"><h1>Candidaturas</h1><a class="btn primary" href="/applications/new">Enviar currículo</a></div>
+<div class="row" style="margin-bottom:12px">
+  <a class="badge {{ 'sent' if not status }}" href="/applications">Todas</a>
+  {% for key, label in STATUSES.items() %}<a class="badge {{ key if status == key }}" href="/applications?status={{ key }}">{{ label }}</a>{% endfor %}
+</div>
+<div class="card">
+{% if apps %}
+  <div class="table-wrap"><table>
+    <tr><th>Empresa</th><th>Vaga</th><th>Para</th><th>Status</th><th>Enviado</th><th>Aberturas</th></tr>
+    {% for a in apps %}
+    <tr><td><a href="/applications/{{ a.id }}">{{ a.company or '—' }}</a></td><td>{{ a.position_title }}</td><td>{{ a.to_email }}</td>
+      <td><span class="badge {{ a.status }}">{{ STATUSES[a.status] }}</span></td><td>{{ a.sent_at | dt }}</td><td>{{ a.open_count + a.resume_view_count }}</td></tr>
+    {% endfor %}
+  </table></div>
+{% else %}<p class="muted">Nenhuma candidatura {% if status %}com este status{% endif %}.</p>{% endif %}
+</div>
+{% endblock %}

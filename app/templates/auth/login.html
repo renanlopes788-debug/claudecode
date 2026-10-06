@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block title %}Entrar{% endblock %}
+{% block content %}
+<div class="auth">
+  <div class="hero"><h1>📄 {{ app_name }}</h1><p>Currículos personalizados para cada vaga, enviados e acompanhados em um só lugar.</p></div>
+  <form class="card" method="post" action="/login">
+    <label>E-mail</label><input type="email" name="email" required autofocus>
+    <label>Senha</label><input type="password" name="password" required>
+    <p><button class="primary" type="submit">Entrar</button></p>
+    <p class="muted small">Ainda não tem conta? <a href="/register">Cadastre-se grátis</a></p>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,65 @@
+{% extends "base.html" %}{% block title %}Meu perfil{% endblock %}
+{% block content %}
+<h1>Meu perfil profissional</h1>
+<p class="muted">Estas informações formam o banco de dados usado para personalizar cada currículo. Quanto mais completo, melhor o resultado.</p>
+<form class="card" method="post" action="/profile">
+  <h2>Dados pessoais</h2>
+  <div class="grid grid-2">
+    <div><label>Nome completo</label><input type="text" name="full_name" value="{{ profile.full_name }}"></div>
+    <div><label>Título profissional</label><input type="text" name="headline" value="{{ profile.headline }}" placeholder="Ex.: Analista de Dados Sênior"></div>
+    <div><label>E-mail de contato</label><input type="email" name="email" value="{{ profile.email }}"></div>
+    <div><label>Telefone / WhatsApp</label><input type="text" name="phone" value="{{ profile.phone }}"></div>
+    <div><label>Cidade / Estado</label><input type="text" name="location" value="{{ profile.location }}"></div>
+    <div><label>LinkedIn</label><input type="text" name="linkedin" value="{{ profile.linkedin }}"></div>
+    <div><label>GitHub</label><input type="text" name="github" value="{{ profile.github }}"></div>
+    <div><label>Portfólio / site</label><input type="text" name="portfolio" value="{{ profile.portfolio }}"></div>
+  </div>
+  <label>Resumo profissional</label><textarea name="summary">{{ profile.summary }}</textarea>
+  <h2 style="margin-top:18px">Objetivos</h2>
+  <div class="grid grid-3">
+    <div><label>Cargo desejado</label><input type="text" name="desired_role" value="{{ profile.desired_role }}"></div>
+    <div><label>Pretensão salarial</label><input type="text" name="salary_expectation" value="{{ profile.salary_expectation }}"></div>
+    <div><label>Disponibilidade</label><input type="text" name="availability" value="{{ profile.availability }}" placeholder="Imediata, remoto, híbrido..."></div>
+  </div>
+  <h2 style="margin-top:18px">Competências e extras</h2>
+  <div class="grid grid-2">
+    <div><label>Competências (separe por vírgula ou linha)</label><textarea name="skills">{{ profile.skills }}</textarea></div>
+    <div><label>Idiomas (um por linha)</label><textarea name="languages" placeholder="Inglês – avançado">{{ profile.languages }}</textarea></div>
+    <div><label>Cursos e certificações (um por linha)</label><textarea name="certifications">{{ profile.certifications }}</textarea></div>
+    <div><label>Projetos (um por linha, "Nome: descrição")</label><textarea name="projects">{{ profile.projects }}</textarea></div>
+  </div>
+  <label>Outras informações (prêmios, voluntariado, publicações...) — a IA usa quando for relevante</label>
+  <textarea name="extra_info">{{ profile.extra_info }}</textarea>
+  <p><button class="primary" type="submit">Salvar perfil</button></p>
+</form>
+
+<div class="card" id="experiencias">
+  <h2>Experiências profissionais</h2>
+  {% for e in user.experiences %}
+  <details class="subitem">
+    <summary>{{ e.role }} — {{ e.company }} <span class="muted small">({{ e.start }} – {{ 'Atual' if e.current else e.end }})</span></summary>
+    {% with exp=e %}{% include "profile/_experience_form.html" %}{% endwith %}
+    <form method="post" action="/profile/experiences/{{ e.id }}/delete"><button class="danger">Remover</button></form>
+  </details>
+  {% endfor %}
+  <details class="subitem" {% if not user.experiences %}open{% endif %}>
+    <summary>+ Adicionar experiência</summary>
+    {% with exp=None %}{% include "profile/_experience_form.html" %}{% endwith %}
+  </details>
+</div>
+
+<div class="card" id="formacao">
+  <h2>Formação acadêmica</h2>
+  {% for e in user.educations %}
+  <details class="subitem">
+    <summary>{{ e.degree }} — {{ e.institution }}</summary>
+    {% with edu=e %}{% include "profile/_education_form.html" %}{% endwith %}
+    <form method="post" action="/profile/educations/{{ e.id }}/delete"><button class="danger">Remover</button></form>
+  </details>
+  {% endfor %}
+  <details class="subitem" {% if not user.educations %}open{% endif %}>
+    <summary>+ Adicionar formação</summary>
+    {% with edu=None %}{% include "profile/_education_form.html" %}{% endwith %}
+  </details>
+</div>
+{% endblock %}
