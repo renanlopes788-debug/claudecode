@@ -1,0 +1,65 @@
+/* ==========================================================================
+   ORBE — Design tokens
+   Editorial palette: black, beige, white and natural tones.
+   Navy is reserved for the logo and the rarest of accents.
+   ========================================================================== */
+
+:root {
+  /* Colour ------------------------------------------------------------ */
+  --ink: #0e0d0b;          /* warm black */
+  --ink-2: #191714;        /* raised black */
+  --ink-3: #2a2723;        /* hairlines on black */
+  --paper: #f5f1ea;        /* warm white */
+  --white: #ffffff;
+  --bone: #ebe4d7;         /* beige */
+  --sand: #d8ccb7;         /* sand */
+  --stone: #a59d90;        /* warm grey */
+  --clay: #8a7a66;         /* muted earth */
+  --earth: #5b4f42;        /* dark earth */
+  --navy: #0b1f44;         /* logo navy — accent only */
+  --navy-light: #3a7fd5;   /* logo highlight — never used as UI colour */
+
+  --fg: var(--ink);
+  --bg: var(--paper);
+  --muted: #6d665c;        /* AA on paper (5.4:1) */
+  --muted-on-dark: #a8a093;/* AA on ink (7.2:1) */
+  --rule: rgba(14, 13, 11, 0.14);
+  --rule-on-dark: rgba(235, 228, 215, 0.16);
+
+  /* Type -------------------------------------------------------------- */
+  --serif: 'Fraunces Variable', 'Iowan Old Style', 'Times New Roman', serif;
+  --sans: 'Inter Tight Variable', 'Helvetica Neue', Arial, sans-serif;
+
+  /* Fluid scale (360px → 1600px) */
+  --fs-mega: clamp(4.25rem, 2.2rem + 11.5vw, 15.5rem);
+  --fs-display: clamp(3rem, 1.6rem + 6.4vw, 9rem);
+  --fs-h1: clamp(2.5rem, 1.5rem + 4.2vw, 6.25rem);
+  --fs-h2: clamp(2rem, 1.35rem + 2.8vw, 4.25rem);
+  --fs-h3: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+  --fs-lead: clamp(1.25rem, 1.05rem + 0.9vw, 1.875rem);
+  --fs-body: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+  --fs-small: 0.875rem;
+  --fs-micro: 0.6875rem;
+
+  --lh-tight: 0.92;
+  --lh-head: 1.02;
+  --lh-body: 1.6;
+  --track-micro: 0.16em;
+
+  /* Space & layout ---------------------------------------------------- */
+  --gutter: clamp(1rem, 0.6rem + 1.8vw, 2.5rem);
+  --pad-x: clamp(1.25rem, 0.5rem + 3.4vw, 4.5rem);
+  --section-y: clamp(6rem, 4rem + 9vw, 14rem);
+  --max: 1680px;
+  --header-h: 76px;
+
+  /* Motion ------------------------------------------------------------ */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.76, 0, 0.24, 1);
+  --dur-fast: 0.25s;
+  --dur: 0.6s;
+  --dur-slow: 1.1s;
+
+  --radius: 2px;
+  --focus: 0 0 0 2px var(--paper), 0 0 0 4px var(--navy);
+}

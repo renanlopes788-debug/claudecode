@@ -1,0 +1,231 @@
+.header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  color: var(--paper);
+  transition: transform 0.7s var(--ease-out), color 0.5s var(--ease-out);
+}
+.header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(245, 241, 234, 0.86);
+  backdrop-filter: blur(14px) saturate(1.1);
+  -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  border-bottom: 1px solid var(--rule);
+  opacity: 0;
+  transition: opacity 0.5s var(--ease-out);
+}
+.header.is-solid {
+  color: var(--ink);
+}
+.header.is-solid::before {
+  opacity: 1;
+}
+.header.is-hidden {
+  transform: translateY(-101%);
+}
+.header.is-open {
+  color: var(--bone);
+}
+.header.is-open::before {
+  opacity: 0;
+}
+
+.header-inner {
+  position: relative;
+  z-index: 2;
+  height: var(--header-h);
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.header-logo {
+  flex: none;
+  display: block;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  transition: transform 0.6s var(--ease-out);
+}
+.header-logo svg {
+  width: 100%;
+  height: 100%;
+}
+.header-logo:hover {
+  transform: rotate(-8deg);
+}
+
+.header-nav {
+  margin-left: auto;
+}
+.header-nav ul {
+  display: flex;
+  gap: clamp(1.25rem, 2.6vw, 2.75rem);
+}
+.header-nav a {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.45rem;
+  font-size: 0.9375rem;
+  letter-spacing: 0.005em;
+}
+.header-idx {
+  font-size: 0.6875rem;
+  opacity: 0.6;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.lang {
+  display: flex;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+.lang-item {
+  display: inline-flex;
+  align-items: center;
+}
+.lang-sep {
+  opacity: 0.35;
+  padding-inline: 0.1rem;
+}
+.lang-btn {
+  min-width: 32px;
+  min-height: 40px;
+  padding-inline: 0.2rem;
+  opacity: 0.55;
+  transition: opacity var(--dur-fast);
+}
+.lang-btn:hover,
+.lang-btn.is-active {
+  opacity: 1;
+}
+.lang-btn.is-active {
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 1px;
+}
+
+.header-login {
+  min-height: 44px;
+  padding-inline: 1.25rem;
+  --btn-fg: currentColor;
+  --btn-fill: var(--paper);
+  --btn-fg-hover: var(--ink);
+}
+.header.is-solid .header-login {
+  --btn-fill: var(--ink);
+  --btn-fg-hover: var(--paper);
+}
+
+.header-toggle {
+  display: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  place-items: center;
+}
+.header-toggle-lines,
+.header-toggle-lines::before {
+  display: block;
+  width: 16px;
+  height: 1px;
+  background: currentColor;
+  transition: transform 0.5s var(--ease-out);
+}
+.header-toggle-lines {
+  position: relative;
+  transform: translateY(-3px);
+}
+.header-toggle-lines::before {
+  content: '';
+  position: absolute;
+  top: 6px;
+}
+.is-open .header-toggle-lines {
+  transform: rotate(45deg);
+}
+.is-open .header-toggle-lines::before {
+  transform: translateY(-6px) rotate(-90deg);
+}
+
+/* Mobile menu */
+.menu {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  padding-top: calc(var(--header-h) + 2rem);
+  padding-bottom: max(2rem, env(safe-area-inset-bottom));
+  overflow-y: auto;
+  animation: menu-in 0.7s var(--ease-in-out) both;
+}
+@keyframes menu-in {
+  from { clip-path: inset(0 0 100% 0); }
+  to { clip-path: inset(0 0 0 0); }
+}
+.menu-inner {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+}
+.menu-link {
+  display: block;
+  overflow: hidden;
+  font-family: var(--serif);
+  font-weight: 300;
+  font-size: clamp(2.75rem, 12vw, 5rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  border-bottom: 1px solid var(--rule);
+  padding-block: 0.6rem;
+}
+.menu-link > span {
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+}
+.menu-link small {
+  font-family: var(--sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+.menu-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 1023px) {
+  .header-nav,
+  .header-lang,
+  .header-login {
+    display: none;
+  }
+  .header-toggle {
+    display: grid;
+  }
+  .header-actions {
+    margin-left: auto;
+  }
+  .header-logo {
+    width: 46px;
+    height: 46px;
+  }
+}
+@media (min-width: 1024px) {
+  .menu { display: none; }
+}

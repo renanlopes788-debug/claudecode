@@ -1,0 +1,50 @@
+.curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 250;
+  display: grid;
+  place-items: center;
+  background: var(--bone);
+  color: var(--ink);
+  will-change: transform;
+}
+
+.curtain-ring {
+  position: relative;
+  width: clamp(120px, 22vmin, 200px);
+  aspect-ratio: 1;
+}
+.curtain-logo,
+.curtain-ring-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.curtain-ring-draw {
+  fill: none;
+  stroke: var(--bone);
+  stroke-width: 6;
+  stroke-dasharray: 591;
+  stroke-dashoffset: 0;
+  /* the bone stroke "un-draws" over the ring, so the real logo ring appears to be drawn */
+  transform: rotate(-90deg) scaleY(-1);
+  transform-origin: 50% 50%;
+}
+
+.curtain-meta {
+  position: absolute;
+  left: var(--pad-x);
+  right: var(--pad-x);
+  bottom: clamp(1.5rem, 4vh, 3rem);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  color: var(--earth);
+}
+.curtain-count {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  line-height: 0.8;
+  font-weight: 300;
+  color: var(--ink);
+}
