@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import Logo from '../../components/Logo.jsx';
 import { LangSwitch } from '../../components/Header.jsx';
-import { api } from '../api.js';
-import { Button, Card, ErrorBox, Loading, Pill, Ring, errorMessage, fmtDate, useT } from '../ui.jsx';
+import { api, fileUrl } from '../api.js';
+import { Button, Card, DocLink, ErrorBox, Loading, Pill, Ring, errorMessage, fmtDate, useT } from '../ui.jsx';
 
 /** What a company sees when it opens the secure link from the CV email. */
 export default function Share({ token }) {
@@ -46,7 +46,7 @@ export default function Share({ token }) {
               <div className="thumbs" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(260px, 1fr))' }}>
                 {data.portfolio.map((p) => (
                   <figure key={p.id} className="thumb">
-                    <a className="thumb-img" href={`/api/public/share/${token}/photo/${p.id}?size=full`} target="_blank" rel="noreferrer"><img src={`/api/public/share/${token}/photo/${p.id}`} alt={p.title} loading="lazy" /></a>
+                    <a className="thumb-img" href={fileUrl(`/api/public/share/${token}/photo/${p.id}?size=full`)} target="_blank" rel="noreferrer"><img src={fileUrl(`/api/public/share/${token}/photo/${p.id}`)} alt={p.title} loading="lazy" /></a>
                     <figcaption className="small"><strong>{p.title}</strong><br /><span className="muted">{[p.material, p.size, p.location].filter(Boolean).join(' · ')}</span></figcaption>
                   </figure>
                 ))}
@@ -68,8 +68,8 @@ export default function Share({ token }) {
             </Card>
             <Card>
               <div className="stack" style={{ gap: '0.5rem' }}>
-                <a className="ab ab--solid" href={`/api/public/share/${token}/cv.pdf`} target="_blank" rel="noreferrer"><span>{t('share.cvPdf')}</span></a>
-                <a className="ab ab--line" href={`/api/public/share/${token}/cv.html`} target="_blank" rel="noreferrer"><span>{t('share.webCv')}</span></a>
+                <DocLink className="ab ab--solid" href={`/api/public/share/${token}/cv.pdf`} htmlPath={`/cv/${data.cvId}/html`}>{t('share.cvPdf')}</DocLink>
+                <DocLink className="ab ab--line" href={`/api/public/share/${token}/cv.html`} htmlPath={`/cv/${data.cvId}/html`}>{t('share.webCv')}</DocLink>
               </div>
               <dl className="kv mt-2">
                 {cv.skills.map(([k, v]) => <div key={k} style={{ display: 'contents' }}><dt>{k}</dt><dd>{v}</dd></div>)}

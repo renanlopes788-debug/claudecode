@@ -1,20 +1,12 @@
 import crypto from 'node:crypto';
 
+import { now, addDays, today, parseJson } from './pure.js';
+
+export { now, addDays, today, parseJson };
 export const uid = () => crypto.randomUUID();
-export const now = () => new Date().toISOString();
-export const addDays = (d, n) => new Date(new Date(d).getTime() + n * 864e5).toISOString();
-export const today = () => new Date().toISOString().slice(0, 10);
 export const sha256 = (s) => crypto.createHash('sha256').update(String(s)).digest('hex');
 export const randomToken = (bytes = 32) => crypto.randomBytes(bytes).toString('base64url');
 
-export const parseJson = (s, fallback) => {
-  if (s == null) return fallback;
-  try {
-    return JSON.parse(s);
-  } catch {
-    return fallback;
-  }
-};
 
 /** Throwable HTTP error */
 export class HttpError extends Error {

@@ -2,3 +2,4 @@ node_modules
 dist
 .image-cache
 data
+.demo-files

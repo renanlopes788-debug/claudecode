@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api.js';
 import { useApi } from '../hooks.js';
-import { Button, Card, Chips, Empty, ErrorBox, Input, Loading, PageHead, Pill, Ring, Select, Table, Tabs, Toggle, errorMessage, fmtDate, fmtRel, useT, useToast } from '../ui.jsx';
+import { Button, Card, Chips, DocLink, Empty, ErrorBox, Input, Loading, PageHead, Pill, Ring, Select, Table, Tabs, Toggle, errorMessage, fmtDate, fmtRel, useT, useToast } from '../ui.jsx';
 
 export function Reasons({ reasons }) {
   const t = useT();
@@ -129,7 +129,7 @@ function History() {
           { key: 'company', label: t('opp.company'), render: (s) => <strong>{s.company}</strong> },
           { key: 'vacancy', label: t('opp.vacancy'), render: (s) => s.vacancy || '—' },
           { key: 'when', label: t('opp.when'), render: (s) => fmtDate(s.sent_at || s.created_at, t.locale) },
-          { key: 'cv', label: 'CV', render: (s) => (s.cv_id ? <a className="link" href={`/api/cv/${s.cv_id}/pdf`}>{(s.cv_language || '').toUpperCase()} PDF</a> : '—') },
+          { key: 'cv', label: 'CV', render: (s) => (s.cv_id ? <DocLink href={`/api/cv/${s.cv_id}/pdf`} htmlPath={`/cv/${s.cv_id}/html`} newTab={false}>{`${(s.cv_language || '').toUpperCase()} PDF`}</DocLink> : '—') },
           { key: 'channel', label: t('opp.channelL'), render: (s) => t(`channel.${s.channel}`) },
           { key: 'viewed', label: t('opp.viewedAt'), render: (s) => (s.viewed_at ? fmtRel(s.viewed_at, t.locale) : '—') },
           { key: 'status', label: t('common.status'), render: (s) => <Pill status={s.status}>{t(`sendStatus.${s.status}`)}</Pill> },

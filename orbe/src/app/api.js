@@ -1,3 +1,5 @@
+import { STATIC_PREVIEW } from '../lib/router.js';
+
 /** Fetch wrapper for the ORBE API: JSON, CSRF header, typed errors. */
 export class ApiError extends Error {
   constructor(status, code, details) {
@@ -8,7 +10,21 @@ export class ApiError extends Error {
   }
 }
 
+/* Static preview: the API runs in the browser (src/demo/backend.js) on demo data. */
+let demo = null;
+const loadDemo = () => import('../demo/backend.js').then((m) => (demo = m));
+export const demoReady = STATIC_PREVIEW ? loadDemo() : Promise.resolve(null);
+export const getDemo = () => demo;
+
 export async function api(path, { method = 'GET', body, form, signal } = {}) {
+  if (STATIC_PREVIEW) {
+    const d = demo || (await demoReady);
+    try {
+      return await d.handle(method, path, body, form);
+    } catch (e) {
+      throw new ApiError(e.status || 500, e.code || 'server_error', e.details);
+    }
+  }
   const headers = { 'x-orbe-csrf': '1' };
   let payload;
   if (form) payload = form;
@@ -28,3 +44,6 @@ api.put = (p, body) => api(p, { method: 'PUT', body });
 api.patch = (p, body) => api(p, { method: 'PATCH', body });
 api.del = (p) => api(p, { method: 'DELETE' });
 api.upload = (p, form) => api(p, { method: 'POST', form });
+
+/** URL for a file the UI links or embeds directly (photos, PDFs). In the demo it resolves locally. */
+export const fileUrl = (path) => (STATIC_PREVIEW ? demo?.assetUrl(path) || '' : path);

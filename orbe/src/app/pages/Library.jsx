@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { api } from '../api.js';
+import { api, fileUrl } from '../api.js';
 import { useApi } from '../hooks.js';
 import { Card, Empty, ErrorBox, Input, Loading, PageHead, Pill, Button, fmtDate, useT, useToast } from '../ui.jsx';
 import { CatIcon } from './Learn.jsx';
@@ -52,8 +52,8 @@ export default function Library() {
                   <span className="small muted">🔒 {t('lib.locked', { access: t(`lib.access.${m.access}`) })}</span>
                 ) : (
                   <>
-                    <a className={`ab ${i === 0 && !cat && !q ? 'ab--light' : 'ab--solid'} ab--sm`} href={`/api/library/${m.id}/download`} onClick={() => setTimeout(reload, 800)}><span>{t('common.download')} PDF</span></a>
-                    <a className="ab ab--line ab--sm" href={`/api/library/${m.id}/download?inline=1`} target="_blank" rel="noreferrer"><span>{t('common.open')}</span></a>
+                    <a className={`ab ${i === 0 && !cat && !q ? 'ab--light' : 'ab--solid'} ab--sm`} href={fileUrl(`/api/library/${m.id}/download`)} target="_blank" rel="noreferrer" onClick={() => { api.post(`/library/${m.id}/downloaded`).catch(() => {}); setTimeout(reload, 800); }}><span>{t('common.download')} PDF</span></a>
+                    <a className="ab ab--line ab--sm" href={fileUrl(`/api/library/${m.id}/download?inline=1`)} target="_blank" rel="noreferrer"><span>{t('common.open')}</span></a>
                   </>
                 )}
               </div>

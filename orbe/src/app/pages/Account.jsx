@@ -4,7 +4,7 @@ import { useAuth } from '../auth.jsx';
 import { useApi } from '../hooks.js';
 import { navigate } from '../../lib/router.js';
 import { LangSwitch } from '../../components/Header.jsx';
-import { Button, Card, Input, Loading, PageHead, Pill, Toggle, errorMessage, fmtDate, useT, useToast } from '../ui.jsx';
+import { Button, Card, DocLink, Input, Loading, PageHead, Pill, Toggle, errorMessage, fmtDate, useT, useToast } from '../ui.jsx';
 
 export default function Account() {
   const t = useT();
@@ -113,7 +113,7 @@ export default function Account() {
           <hr style={{ border: 0, borderTop: '1px solid var(--rule)', margin: '1.5rem 0' }} />
           <p className="micro muted">{t('account.privacy')}</p>
           <p className="small" style={{ margin: '0.5rem 0 1rem' }}>{t('account.exportLead')}</p>
-          <a className="ab ab--line" href="/api/me/export" download><span>{t('account.export')}</span></a>
+          <DocLink className="ab ab--line" href="/api/me/export" jsonPath="/me/export" download newTab={false}>{t('account.export')}</DocLink>
         </Card>
         <Card className="span-12" title={t('account.deleteTitle')} tone="bone">
           <p className="small">{t('account.deleteLead')}</p>

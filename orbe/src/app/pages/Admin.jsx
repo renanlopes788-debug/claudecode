@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { api } from '../api.js';
+import { navigate } from '../../lib/router.js';
 import { useApi } from '../hooks.js';
-import { Button, Card, ErrorBox, Input, Loading, Modal, PageHead, Pill, Select, Stat, Table, Toggle, errorMessage, fmtDate, fmtRel, useT, useToast } from '../ui.jsx';
+import { Button, Card, ErrorBox, HtmlFrame, Input, Loading, Modal, PageHead, Pill, Select, Stat, Table, Toggle, errorMessage, fmtDate, fmtRel, useT, useToast } from '../ui.jsx';
 
 /** ISO-ish year-week keys matching SQLite strftime('%Y-%W') for the last 12 weeks. */
 function lastWeeks(n = 12) {
@@ -229,7 +230,12 @@ export function Mail() {
             </ul>
           )}
         </Card>
-        <Card className="span-7" tone="bone">{sel ? <iframe title="email" src={`/api/admin/outbox/${sel}`} style={{ width: '100%', height: 640, border: 0, background: '#fff' }} sandbox="allow-same-origin allow-popups" /> : <p className="muted">←</p>}</Card>
+        <Card className="span-7" tone="bone">{sel ? (
+          <div className="stack">
+            {data?.messages.find((m) => m.id === sel)?.shareToken && <div><Button arrow onClick={() => navigate(`/p/${data.messages.find((m) => m.id === sel).shareToken}`)}>{t('demo.openLink')}</Button></div>}
+            <HtmlFrame apiPath={`/admin/outbox/${sel}`} title="email" style={{ width: '100%', height: 640, border: 0, background: '#fff' }} />
+          </div>
+        ) : <p className="muted">←</p>}</Card>
       </div>
     </>
   );

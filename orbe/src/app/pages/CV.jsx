@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api.js';
 import { useApi } from '../hooks.js';
-import { Button, Card, Chips, Empty, PageHead, Pill, Select, fmtRel, useT, useToast } from '../ui.jsx';
+import { Button, Card, Chips, DocLink, Empty, HtmlFrame, PageHead, Pill, Select, fmtRel, useT, useToast } from '../ui.jsx';
 
 export default function CV() {
   const t = useT();
@@ -44,7 +44,7 @@ export default function CV() {
               <Chips label={t('cv.template')} multi={false} value={template} onChange={setTemplate} options={['atelier', 'linha', 'oficina'].map((v) => ({ value: v, label: t(`cv.templates.${v}`) }))} />
               <Select label={t('cv.target')} value={vacancyId} onChange={(e) => setVacancyId(e.target.value)} placeholder={t('cv.generic')}
                 options={(matches.data?.matches || []).map((m) => ({ value: m.vacancy.id, label: `${m.vacancy.company} — ${m.vacancy.title} (${m.score})` }))} />
-              <a className="link small" href={`/api/cv/preview?${q}`} target="_blank" rel="noreferrer">{t('cv.openWeb')} ↗</a>
+              <DocLink className="link small" href={`/api/cv/preview?${q}`} htmlPath={`/cv/preview?${q}`}>{t('cv.openWeb')} ↗</DocLink>
             </div>
           </Card>
           <Card title={t('cv.history')}>
@@ -56,7 +56,7 @@ export default function CV() {
                       <span className="list-item-title">{c.language.toUpperCase()} · {t(`cv.templates.${c.template}`)}</span>
                       <span className="list-item-sub">{c.company_name ? `${c.company_name} · ` : ''}{fmtRel(c.created_at, t.locale)}</span>
                     </div>
-                    {c.status === 'ready' ? <a className="ab ab--line ab--sm" href={`/api/cv/${c.id}/pdf`}>PDF</a> : <Pill status={c.status}>{t(`cv.${c.status}`)}</Pill>}
+                    {c.status === 'ready' ? <DocLink className="ab ab--line ab--sm" href={`/api/cv/${c.id}/pdf`} htmlPath={`/cv/${c.id}/html`} newTab={false}>PDF</DocLink> : <Pill status={c.status}>{t(`cv.${c.status}`)}</Pill>}
                   </li>
                 ))}
               </ul>
@@ -64,7 +64,7 @@ export default function CV() {
           </Card>
         </div>
         <Card className="span-8" title={t('cv.preview')} tone="bone">
-          <iframe key={q} className="iframe-cv" title={t('cv.preview')} src={`/api/cv/preview?${q}`} sandbox="allow-same-origin" />
+          <HtmlFrame key={q} className="iframe-cv" title={t('cv.preview')} apiPath={`/cv/preview?${q}`} />
         </Card>
       </div>
     </>

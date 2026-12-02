@@ -1,32 +1,46 @@
 import { useEffect, useState } from 'react';
 
-/** Minimal history router shared by the site and the application. */
+/** Minimal router shared by the site and the application. */
 export const ROUTES = { home: '/', login: '/entrar', app: '/app' };
 
 /** Paths that belong to the application; everything else shows the editorial site (also when hosted under a sub-path). */
 const APP_PATHS = ['/entrar', '/app', '/p', '/design-system'];
 export const isAppPath = (path) => APP_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
 
-/** Static preview build (no API server): the members area is not available. */
+/**
+ * Static preview build (no API server): the whole platform runs in the browser on demo data,
+ * and routing happens in memory (the hosting page's address is never changed).
+ */
 export const STATIC_PREVIEW = import.meta.env.VITE_STATIC_PREVIEW === '1';
+const virtual = { path: '/', search: '' };
 
 const listeners = new Set();
-export function navigate(path, { replace = false } = {}) {
-  const current = window.location.pathname + window.location.search;
-  if (path === current) return;
-  try {
-    window.history[replace ? 'replaceState' : 'pushState']({}, '', path);
-  } catch {
-    /* sandboxed hosts may refuse history changes; in-app state still switches */
+export function navigate(to, { replace = false } = {}) {
+  const [p, s = ''] = to.split('?');
+  if (STATIC_PREVIEW) {
+    virtual.path = p;
+    virtual.search = s ? `?${s}` : '';
+  } else {
+    if (to === window.location.pathname + window.location.search) return;
+    try {
+      window.history[replace ? 'replaceState' : 'pushState']({}, '', to);
+    } catch {
+      /* sandboxed hosts may refuse history changes; in-app state still switches */
+    }
   }
-  listeners.forEach((fn) => fn(path.split('?')[0]));
+  listeners.forEach((fn) => fn(p));
   window.scrollTo(0, 0);
 }
 
+export const currentPath = () => (STATIC_PREVIEW ? virtual.path : window.location.pathname);
+/** The current query string (in memory for the static preview). */
+export const currentSearch = () => (STATIC_PREVIEW ? virtual.search : window.location.search);
+export const queryParam = (k) => new URLSearchParams(currentSearch()).get(k);
+
 export function usePath() {
-  const [path, setPath] = useState(() => window.location.pathname);
+  const [path, setPath] = useState(currentPath);
   useEffect(() => {
-    const onPop = () => setPath(window.location.pathname);
+    const onPop = () => setPath(currentPath());
     const fn = (p) => setPath(p);
     listeners.add(fn);
     window.addEventListener('popstate', onPop);
@@ -54,9 +68,9 @@ export function match(pattern, path) {
 /** <a> that navigates client-side. */
 export function linkProps(href, onClick) {
   return {
-    href,
+    href: STATIC_PREVIEW ? `#${href}` : href,
     onClick: (e) => {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return;
+      if (!STATIC_PREVIEW && (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1)) return;
       e.preventDefault();
       onClick?.(e);
       navigate(href);

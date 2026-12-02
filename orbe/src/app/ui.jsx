@@ -2,6 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useId, useMemo, useR
 import { useI18n } from '../lib/i18n.jsx';
 import { makeT } from './strings.js';
 import { Arrow, Close } from '../components/Icons.jsx';
+import { STATIC_PREVIEW } from '../lib/router.js';
+import { api, fileUrl } from './api.js';
 
 /* ------------------------------------------------------------------ i18n */
 export function useT() {
@@ -325,5 +327,50 @@ export function Table({ columns, rows, empty, rowKey = (r) => r.id, onRow }) {
         </tbody>
       </table>
     </div>
+  );
+}
+
+/* ------------------------------------------------- documents and frames */
+/** An HTML document from the API (CV web version, email) in a sandboxed frame. */
+export function HtmlFrame({ apiPath, title, className, style }) {
+  const [doc, setDoc] = useState('');
+  useEffect(() => {
+    if (!STATIC_PREVIEW) return undefined;
+    let on = true;
+    api.get(apiPath).then((h) => on && setDoc(h)).catch(() => on && setDoc('<p style="font-family:sans-serif">—</p>'));
+    return () => { on = false; };
+  }, [apiPath]);
+  if (!STATIC_PREVIEW) return <iframe className={className} style={style} title={title} src={`/api${apiPath}`} sandbox="allow-same-origin" />;
+  return <iframe className={className} style={style} title={title} srcDoc={doc} sandbox="allow-same-origin" />;
+}
+
+/**
+ * Link to a file. With the server: a normal link. In the static demo: an HTML version opens
+ * in a panel (CVs), a JSON export is shown, a bundled file opens, anything else explains why not.
+ */
+export function DocLink({ href, htmlPath, jsonPath, className = 'link', children, download, newTab = true }) {
+  const t = useT();
+  const toast = useToast();
+  const [open, setOpen] = useState(false);
+  const [json, setJson] = useState(null);
+  if (!STATIC_PREVIEW) return <a className={className} href={href} {...(download ? { download: true } : {})} {...(newTab ? { target: '_blank', rel: 'noreferrer' } : {})}>{children}</a>;
+  const local = fileUrl(href);
+  if (local) return <a className={className} href={local} target="_blank" rel="noreferrer">{children}</a>;
+  const onClick = async () => {
+    if (htmlPath) return setOpen(true);
+    if (jsonPath) {
+      setJson(JSON.stringify(await api.get(jsonPath), null, 2));
+      return setOpen(true);
+    }
+    toast(t('errors.demo_unavailable'));
+  };
+  return (
+    <>
+      <button type="button" className={className} onClick={onClick}>{children}</button>
+      <Modal open={open} onClose={() => setOpen(false)} title={typeof children === 'string' ? children : 'ORBE'} wide>
+        {htmlPath ? <HtmlFrame apiPath={htmlPath} title="document" className="iframe-cv" /> : <pre style={{ whiteSpace: 'pre-wrap', fontSize: 12, maxHeight: '70vh', overflow: 'auto' }}>{json}</pre>}
+        <p className="small muted">{t('demo.fileNote')}</p>
+      </Modal>
+    </>
   );
 }

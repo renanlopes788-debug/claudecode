@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { api } from '../api.js';
+import { api, fileUrl } from '../api.js';
 import { useApi } from '../hooks.js';
 import { linkProps } from '../../lib/router.js';
 import { Button, Card, Chips, Empty, ErrorBox, Input, Loading, Modal, PageHead, Pill, Ring, Select, Table, Textarea, errorMessage, fmtDate, fmtRel, useT, useToast } from '../ui.jsx';
@@ -232,7 +232,7 @@ export function ProfessionalView({ id, source = 'company' }) {
           <Card title={t('share.work')}>
             <div className="thumbs">
               {data.portfolio.filter((x) => source !== 'company' || x.visibility === 'companies').map((x) => (
-                <figure key={x.id} className="thumb"><div className="thumb-img"><img src={`/api/files/portfolio/${x.id}/thumb`} alt={x.title} loading="lazy" /></div><figcaption className="small">{x.title}<br /><span className="muted">{[x.material, x.size].filter(Boolean).join(' · ')}</span></figcaption></figure>
+                <figure key={x.id} className="thumb"><div className="thumb-img"><img src={fileUrl(`/api/files/portfolio/${x.id}/thumb`)} alt={x.title} loading="lazy" /></div><figcaption className="small">{x.title}<br /><span className="muted">{[x.material, x.size].filter(Boolean).join(' · ')}</span></figcaption></figure>
               ))}
             </div>
           </Card>

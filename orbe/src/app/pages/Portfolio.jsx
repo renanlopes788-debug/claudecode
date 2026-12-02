@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { api } from '../api.js';
+import { api, fileUrl } from '../api.js';
 import { useApi } from '../hooks.js';
 import { Button, Card, Empty, ErrorBox, Input, Loading, Modal, PageHead, Pill, Select, Textarea, Toggle, errorMessage, useT, useToast } from '../ui.jsx';
 
@@ -85,8 +85,8 @@ export default function Portfolio() {
         <div className="thumbs" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(280px, 1fr))' }}>
           {data.portfolio.map((p) => (
             <figure key={p.id} className="thumb">
-              <a className="thumb-img" href={`/api/files/portfolio/${p.id}/full`} target="_blank" rel="noreferrer">
-                <img src={`/api/files/portfolio/${p.id}/thumb`} alt={p.title} loading="lazy" />
+              <a className="thumb-img" href={fileUrl(`/api/files/portfolio/${p.id}/full`)} target="_blank" rel="noreferrer">
+                <img src={fileUrl(`/api/files/portfolio/${p.id}/thumb`)} alt={p.title} loading="lazy" />
                 <span className="thumb-badge"><Pill tone={p.visibility === 'companies' ? 'good' : 'muted'}>{p.visibility === 'companies' ? t('portfolio.public') : t('portfolio.private')}</Pill></span>
               </a>
               <figcaption className="stack" style={{ gap: '0.3rem' }}>

@@ -5,7 +5,7 @@ import Logo from '../../components/Logo.jsx';
 import { LangSwitch } from '../../components/Header.jsx';
 import { Arrow } from '../../components/Icons.jsx';
 import { useI18n } from '../../lib/i18n.jsx';
-import { linkProps, navigate } from '../../lib/router.js';
+import { linkProps, navigate, queryParam } from '../../lib/router.js';
 import { api } from '../api.js';
 import { useAuth } from '../auth.jsx';
 import { Button, Input, errorMessage, useT } from '../ui.jsx';
@@ -69,7 +69,7 @@ export function LoginPage() {
 
   const done = async () => {
     await refresh();
-    const next = new URLSearchParams(window.location.search).get('next');
+    const next = queryParam('next');
     navigate(next && next.startsWith('/app') ? next : '/app');
   };
   const submit = async (e) => {
@@ -112,7 +112,7 @@ export function LoginPage() {
       <p className="small">
         <span className="muted">{t('auth.noAccount')}</span> <a className="link" {...linkProps('/app/registar')}>{t('auth.create')}</a>
       </p>
-      {(import.meta.env.DEV || import.meta.env.VITE_DEMO === '1') && (
+      {(import.meta.env.DEV || import.meta.env.VITE_DEMO === '1' || import.meta.env.VITE_STATIC_PREVIEW === '1') && (
         <p className="note small">Demo: joao.silva@orbe.test · recrutement@normandie.test · rh@orbe.test · admin@orbe.test — <span className="num">OrbeDemo#2026</span></p>
       )}
     </AuthLayout>
@@ -123,7 +123,7 @@ export function RegisterPage() {
   const t = useT();
   const { lang } = useI18n();
   const { refresh } = useAuth();
-  const role0 = new URLSearchParams(window.location.search).get('tipo') === 'empresa' ? 'company' : 'professional';
+  const role0 = queryParam('tipo') === 'empresa' ? 'company' : 'professional';
   const [f, setF] = useState({ role: role0, name: '', email: '', password: '', companyName: '', acceptTerms: false, marketing: false });
   const [error, setError] = useState(null);
   const [busy, setBusy] = useState(false);
@@ -190,7 +190,7 @@ export function VerifyPage() {
   useEffect(() => {
     if (once.current) return; // tokens are single-use: never submit twice (StrictMode runs effects twice)
     once.current = true;
-    const token = new URLSearchParams(window.location.search).get('token');
+    const token = queryParam('token');
     api.post('/auth/verify', { token }).then(() => { setState('ok'); refresh(); }).catch((e) => { setError(e); setState('error'); });
   }, [refresh]);
   return (
@@ -240,7 +240,7 @@ export function ResetPage() {
   const submit = async (e) => {
     e.preventDefault();
     try {
-      await api.post('/auth/reset', { token: new URLSearchParams(window.location.search).get('token'), password });
+      await api.post('/auth/reset', { token: queryParam('token'), password });
       setDone(true);
     } catch (err) {
       setError(err);

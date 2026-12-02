@@ -1,9 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import Logo from '../components/Logo.jsx';
 import { LangSwitch } from '../components/Header.jsx';
-import { linkProps, navigate } from '../lib/router.js';
+import { linkProps, navigate, STATIC_PREVIEW } from '../lib/router.js';
 import { useAuth } from './auth.jsx';
-import { api } from './api.js';
+import { api, getDemo } from './api.js';
 import { useApi } from './hooks.js';
 import { Button, fmtRel, useT, useToast } from './ui.jsx';
 
@@ -132,6 +132,12 @@ export default function AppShell({ path, title, children }) {
             <Notifications />
           </div>
         </div>
+        {STATIC_PREVIEW && (
+          <div className="banner" role="note">
+            <span>{t('demo.banner')}</span>
+            <Button variant="line" size="sm" onClick={async () => { getDemo()?.resetDemo(); await logout(); navigate('/entrar'); }}>{t('demo.reset')}</Button>
+          </div>
+        )}
         {!user.verified && (
           <div className="banner" role="status">
             <span>{t('auth.unverified')}</span>

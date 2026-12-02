@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { api } from '../api.js';
 import { useApi } from '../hooks.js';
-import { linkProps, navigate } from '../../lib/router.js';
+import { linkProps, navigate, queryParam } from '../../lib/router.js';
 import { Button, Card, Empty, ErrorBox, Input, Loading, PageHead, Pill, Ring, Stat, Tabs, useT, useToast } from '../ui.jsx';
 
 /* Text-to-speech pronunciation (Web Speech API) */
@@ -327,8 +327,7 @@ export function Lesson({ id }) {
 /* --------------------------------------------------------- Flashcards (SRS) */
 export function Flashcards() {
   const t = useT();
-  const q = new URLSearchParams(window.location.search);
-  const [lang, setLang] = useState(q.get('lingua') || 'en');
+  const [lang, setLang] = useState(queryParam('lingua') || 'en');
   const { data, reload } = useApi(`/learn/flashcards?lang=${lang}`);
   const [i, setI] = useState(0);
   const [show, setShow] = useState(false);

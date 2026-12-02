@@ -1,5 +1,5 @@
 import { levelRank } from '../lib/domain.js';
-import { parseJson, today } from '../lib/util.js';
+import { parseJson, today } from '../lib/pure.js';
 
 /**
  * Professional ↔ vacancy matching. Transparent, explainable scoring (0–100) so that the

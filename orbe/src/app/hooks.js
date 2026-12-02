@@ -26,7 +26,7 @@ export function useApi(path, deps = []) {
   return { ...state, reload: load, setData: (fn) => setState((s) => ({ ...s, data: typeof fn === 'function' ? fn(s.data) : fn })) };
 }
 
-export const useQuery = () => new URLSearchParams(window.location.search);
+export { queryParam } from '../lib/router.js';
 
 /** Async action with pending/error state. */
 export function useAction(fn) {

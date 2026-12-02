@@ -42,6 +42,13 @@ const pt = {
     upload_rejected: 'Ficheiro rejeitado: tipo não permitido.', file_too_large: 'Ficheiro demasiado grande.', rate_limited: 'Demasiados pedidos. Aguarde um pouco.', validation: 'Verifique os campos assinalados.',
     access_level: 'Este material requer outro nível de acesso.', link_invalid: 'Este link não é válido.', link_expired: 'Este link expirou.', unauthenticated: 'Inicie sessão para continuar.',
     email_not_verified: 'Confirme o seu email primeiro.', slug_taken: 'Esse identificador já existe.',
+    demo_unavailable: 'Esta função precisa do servidor e não está disponível na demonstração.',
+  },
+  demo: {
+    banner: 'Modo demonstração: a plataforma corre neste navegador com dados de exemplo. Nenhum email é enviado e nada sai do seu computador.',
+    reset: 'Repor dados de demonstração',
+    fileNote: 'Na demonstração os documentos abrem aqui. Com o servidor, o PDF é descarregado.',
+    openLink: 'Abrir o link seguro (vista da empresa)',
   },
   auth: {
     loginTitle: ['Bem-vindo', 'de volta.'], loginLead: 'Um só acesso para lições, perfil, portfólio, CV e candidaturas.', email: 'Email', password: 'Palavra-passe',
@@ -178,6 +185,13 @@ const en = {
     consent_required: 'Give your sending consent first.', already_sent: 'You already sent your CV to this company in the last 90 days.', upload_rejected: 'File rejected: type not allowed.',
     file_too_large: 'File too large.', rate_limited: 'Too many requests. Please wait a moment.', validation: 'Check the highlighted fields.', access_level: 'This material requires another access level.',
     link_invalid: 'This link is not valid.', link_expired: 'This link has expired.', unauthenticated: 'Log in to continue.', email_not_verified: 'Confirm your email first.', slug_taken: 'That identifier already exists.',
+    demo_unavailable: 'This feature needs the server and is not available in the demo.',
+  },
+  demo: {
+    banner: 'Demo mode: the platform runs in this browser with sample data. No email is sent and nothing leaves your computer.',
+    reset: 'Reset demo data',
+    fileNote: 'In the demo, documents open here. With the server, the PDF is downloaded.',
+    openLink: 'Open the secure link (company view)',
   },
   auth: {
     loginTitle: ['Welcome', 'back.'], loginLead: 'One login for lessons, profile, portfolio, CV and applications.', email: 'Email', password: 'Password', show: 'Show', hide: 'Hide', submit: 'Log in',

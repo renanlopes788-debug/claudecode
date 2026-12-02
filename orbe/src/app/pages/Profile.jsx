@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api } from '../api.js';
 import { useApi } from '../hooks.js';
-import { Button, Card, Chips, Empty, ErrorBox, Input, Loading, Modal, PageHead, Pill, Ring, Select, Textarea, Toggle, errorMessage, fmtDate, useT, useToast } from '../ui.jsx';
+import { Button, Card, Chips, DocLink, Empty, ErrorBox, Input, Loading, Modal, PageHead, Pill, Ring, Select, Textarea, Toggle, errorMessage, fmtDate, useT, useToast } from '../ui.jsx';
 
 export const TRADES = ['welder', 'pipefitter', 'boilermaker', 'metalworker'];
 export const MATERIALS = ['carbon_steel', 'stainless', 'chrome_moly', 'duplex', 'nickel_alloys', 'aluminium', 'galvanized', 'copper_nickel', 'hdpe'];
@@ -272,7 +272,7 @@ export default function Profile() {
           <ul className="list">
             {data.documents.map((d) => (
               <li key={d.id} className="list-item">
-                <div className="list-item-main"><a className="list-item-title link" href={`/api/files/documents/${d.id}`}>{d.title}</a><span className="list-item-sub">{d.original_name} · {Math.round(d.size / 1024)} KB</span></div>
+                <div className="list-item-main"><DocLink className="list-item-title link" href={`/api/files/documents/${d.id}`}>{d.title}</DocLink><span className="list-item-sub">{d.original_name} · {Math.round(d.size / 1024)} KB</span></div>
                 <Button variant="ghost" size="sm" onClick={async () => { await api.del(`/profile/documents/${d.id}`); reload(); }}>{t('common.delete')}</Button>
               </li>
             ))}
