@@ -1,15 +1,15 @@
-# Blueprint do Render: publica o sistema com um clique (ver README → "Publicar para testar").
+# Render Blueprint (this branch): ORBE demo deployment for testing.
+# Free plan: the service sleeps after ~15 min without visits and its disk is temporary,
+# so the demo data is recreated on every restart. Do not use for real users.
 services:
   - type: web
-    name: curriculopro
+    name: orbe-demo
     runtime: docker
     plan: free
-    dockerfilePath: ./Dockerfile
-    healthCheckPath: /login
+    region: frankfurt
+    dockerfilePath: ./orbe/Dockerfile
+    dockerContext: ./orbe
+    healthCheckPath: /api/health
     envVars:
-      - key: SECRET_KEY
+      - key: APP_SECRET
         generateValue: true
-      - key: ANTHROPIC_API_KEY
-        sync: false
-      - key: TELEGRAM_BOT_TOKEN
-        sync: false

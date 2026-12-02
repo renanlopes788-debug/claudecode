@@ -59,6 +59,14 @@ docs/                   plano de testes, segurança e privacidade, guias de util
 **Línguas:** EN e FR, A1–B2, glossário EN-PT-FR com áudio (síntese de voz), exercícios corrigidos no servidor, flashcards SM-2, gravação de voz, certificados que atualizam o CV.
 **Biblioteca:** manual técnico, tabelas, checklists, glossário e modelos gerados em PDF; acessos gratuito, premium e curso; versões; estatísticas.
 
+### Publicar uma demonstração online (Render, gratuito)
+
+1. Crie conta em https://render.com e ligue o GitHub.
+2. **New › Blueprint**, escolha o repositório `renanlopes788-debug/claudecode` e o branch `claude/practical-noether-x0mt4v` (o `render.yaml` da raiz cria o serviço `orbe-demo`).
+3. Aguarde o build (~5 min) e abra o endereço `https://orbe-demo-xxxx.onrender.com`.
+
+Modo demonstração (`DEMO_MODE=1`): as contas de teste aparecem no login e os links de email aparecem no ecrã (nenhum email real é enviado). No plano gratuito o serviço adormece após ~15 min sem visitas (o 1.º acesso demora ~1 min) e os dados voltam ao estado inicial a cada reinício. Não usar com pessoas reais.
+
 ### Passar a produção
 
 Ver `docs/seguranca-e-privacidade.md` (secção F). Em resumo: PostgreSQL gerido, armazenamento de objetos (S3/R2/GCS), fornecedor de email com domínio verificado (SPF/DKIM/DMARC), ClamAV ativo, HTTPS, segredos fora do repositório e backups.

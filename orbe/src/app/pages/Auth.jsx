@@ -112,7 +112,7 @@ export function LoginPage() {
       <p className="small">
         <span className="muted">{t('auth.noAccount')}</span> <a className="link" {...linkProps('/app/registar')}>{t('auth.create')}</a>
       </p>
-      {import.meta.env.DEV && (
+      {(import.meta.env.DEV || import.meta.env.VITE_DEMO === '1') && (
         <p className="note small">Demo: joao.silva@orbe.test · recrutement@normandie.test · rh@orbe.test · admin@orbe.test — <span className="num">OrbeDemo#2026</span></p>
       )}
     </AuthLayout>

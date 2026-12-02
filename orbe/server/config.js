@@ -7,7 +7,8 @@ const env = process.env;
 export const config = {
   env: env.NODE_ENV || 'development',
   port: Number(env.PORT || 8787),
-  appUrl: env.APP_URL || 'http://localhost:5173',
+  // Render sets RENDER_EXTERNAL_URL automatically.
+  appUrl: env.APP_URL || env.RENDER_EXTERNAL_URL || 'http://localhost:5173',
   dataDir: path.resolve(ROOT, env.DATA_DIR || 'data'),
   dbFile: env.DB_FILE || '', // defaults to <dataDir>/orbe.db; ':memory:' in tests
   sessionDays: Number(env.SESSION_DAYS || 14),
@@ -32,4 +33,8 @@ export const config = {
   root: ROOT,
 };
 config.isProd = config.env === 'production';
+// Demo deployment for testing: shows email links on screen (no real email is sent) and seeds demo accounts.
+// Never enable on a real production deployment.
+config.demo = env.DEMO_MODE === '1';
+config.exposeDevTokens = !config.isProd || config.demo;
 config.isTest = config.env === 'test';

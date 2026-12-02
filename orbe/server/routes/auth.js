@@ -87,7 +87,7 @@ r.post('/register', ah(async (req, res) => {
   req.user = { id };
   audit(req, 'auth.register', 'user', id, { role: b.role });
   createSession(res, req, id);
-  res.status(201).json({ user: publicUser(user), ...(config.isProd ? {} : { devVerifyToken: devToken }) });
+  res.status(201).json({ user: publicUser(user), ...(config.exposeDevTokens ? { devVerifyToken: devToken } : {}) });
 }));
 
 r.post('/verify', ah(async (req, res) => {
@@ -159,7 +159,7 @@ r.post('/forgot', ah(async (req, res) => {
     audit({ ip: req.ip, user: { id: u.id } }, 'auth.reset_requested', 'user', u.id);
   }
   // Same answer whether or not the account exists (no user enumeration).
-  res.json({ ok: true, ...(config.isProd || !devToken ? {} : { devResetToken: devToken }) });
+  res.json({ ok: true, ...(config.exposeDevTokens && devToken ? { devResetToken: devToken } : {}) });
 }));
 
 r.post('/reset', ah(async (req, res) => {
