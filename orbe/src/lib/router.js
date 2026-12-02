@@ -6,7 +6,11 @@ export const ROUTES = { home: '/', login: '/entrar' };
 const listeners = new Set();
 export function navigate(path) {
   if (path === window.location.pathname) return;
-  window.history.pushState({}, '', path + window.location.search);
+  try {
+    window.history.pushState({}, '', path + window.location.search);
+  } catch {
+    /* sandboxed hosts (e.g. embedded previews) may refuse history changes; the in-app state still switches */
+  }
   listeners.forEach((fn) => fn(path));
 }
 
