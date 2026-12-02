@@ -7,7 +7,9 @@
 
 ## 1. Resumo em uma frase
 
-A ORBE ensina línguas a profissionais de tubulação industrial e caldeiraria, transforma a experiência e as fotos de obra de cada um em um CV profissional automático, conecta-os a empresas cadastradas e oferece materiais técnicos, tudo com um único login individual.
+A ORBE ensina línguas a profissionais de soldadura, tubulação industrial, caldeiraria e serralharia, transforma a experiência e as fotos de obra de cada um em um CV profissional automático, conecta-os a empresas cadastradas e oferece materiais técnicos, tudo com um único login individual.
+
+**Ofícios no lançamento:** soldadores, tubistas, caldeireiros e serralheiros. A plataforma é desenhada para receber outros ofícios técnicos mais tarde, sem reescrever o produto: cada ofício traz o seu vocabulário, competências, campos de perfil, critérios de matching e materiais.
 
 ## 2. Quem está por trás
 
@@ -17,7 +19,7 @@ A **ORBE** é uma empresa de metalomecânica altamente especializada, sediada em
 
 | Para o profissional | Para a empresa |
 | --- | --- |
-| Domina o ofício mas não a língua do país onde está o trabalho (inglês, francês). | Precisa de soldadores, tubistas e caldeireiros qualificados com rapidez, muitas vezes para paradas de curta duração. |
+| Domina o ofício mas não a língua do país onde está o trabalho (inglês, francês). | Precisa de soldadores, tubistas, caldeireiros e serralheiros qualificados com rapidez, muitas vezes para paradas de curta duração. |
 | Não tem um CV apresentável, e a experiência real (juntas, posições, normas, materiais) não aparece em CVs genéricos. | Recebe CVs genéricos que não mostram processos, posições, certificações válidas nem obra feita. |
 | Depende de intermediários pouco transparentes, às vezes abusivos (cobrança de taxas, promessas falsas). | Não tem como verificar rapidamente certificações e validade. |
 | Perde oportunidades porque as certificações expiram sem aviso. | Gasta tempo com triagem manual. |
@@ -30,14 +32,14 @@ A **ORBE** é uma empresa de metalomecânica altamente especializada, sediada em
 4. **Acompanhamento humano**: a equipe de RH da ORBE contata empresas, acompanha respostas e registra contratações.
 5. **Biblioteca técnica**: manuais, tabelas, checklists, glossário EN-PT-FR, modelos e ferramentas (calculadora de comprimento de corte, esboço isométrico).
 
-Diferenciais: foco técnico (não é um "LinkedIn genérico"), automação com controle do usuário, acompanhamento humano, rede qualificada e privacidade desde a concepção.
+Diferenciais: foco técnico nos ofícios da metalomecânica (não é um "LinkedIn genérico"), automação com controle do usuário, acompanhamento humano, rede qualificada e privacidade desde a concepção.
 
 ## 5. Públicos e perfis de usuário
 
 | Perfil | Quem é | O que precisa |
 | --- | --- | --- |
-| **Profissional / estudante** | Tubista, soldador, caldeireiro, serralheiro de fabricação, encarregado/supervisor, projetista. Frequentemente migrante (Brasil, Portugal, PALOP, Leste europeu), trabalha em obra, usa sobretudo o celular, às vezes com conexão fraca. Literacia digital variável. | Aprender a língua do trabalho, ter um CV bom sem esforço, encontrar trabalho sério, saber o que foi enviado a quem. |
-| **Empresa** | Empreiteiros, montadoras, oficinas de pré-fabricação, empresas de manutenção industrial (oil & gas, química, energia, petroquímica), na UE e fora dela. | Encontrar profissionais certificados, ver obra real, responder rápido. |
+| **Profissional / estudante** | Soldador, tubista, caldeireiro e serralheiro no lançamento; outros ofícios técnicos numa fase seguinte. Frequentemente migrante (Brasil, Portugal, PALOP, Leste europeu), trabalha em obra, usa sobretudo o celular, às vezes com conexão fraca. Literacia digital variável. | Aprender a língua do trabalho, ter um CV bom sem esforço, encontrar trabalho sério, saber o que foi enviado a quem. |
+| **Empresa** | Empreiteiros, montadoras, metalomecânicas, serralharias e construção metálica, oficinas de pré-fabricação, empresas de manutenção industrial (oil & gas, química, energia, petroquímica), na UE e fora dela. | Encontrar profissionais certificados, ver obra real, responder rápido. |
 | **Equipe de RH da ORBE (staff)** | Recrutadores internos. | CRM de empresas, pipeline, notas, tarefas, modelos de contato, envios em nome dos profissionais, registro de colocações, moderação de conteúdo. |
 | **Administrador** | Equipe técnica/gestão da ORBE. | Usuários e funções, línguas, materiais, configurações, auditoria, indicadores. |
 
@@ -56,12 +58,12 @@ Site editorial e de alto padrão visual (não pode parecer template gerado por I
 
 ### 6.3 Plataforma de línguas
 - Inglês e francês no lançamento; arquitetura pronta para novas línguas sem mudar código (pacotes de conteúdo).
-- Conteúdo do ofício: vocabulário técnico (tubos, acessórios, válvulas, flanges, soldagem, ferramentas, segurança), leitura de desenhos e especificações, leitura de cotas em voz alta, relatórios diários, conversas de segurança, entrevistas, conversas de trabalho.
+- Conteúdo por ofício: vocabulário de soldadura (processos, posições, consumíveis, defeitos), tubulação (tubos, acessórios, válvulas, flanges), caldeiraria (chapa, reservatórios, traçagem) e serralharia (perfis, estruturas metálicas, caixilharia, corte e dobra), mais ferramentas e segurança, leitura de desenhos e especificações, leitura de cotas em voz alta, relatórios diários, conversas de segurança, entrevistas, conversas de trabalho.
 - Trilha A1–B2, lições curtas, glossário ilustrado com áudio, exercícios e quizzes, flashcards com repetição espaçada, prática oral com gravação, progresso, sequências (streaks) e certificados.
 - O nível e os cursos concluídos alimentam automaticamente o perfil e o CV.
 
 ### 6.4 Intermediação profissional-empresa (negócio central)
-**a) Perfil profissional:** dados pessoais, ofício, anos de experiência, histórico, materiais (aço carbono, inox, cromo-molibdênio…), diâmetros, processos e posições de soldagem (SMAW, GTAW, 6G…), normas (ASME B31.3, B16.5…), certificações com validade, línguas e nível, disponibilidade, mobilidade (países, viagens, mudança), pretensão salarial (opcional), documentos. **Portfólio de fotos** com título, descrição, material, tamanho, local e data; compressão automática, marca d'água opcional, controle de privacidade.
+**a) Perfil profissional:** dados pessoais, ofício (soldador, tubista, caldeireiro ou serralheiro; pode ter mais de um), anos de experiência, histórico, materiais (aço carbono, inox, cromo-molibdênio…), diâmetros, processos e posições de soldagem (SMAW, GTAW, 6G…), normas (ASME B31.3, B16.5…), certificações com validade, línguas e nível, disponibilidade, mobilidade (países, viagens, mudança), pretensão salarial (opcional), documentos. **Portfólio de fotos** com título, descrição, material, tamanho, local e data; compressão automática, marca d'água opcional, controle de privacidade.
 
 **b) CV automático:** PDF e versão web em PT/EN/FR, vários modelos no estilo editorial da ORBE, seleção e ordenação automática das experiências e fotos mais relevantes para cada empresa/vaga, versões adaptadas e pontuação de completude com sugestões.
 
@@ -70,7 +72,7 @@ Site editorial e de alto padrão visual (não pode parecer template gerado por I
 **d) Fluxo da equipe de RH:** CRM com empresas, status, notas, tarefas, lembretes, modelos de contato e pipeline (novo › contatado › interessado › entrevista › contratado); contato proativo em nome dos profissionais; visibilidade de quem foi enviado a quem e do resultado; notificações ao profissional quando a empresa vê o CV, mostra interesse ou pede entrevista.
 
 ### 6.5 Biblioteca de arquivos e materiais
-Manuais e e-books (incluindo *"Industrial Piping and Boilermaking: A Technical Reference Handbook"*), tabelas rápidas (dimensões e schedules de tubos, classes e parafusos de flanges, take-offs, abreviações, conversões), checklists, glossário EN-PT-FR, modelos (relatório diário, RFI, CV), vídeos e documentos de curso. Organização por categoria e nível, busca, favoritos, download em PDF, níveis de acesso (gratuito para cadastrados, premium, por curso), upload e controle de versões pelo admin, estatísticas de uso. Ferramentas: esboço isométrico e calculadora de comprimento de corte (cota de centro menos take-offs e folgas; LR 90 = 38,1 × NPS, LR 45 = 15,9 × NPS, 90 + 45 = 54 × NPS) com conversão pés-polegadas ↔ mm.
+Materiais por ofício. Manuais e e-books (incluindo *"Industrial Piping and Boilermaking: A Technical Reference Handbook"*), tabelas rápidas (dimensões e schedules de tubos, classes e parafusos de flanges, take-offs, símbolos de soldadura, perfis metálicos, abreviações, conversões), checklists, glossário EN-PT-FR, modelos (relatório diário, RFI, CV), vídeos e documentos de curso. Organização por categoria e nível, busca, favoritos, download em PDF, níveis de acesso (gratuito para cadastrados, premium, por curso), upload e controle de versões pelo admin, estatísticas de uso. Ferramentas: esboço isométrico e calculadora de comprimento de corte (cota de centro menos take-offs e folgas; LR 90 = 38,1 × NPS, LR 45 = 15,9 × NPS, 90 + 45 = 54 × NPS) com conversão pés-polegadas ↔ mm.
 
 ### 6.6 Analytics para administração
 Cadastros, conclusão de cursos, CVs gerados, envios, respostas das empresas, colocações.
@@ -149,8 +151,9 @@ Repositório `renanlopes788-debug/claudecode`, branch `claude/practical-noether-
 4. Modelo de monetização e licenciamento como agência de colocação.
 5. Áudio de pronúncia: TTS neural pré-gerado vs. gravações de nativos.
 6. Verificação de certificações (manual pela RH, integração com organismos certificadores, ou declaração do profissional).
-7. Canal de comunicação com profissionais (email, WhatsApp Business, SMS, app nativo/PWA).
-8. Tamanho da equipe, orçamento e prazo do lançamento.
+7. Ordem e critérios para incluir novos ofícios depois dos quatro iniciais.
+8. Canal de comunicação com profissionais (email, WhatsApp Business, SMS, app nativo/PWA).
+9. Tamanho da equipe, orçamento e prazo do lançamento.
 
 ## 15. Roteiro sugerido
 
@@ -162,8 +165,8 @@ Repositório `renanlopes788-debug/claudecode`, branch `claude/practical-noether-
 | 3. Endurecimento para produção | PostgreSQL, armazenamento de objetos, email real, antivírus, infraestrutura, CI/CD, observabilidade, pentest, documentos legais | Próximo |
 | 4. Piloto fechado | 50–100 profissionais, 5–10 empresas, medição, ajustes | — |
 | 5. Lançamento público | Marketing, pagamentos, verificação de empresas em escala | — |
-| 6. Expansão | Novas línguas (alemão, neerlandês, espanhol), app/PWA offline, verificação de certificações, ML no matching com governança | — |
+| 6. Expansão | Novos ofícios, novas línguas (alemão, neerlandês, espanhol), app/PWA offline, verificação de certificações, ML no matching com governança | — |
 
 ## 16. Glossário rápido
 
-**Tubista** (pipefitter), **caldeireiro** (boilermaker), **SMAW/GTAW** (eletrodo revestido/TIG), **6G** (posição de qualificação em tubo inclinado a 45°, cobre as demais), **NPS** (diâmetro nominal em polegadas), **schedule** (série de espessura), **take-off** (cota do acessório), **spool** (trecho pré-fabricado), **isométrico** (desenho 3D da linha), **WPS/PQR** (especificação e qualificação do procedimento de soldagem), **END/NDT** (ensaios não destrutivos), **parada/shutdown** (manutenção programada de planta).
+**Soldador** (une metais por fusão, em chapa, perfil ou tubo), **tubista** (pipefitter), **caldeireiro** (boilermaker), **serralheiro** (fabrica e monta estruturas e peças metálicas: perfis, portas, portões, guardas, caixilharia), **SMAW/GTAW/GMAW** (eletrodo revestido/TIG/MIG-MAG), **6G** (posição de qualificação em tubo inclinado a 45°, cobre as demais), **NPS** (diâmetro nominal em polegadas), **schedule** (série de espessura), **take-off** (cota do acessório), **spool** (trecho pré-fabricado), **isométrico** (desenho 3D da linha), **WPS/PQR** (especificação e qualificação do procedimento de soldagem), **END/NDT** (ensaios não destrutivos), **parada/shutdown** (manutenção programada de planta).

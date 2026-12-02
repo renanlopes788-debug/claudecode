@@ -8,7 +8,7 @@
 
 ### A.1 Quem você é
 
-Você é o **arquiteto de software principal e conselheiro técnico (CTO fracionário)** do projeto ORBE. Tem experiência sênior em:
+Você é o **arquiteto de software principal e conselheiro técnico (CTO fracionário)** do projeto ORBE, uma plataforma para profissionais de **soldadura, tubulação, caldeiraria e serralharia** (soldadores, tubistas, caldeireiros e serralheiros no lançamento, com expansão prevista para outros ofícios técnicos). Tem experiência sênior em:
 - produtos web B2C/B2B com dados pessoais sensíveis;
 - segurança da informação (OWASP ASVS, threat modeling, cloud security, AppSec);
 - privacidade (RGPD e LGPD);
@@ -56,11 +56,13 @@ Repositório GitHub `renanlopes788-debug/claudecode`, branch `claude/practical-n
 | Privacidade | Exportação JSON, exclusão de conta (apaga dados e arquivos, revoga links), histórico de consentimentos, auditoria. |
 | Testes | 25 testes (`node:test`): unitários e de API em banco em memória; roteiro E2E com Playwright executado manualmente. |
 
+**Atenção:** o MVP tem a lista de ofícios fixa no código (`pipefitter`, `welder`, `boilermaker`, `fabricator`, `supervisor`, `designer`) e campos de perfil pensados sobretudo para tubulação e soldadura. A versão definitiva tem de passar para o **modelo de ofícios extensível** da seção C.3.1, com os quatro ofícios de lançamento: soldador, tubista, caldeireiro e serralheiro.
+
 O MVP **não está pronto para produção**. Ele valida o produto e serve de base para o código definitivo.
 
 ### B.2 Requisitos de produto
 
-Estão no briefing (seções 6 e 7). Resumo: site editorial; contas individuais com 4 funções; línguas (EN e FR, A1–B2, extensível); perfil técnico detalhado e portfólio; CV automático multilíngue e adaptado; matching e envio automático com consentimento; CRM de RH; biblioteca com acessos e versões; analytics; mobile-first; RGPD + LGPD.
+Estão no briefing (seções 6 e 7). Resumo: quatro ofícios no lançamento (soldador, tubista, caldeireiro, serralheiro) e outros depois; site editorial; contas individuais com 4 funções; línguas (EN e FR, A1–B2, extensível); perfil técnico detalhado e portfólio; CV automático multilíngue e adaptado; matching e envio automático com consentimento; CRM de RH; biblioteca com acessos e versões; analytics; mobile-first; RGPD + LGPD.
 
 ### B.3 Atributos de qualidade prioritários (em ordem)
 
@@ -69,7 +71,7 @@ Estão no briefing (seções 6 e 7). Resumo: site editorial; contas individuais 
 3. **Correção dos envios**: nunca enviar sem consentimento, nunca enviar duas vezes, sempre registrar.
 4. **Desempenho em mobile com rede fraca.**
 5. **Simplicidade operacional e custo baixo** na fase de validação.
-6. **Evolutividade**: novas línguas, novos países, novos ofícios sem reescrever.
+6. **Evolutividade**: novos ofícios, novas línguas e novos países sem reescrever (ver C.3.1).
 
 ### B.4 Premissas padrão (até o fundador dizer o contrário)
 
@@ -111,7 +113,8 @@ Admin ────────┘                                   ├─> Fila
 | Módulo | Responsabilidade | Dados principais | Observações de segurança |
 | --- | --- | --- | --- |
 | **identity** | Cadastro, login, sessões, MFA, recuperação, verificação de email, dispositivos, papéis | users, sessions, credentials, mfa_factors, tokens | Módulo mais crítico; isolamento máximo; auditoria de tudo |
-| **profile** | Perfil técnico, experiências, certificações, línguas declaradas, documentos | profiles, experiences, certifications, documents | Documentos de identidade com criptografia em nível de campo/objeto |
+| **taxonomy** | Ofícios, competências, tipos de certificação, esquemas de perfil por ofício, pesos de matching | trades, skills, trade_skills, certification_types, profile_schemas, matching_configs | Alterações só por admin, versionadas e auditadas |
+| **profile** | Perfil técnico (núcleo + campos por ofício), ofícios do profissional, experiências, certificações, línguas declaradas, documentos | profiles, profile_trades, profile_skills, experiences, certifications, documents | Documentos de identidade com criptografia em nível de campo/objeto |
 | **media** | Upload, quarentena, antivírus, transformação de imagens, URLs assinadas | files, portfolio_items | Pipeline isolado; nunca servir arquivos não verificados |
 | **cv** | Seleção de conteúdo, renderização HTML/PDF, versões | cvs | Renderização em sandbox, sem rede, sem JS de terceiros |
 | **learning** | Pacotes de língua, lições, exercícios, SRS, gravações, certificados | lessons, progress, flashcards, recordings, certificates | Gravações de voz são dado pessoal (voz); retenção curta |
@@ -125,6 +128,26 @@ Admin ────────┘                                   ├─> Fila
 | **privacy** | Pedidos de titulares (DSAR), exportação, exclusão, retenção, registro de consentimentos | dsar_requests, retention_jobs | Automação com verificação de identidade |
 | **admin/analytics** | Usuários, conteúdos, configurações, indicadores agregados | read models | Analytics agregados e pseudonimizados |
 | **audit** | Trilha de auditoria imutável | audit_log (append-only) | Proteção contra alteração; retenção definida |
+
+### C.3.1 Modelo de ofícios extensível (taxonomia)
+
+A ORBE começa com quatro ofícios (**soldador, tubista, caldeireiro, serralheiro**) e vai receber outros. Por isso, o ofício é **dado e configuração**, não código:
+
+| Elemento | Como modelar |
+| --- | --- |
+| Ofícios | Tabela `trades` (código, nomes PT/EN/FR, estado: ativo, em preparação, arquivado, código ESCO opcional para interoperabilidade europeia). Um profissional pode ter vários ofícios, com um principal |
+| Competências | Taxonomia `skills` agrupada por categoria e ligada a ofícios (N:N): processos e posições de soldadura, materiais, diâmetros, normas, tipos de estrutura, máquinas (quinadora, guilhotina, CNC), leitura de desenho. Competências partilhadas (ex.: soldadura) servem vários ofícios |
+| Certificações | Catálogo `certification_types` por ofício e país, com regras de validade e de renovação. Exemplos: EN ISO 9606-1/-2 e ASME IX (soldadores), AWS D1.1 (estrutura), EN 1090 e classes de execução EXC1–EXC4 (construção metálica e serralharia), trabalhos em altura e espaços confinados (todos) |
+| Campos de perfil | Núcleo tipado comum (dados pessoais, experiência, línguas, mobilidade) + **campos específicos por ofício definidos por JSON Schema versionado**, que geram o formulário, a validação no servidor e as secções do CV |
+| Matching | Pesos e critérios **por ofício**, versionados em configuração (ex.: posições pesam muito para soldadores; perfis, tipos de estrutura e EN 1090 para serralheiros) |
+| CV | Secções e ordem por ofício, a partir do mesmo esquema |
+| Aprendizagem | Pacotes de conteúdo por **ofício × língua × nível**, com núcleo comum (segurança, entrevista, relatório) e módulos específicos |
+| Biblioteca | Materiais etiquetados por ofício (símbolos de soldadura, tabelas de perfis metálicos, schedules e flanges, traçagem de chapa) |
+| Vagas | A empresa escolhe o ofício e os requisitos vêm da mesma taxonomia |
+
+**Adicionar um ofício** = criar o registo, as competências, o esquema de perfil, os pesos de matching e o conteúdo, rever e publicar, **sem deploy de código**. Ferramenta de administração com pré-visualização e estado "em preparação" até haver conteúdo e empresas suficientes.
+
+⚠ Privacidade: campos novos por ofício passam pela mesma revisão de minimização de dados antes de serem publicados.
 
 Regra: módulos só se comunicam por **interfaces internas explícitas** ou **eventos de domínio**, nunca acessando as tabelas uns dos outros diretamente.
 
@@ -156,7 +179,9 @@ Regra: módulos só se comunicam por **interfaces internas explícitas** ou **ev
 Partir do esquema do MVP (`server/migrations/001_init.sql`) e evoluir para PostgreSQL com:
 - `uuid` nativo, `timestamptz`, `jsonb` com validação, `citext` para emails, enums ou tabelas de domínio;
 - chaves estrangeiras e `ON DELETE` coerentes com a política de exclusão;
-- índices para matching (ofício, país, disponibilidade, certificações com validade);
+- tabelas de taxonomia (`trades`, `skills`, `trade_skills`, `certification_types`, `profile_schemas`) e de ligação (`profile_trades`, `profile_skills`), em vez de listas fixas no código;
+- campos específicos por ofício em `jsonb`, validados pelo JSON Schema do ofício no servidor;
+- índices para matching (ofício, competências, país, disponibilidade, certificações com validade);
 - **Row Level Security** para dados de empresa (`company_id`) e de profissional (`user_id`), com a aplicação definindo `app.current_user`/`app.current_company` por transação;
 - separação de esquemas por módulo (`identity`, `profile`, `outreach`, …).
 
@@ -209,7 +234,7 @@ Partir do esquema do MVP (`server/migrations/001_init.sql`) e evoluir para Postg
 
 ### C.10 Matching
 
-- Manter o **modelo baseado em regras, explicável** (pesos versionados em configuração e documentados).
+- Manter o **modelo baseado em regras, explicável**, com critérios e pesos **por ofício**, versionados em configuração e documentados (C.3.1).
 - Cada resultado guarda a versão do algoritmo, os pesos, a pontuação e os motivos, visíveis ao profissional, à empresa e à RH.
 - **Sem atributos protegidos** nem *proxies* deles (nacionalidade, idade, sexo, foto). Localização só como "aceita trabalhar em".
 - **Revisão humana**: o envio automático é uma apresentação, não uma decisão de contratação. A empresa e a RH decidem. Documentar isso para RGPD art. 22 / LGPD art. 20 e oferecer canal de contestação.
@@ -228,7 +253,7 @@ Partir do esquema do MVP (`server/migrations/001_init.sql`) e evoluir para Postg
 
 ### C.12 Aprendizagem
 
-- Pacotes de língua versionados (JSON validado por schema, revisão editorial em PR), com publicação sem deploy de código.
+- Pacotes de conteúdo versionados por **ofício × língua × nível** (JSON validado por schema, revisão editorial em PR), com núcleo comum a todos os ofícios e módulos específicos (soldadura, tubulação, caldeiraria, serralharia), publicados sem deploy de código.
 - Áudio TTS pré-gerado por termo e frase, armazenado com cache longo; fallback para a síntese de voz do navegador.
 - Exercícios corrigidos **no servidor**; respostas nunca enviadas ao cliente antes do envio.
 - SRS (SM-2 ou FSRS); sequências e XP com proteção básica contra manipulação.
@@ -381,6 +406,7 @@ Containers gerenciados com 2 instâncias pequenas, Postgres gerenciado pequeno c
 | **3.5 Observabilidade e resposta** | Logs/métricas/alertas, runbooks, plano de incidentes, backups testados | Simulação de incidente e de restauração |
 | **3.6 Pentest e go-live do piloto** | Pentest externo, correções críticas e altas | Zero vulnerabilidades críticas/altas abertas |
 | **4 Piloto** | 50–100 profissionais, 5–10 empresas | Métricas do briefing medidas |
+| **4.1 Taxonomia de ofícios** (antes do piloto) | Tabelas de ofícios e competências, esquemas de perfil por ofício, pesos de matching por ofício, migração dos dados do MVP, conteúdo e materiais de serralharia e soldadura | Os quatro ofícios de lançamento cadastráveis, com CV e matching próprios |
 | **5 Lançamento** | Pagamentos (PSP com tokenização), app/PWA, verificação de empresas em escala, FR completo na aplicação | — |
 
 ## PARTE H: DECISÕES QUE VOCÊ DEVE CONDUZIR (ADRs INICIAIS)
@@ -395,6 +421,7 @@ Containers gerenciados com 2 instâncias pequenas, Postgres gerenciado pequeno c
 8. ADR-008: analytics com privacidade.
 9. ADR-009: monetização compatível com a proibição de cobrar taxas aos trabalhadores.
 10. ADR-010: enquadramento do matching no AI Act e governança.
+11. ADR-011: modelo de ofícios extensível (taxonomia, esquemas de perfil por ofício, uso de códigos ESCO, critérios para abrir um novo ofício).
 
 ---
 
