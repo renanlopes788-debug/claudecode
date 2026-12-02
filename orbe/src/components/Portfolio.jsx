@@ -148,7 +148,7 @@ export default function Portfolio() {
       <div className="work-pin">
         <div className="wrap work-head grid">
           <div className="work-head-title">
-            <p className="label" data-reveal="fade"><span className="num">(02)</span> {t.work.label}</p>
+            <p className="label" data-reveal="fade"><span className="num">(03)</span> {t.work.label}</p>
             <h2 id="work-title" className="h1" data-reveal="lines">
               <Lines lines={t.work.title} italic={[1]} indent={{ 1: '1.4em' }} />
             </h2>

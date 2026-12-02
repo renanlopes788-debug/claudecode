@@ -1,14 +1,15 @@
 // Français
 export default {
   meta: {
-    title: 'ORBE — Tuyauterie industrielle et chaudronnerie',
+    title: 'ORBE — Soudage, tuyauterie, chaudronnerie et serrurerie',
     description:
-      'ORBE forme les professionnels de la tuyauterie et de la chaudronnerie aux langues, transforme leur expérience en CV professionnel automatique et les met en relation avec des entreprises inscrites.',
+      'ORBE forme soudeurs, tuyauteurs, chaudronniers et serruriers-métalliers aux langues, transforme leur expérience en CV professionnel automatique et les met en relation avec des entreprises inscrites.',
   },
   nav: {
     skip: 'Aller au contenu',
     about: 'À propos',
     work: 'Portfolio',
+    trades: 'Métiers',
     services: 'Plateforme',
     contact: 'Contact',
     login: 'Connexion',
@@ -19,7 +20,7 @@ export default {
   },
   loader: 'Préparation de l’atelier',
   hero: {
-    kicker: 'Tuyauterie industrielle · Chaudronnerie · Métallurgie',
+    kicker: 'Soudage · Tuyauterie · Chaudronnerie · Serrurerie',
     title: ['Le métier', 'sans', 'frontières.'],
     lead:
       'Nous enseignons les langues techniques, transformons votre expérience en CV professionnel et relions votre travail aux bonnes entreprises. Un seul accès, tout le parcours.',
@@ -28,12 +29,12 @@ export default {
     scroll: 'Défiler · Explorer · ',
     index: 'N° 01',
     place: 'Lisbonne — Portugal',
-    alt: 'Soudeur masqué soudant une pièce métallique, avec des étincelles au premier plan.',
+    alt: 'Soudeur travaillant sur une charpente métallique dans un hall de fabrication, avec des étincelles.',
   },
   intro: {
     label: 'Qui sommes-nous',
     statement:
-      'ORBE est une entreprise de métallurgie hautement spécialisée. Nous unissons technologie et main-d’œuvre technique qualifiée pour que chaque tuyauteur, soudeur et chaudronnier aille là où son métier le mérite.',
+      'ORBE est une entreprise de métallurgie hautement spécialisée. Nous unissons technologie et main-d’œuvre technique qualifiée pour que chaque soudeur, tuyauteur, chaudronnier et serrurier-métallier aille là où son métier le mérite.',
     body: [
       'Nous connaissons le chantier de l’intérieur : les isométriques, les arrêts programmés, la pression des inspections. La plateforme est née de là — de l’absence d’un vrai pont entre professionnels qualifiés et entreprises qui ont besoin d’eux, dans tous les pays.',
       'La technologie s’occupe du répétitif : le CV, la mise en relation, l’envoi. Les personnes s’occupent du reste.',
@@ -41,7 +42,7 @@ export default {
     missionLabel: 'Mission',
     mission: 'Valoriser le travail technique, avec rigueur, dans toutes les langues.',
     stats: [
-      { n: '06', label: 'métiers techniques — du tuyauteur au projeteur' },
+      { n: '04', label: 'métiers au lancement — soudeur, tuyauteur, chaudronnier, serrurier' },
       { n: 'A1—B2', label: 'parcours d’anglais et de français technique' },
       { n: '03', label: 'langues pour le CV automatique : PT, EN, FR' },
       { n: '01', label: 'accès individuel pour tout le parcours' },
@@ -130,24 +131,24 @@ export default {
         alt: 'Site industriel éclairé la nuit, avec vapeur et cheminée.',
       },
       {
-        img: 'large-shaft',
-        title: 'Composants de grande taille',
-        material: 'Acier forgé · Ø 900 mm',
-        scope: 'Assemblage à ±0,1 mm',
-        place: 'Lisbonne, PT',
-        year: '2024',
-        alt: 'Technicien en gilet orange à côté d’un très grand arbre métallique.',
+        img: 'metal-structure',
+        title: 'Charpente métallique de hall',
+        material: 'Acier S275 et S355 · profilés IPE et HEB',
+        scope: 'EN 1090-2 EXC2 · soudage MAG et montage',
+        place: 'Leiria, PT',
+        year: '2025',
+        alt: 'Serrurier-métallier soudant une ossature en profilés dans un atelier.',
       },
     ],
   },
   services: {
     label: 'La plateforme',
     title: ['Quatre outils,', 'un seul parcours.'],
-    lead: 'Tout ce dont un professionnel de la tuyauterie et de la chaudronnerie a besoin pour évoluer — et tout ce dont une entreprise a besoin pour le trouver.',
+    lead: 'Tout ce dont un soudeur, tuyauteur, chaudronnier ou serrurier a besoin pour évoluer — et tout ce dont une entreprise a besoin pour le trouver.',
     items: [
       {
         title: 'Anglais et français techniques',
-        text: 'Du vocabulaire des vannes et des brides jusqu’à l’entretien d’embauche. Leçons courtes de A1 à B2, glossaire illustré avec audio, flashcards à répétition espacée et pratique orale enregistrée.',
+        text: 'Du vocabulaire du soudage, des brides et des profilés jusqu’à l’entretien d’embauche. Leçons courtes de A1 à B2, glossaire illustré avec audio, flashcards à répétition espacée et pratique orale enregistrée.',
         tags: ['Anglais', 'Français', 'A1—B2', 'Certificat'],
         img: 'drawing-review',
         alt: 'Deux techniciens casqués étudiant un plan ensemble.',
@@ -168,7 +169,7 @@ export default {
       },
       {
         title: 'Bibliothèque technique',
-        text: 'Manuels, tableaux de schedules et de classes de brides, checklists, glossaire EN—PT—FR et modèles de rapport journalier. Recherche, favoris et téléchargements PDF.',
+        text: 'Manuels, tableaux de schedules, brides et profilés, symboles de soudage, checklists, glossaire EN—PT—FR et modèles de rapport journalier. Recherche, favoris et téléchargements PDF.',
         tags: ['Manuels', 'Tableaux', 'Glossaire', 'Outils'],
         img: 'drawings',
         alt: 'Vue du dessus d’un bureau avec plans techniques et outils.',
@@ -204,7 +205,7 @@ export default {
     items: [
       {
         title: 'Focus technique',
-        text: 'Conçu pour la tuyauterie et la chaudronnerie. Chaque leçon, champ de profil et filtre parle la langue du chantier : procédés, positions, normes, schedules.',
+        text: 'Conçu pour le soudage, la tuyauterie, la chaudronnerie et la serrurerie. Chaque leçon, champ de profil et filtre parle la langue du chantier et de l’atelier : procédés, positions, normes, profilés, schedules.',
       },
       {
         title: 'Automatisation maîtrisée',
@@ -223,6 +224,19 @@ export default {
     quote: 'Un bon soudeur lit un plan comme on lit une langue. Nous enseignons les deux.',
     quoteBy: 'ORBE',
     alt: 'Intérieur d’un hall de fabrication à structure métallique, en lumière naturelle.',
+  },
+  trades: {
+    label: 'Métiers',
+    title: ['Les métiers', 'du métal.'],
+    lead: 'Nous commençons par quatre métiers qui travaillent côte à côte sur chaque chantier et dans chaque atelier. D’autres suivront.',
+    marquee: 'Soudage — Tuyauterie — Chaudronnerie — Serrurerie — ',
+    more: 'D’autres métiers techniques bientôt.',
+    items: [
+      { name: 'Soudeur', text: 'Arc, racine et finition. Qualifications ISO 9606 et ASME IX, positions jusqu’à 6G.', tags: ['SMAW', 'GTAW', 'GMAW', '6G'], img: 'trade-welder', alt: 'Soudeur masqué soudant à l’arc.' },
+      { name: 'Tuyauteur', text: 'Isométriques, spools et lignes de process, du traçage à l’épreuve hydraulique.', tags: ['ASME B31.3', 'B16.5', 'Spools'], img: 'piping-stainless', alt: 'Lignes de tuyauterie en inox dans une installation de process.' },
+      { name: 'Chaudronnier', text: 'Tôle, réservoirs et chaudières. Traçage, découpe, roulage et assemblage.', tags: ['ASME VIII', 'API 650', 'Tôle'], img: 'trade-boilermaker', alt: 'Chaudronnier découpant une tôle épaisse avec des étincelles.' },
+      { name: 'Serrurier-métallier', text: 'Charpentes, profilés et menuiserie métallique. Découpe, pliage, soudage et montage.', tags: ['EN 1090', 'Profilés', 'Charpentes'], img: 'trade-metalworker', alt: 'Serrurier-métallier soudant sur la charpente d’un bâtiment.' },
+    ],
   },
   contact: {
     label: 'Contact',

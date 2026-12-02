@@ -36,7 +36,7 @@ export default function Services() {
       <div className="wrap">
         <div className="grid svc-head">
           <div className="svc-head-title">
-            <p className="label" data-reveal="fade"><span className="num">(03)</span> {t.services.label}</p>
+            <p className="label" data-reveal="fade"><span className="num">(04)</span> {t.services.label}</p>
             <h2 id="svc-title" className="h1" data-reveal="lines">
               <Lines lines={t.services.title} italic={[1]} />
             </h2>

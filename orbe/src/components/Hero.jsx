@@ -49,9 +49,10 @@ export default function Hero({ onSection, onLogin }) {
   return (
     <section ref={root} className="hero on-dark" aria-labelledby="hero-title">
       <div className="hero-media-wrap">
-        <Picture name="hero-welder" alt={t.hero.alt} priority sizes="100vw" className="hero-media" />
+        <Picture name="hero-workshop" alt={t.hero.alt} priority sizes="100vw" className="hero-media" />
       </div>
       <div className="hero-shade" aria-hidden="true" />
+      <div className="hero-grain" aria-hidden="true" />
 
       <div className="hero-content wrap">
         <div className="hero-top">

@@ -586,5 +586,82 @@
   "en": "misalignment",
   "pt": "desalinhamento",
   "fr": "désalignement"
+ },
+ {
+  "id": "steel-section",
+  "category": "metalwork",
+  "en": "steel section",
+  "pt": "perfil metálico",
+  "fr": "profilé métallique"
+ },
+ {
+  "id": "i-beam",
+  "category": "metalwork",
+  "en": "I-beam (IPE)",
+  "pt": "viga IPE",
+  "fr": "poutrelle IPE"
+ },
+ {
+  "id": "angle-section",
+  "category": "metalwork",
+  "en": "angle section",
+  "pt": "cantoneira",
+  "fr": "cornière"
+ },
+ {
+  "id": "press-brake",
+  "category": "metalwork",
+  "en": "press brake",
+  "pt": "quinadora",
+  "fr": "presse plieuse"
+ },
+ {
+  "id": "guillotine",
+  "category": "metalwork",
+  "en": "guillotine shear",
+  "pt": "guilhotina",
+  "fr": "cisaille guillotine"
+ },
+ {
+  "id": "bolted-joint",
+  "category": "metalwork",
+  "en": "bolted connection",
+  "pt": "ligação aparafusada",
+  "fr": "assemblage boulonné"
+ },
+ {
+  "id": "galvanizing",
+  "category": "metalwork",
+  "en": "hot-dip galvanizing",
+  "pt": "galvanização a quente",
+  "fr": "galvanisation à chaud"
+ },
+ {
+  "id": "handrail",
+  "category": "metalwork",
+  "en": "handrail",
+  "pt": "corrimão",
+  "fr": "main courante"
+ },
+ {
+  "id": "fillet-weld",
+  "category": "welding",
+  "en": "fillet weld",
+  "pt": "soldadura de ângulo",
+  "fr": "soudure d’angle"
+ },
+ {
+  "id": "butt-weld",
+  "category": "welding",
+  "en": "butt weld",
+  "pt": "soldadura topo a topo",
+  "fr": "soudure bout à bout"
+ },
+ {
+  "id": "mig-mag",
+  "category": "welding",
+  "en": "MIG/MAG welding (GMAW)",
+  "pt": "soldadura MIG/MAG",
+  "fr": "soudage MIG/MAG"
  }
 ]

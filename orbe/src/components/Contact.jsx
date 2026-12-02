@@ -128,7 +128,7 @@ export default function Contact({ onRegister }) {
         <Picture name="plant-night" alt="" sizes="100vw" />
       </div>
       <div className="wrap section">
-        <p className="label" data-reveal="fade"><span className="num">(05)</span> {t.contact.label}</p>
+        <p className="label" data-reveal="fade"><span className="num">(06)</span> {t.contact.label}</p>
         <h2 id="contact-title" className="display contact-title" data-reveal="lines">
           <Lines lines={t.contact.title} italic={[1]} indent={{ 1: '1.2em' }} />
         </h2>

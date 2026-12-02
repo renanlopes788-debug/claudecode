@@ -21,7 +21,12 @@ const u = (id) => `https://images.unsplash.com/photo-${id}?w=2600&q=85&fm=jpg`;
 const p = (id) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=2600`;
 
 export const SOURCES = [
-  { name: 'hero-welder', url: u('1504328345606-18bbc8c9d7d1'), widths: [768, 1280, 1920, 2560] },
+  // Hero: welder in a structural steel fabrication hall — welding, structures and workshop in one frame
+  { name: 'hero-workshop', url: p('17406672'), widths: [768, 1280, 1920, 2560] },
+  { name: 'trade-welder', url: p('9729626') },
+  { name: 'trade-boilermaker', url: p('29543207') },
+  { name: 'trade-metalworker', url: p('31436895') },
+  { name: 'metal-structure', url: p('15209789') },
   { name: 'craftsman', url: p('3846508') },
   { name: 'piping-stainless', url: u('1513828583688-c52646db42da') },
   { name: 'fabrication-hall', url: p('236698'), widths: [768, 1280, 1920, 2560] },

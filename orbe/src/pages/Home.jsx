@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import Header, { SECTIONS } from '../components/Header.jsx';
 import Hero from '../components/Hero.jsx';
 import Intro from '../components/Intro.jsx';
+import Trades from '../components/Trades.jsx';
 import Portfolio from '../components/Portfolio.jsx';
 import Services from '../components/Services.jsx';
 import CutCalculator from '../components/CutCalculator.jsx';
@@ -34,6 +35,7 @@ export default function Home({ onLogin, onRegister }) {
       <main id="conteudo">
         <Hero onSection={onSection} onLogin={() => onRegister(false)} />
         <Intro />
+        <Trades />
         <Portfolio />
         <Services />
         <CutCalculator />

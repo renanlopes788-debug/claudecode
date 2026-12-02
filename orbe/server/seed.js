@@ -85,6 +85,16 @@ export async function seed({ withMaterials = true } = {}) {
       langs: [['pt', 'native'], ['es', 'B2']],
     }, { sending: false });
 
+    ids.paulo = pro('paulo.rocha@orbe.test', 'Paulo Rocha', {
+      headline: 'Serralheiro · estruturas metálicas e caixilharia', phone: '+351 915 000 404', nationality: 'Portuguesa', country: 'Portugal', city: 'Leiria',
+      trade: 'metalworker', years: 11, materials: ['carbon_steel', 'galvanized', 'aluminium', 'stainless'], min: null, max: null, processes: ['GMAW', 'SMAW'], positions: ['2F', '3F', '4F', '2G'],
+      standards: ['EN 1090-2', 'EN ISO 9606-1'], availability: '30d', mobility: ['France', 'Belgium', 'Luxembourg'], relocation: false, salary: 2600,
+      summary: 'Serralheiro com 11 anos em estruturas metálicas, coberturas e caixilharia. Leitura de desenho, corte, quinagem, soldadura MAG e montagem em obra.',
+      experiences: [['Metalúrgica do Lis', 'Serralheiro chefe de equipa', 'Leiria, PT', '2019-03-01', null, 'Estruturas de naves industriais EN 1090-2 EXC2, perfis IPE e HEB, ligações aparafusadas e soldadas.'], ['Serralharia Central', 'Serralheiro', 'Pombal, PT', '2014-06-01', '2019-02-01', 'Portões, guardas, escadas e caixilharia em aço e alumínio.']],
+      certs: [['ISO 9606-1 135 P FW FM1 S', 'ISQ', 'ISQ-90211', '2024-09-01', '2027-09-01'], ['Trabalhos em altura', 'APSEI', 'ALT-882', '2025-01-15', '2028-01-15']],
+      langs: [['pt', 'native'], ['fr', 'A2']],
+    }, { sending: false });
+
     // Companies
     const company = (name, sector, country, city, email, contact, owner, registered = 1, status = 'new') => {
       const id = uid();
@@ -105,6 +115,7 @@ export async function seed({ withMaterials = true } = {}) {
     vac(ids.normandie, 'Soudeur tuyauteur 6G — arrêt raffinerie', 'welder', 'France', 'Le Havre', { certifications: ['9606-1'], processes: ['GTAW', 'SMAW'], positions: ['6G'], standards: ['ASME B31.3'], materials: ['carbon_steel', 'chrome_moly'], minYears: 5, languages: [{ language: 'fr', level: 'A2' }] }, '2027-02-01', '6 semaines', 12);
     vac(ids.rhein, 'Pipe welder — stainless process lines', 'welder', 'Germany', 'Ludwigshafen', { certifications: ['9606-1'], processes: ['GTAW'], positions: ['6G'], materials: ['stainless'], minYears: 4, languages: [{ language: 'en', level: 'A2' }] }, '2027-01-15', '4 months', 6);
     vac(ids.atlantico, 'Tubista — montagem de racks', 'pipefitter', 'Portugal', 'Sines', { standards: ['ASME B31.3', 'ASME B16.5'], materials: ['carbon_steel'], minYears: 5 }, '2027-01-10', '3 meses', 8);
+    vac(ids.atlantico, 'Serralheiro — estruturas metálicas', 'metalworker', 'Portugal', 'Sines', { certifications: ['9606-1'], processes: ['GMAW'], standards: ['EN 1090-2'], materials: ['carbon_steel', 'galvanized'], minYears: 5 }, '2027-02-15', '4 meses', 5);
     vac(ids.rhein, 'Pipefitter — rack installation', 'pipefitter', 'Germany', 'Ludwigshafen', { standards: ['ASME B31.3'], minYears: 6, languages: [{ language: 'en', level: 'B1' }] }, '2027-03-01', '6 months', 4);
 
     run("INSERT INTO crm_notes (id, company_id, author_id, body) VALUES (?,?,?,?)", uid(), ids.normandie, ids.hr, 'Chamada com Julien: precisam de 12 soldadores 6G para a paragem de fevereiro. Enviar perfis com francês A2+.');

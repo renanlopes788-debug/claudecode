@@ -9,6 +9,7 @@ import '../styles/header.css';
 
 export const SECTIONS = [
   { id: 'sobre', key: 'about' },
+  { id: 'oficios', key: 'trades' },
   { id: 'portfolio', key: 'work' },
   { id: 'plataforma', key: 'services' },
   { id: 'contacto', key: 'contact' },

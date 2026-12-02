@@ -537,6 +537,90 @@
         },
         "model": "Aujourd’hui, nous avons monté deux spools et soudé huit joints. Nous avons perdu une heure en attendant la grue."
        }
+      },
+      {
+       "slug": "metalwork-structures",
+       "title": {
+        "pt": "Serralharia e estruturas",
+        "en": "Metalwork and structures"
+       },
+       "topic": "metalwork",
+       "intro": {
+        "pt": "Profilés, découpe, pliage et assemblages: o vocabulário do serrurier-métallier na oficina e na obra.",
+        "en": "Profilés, découpe, pliage and assemblages: the serrurier-métallier’s vocabulary in the shop and on site."
+       },
+       "vocab": [
+        "steel-section",
+        "i-beam",
+        "angle-section",
+        "press-brake",
+        "guillotine",
+        "bolted-joint",
+        "galvanizing",
+        "fillet-weld",
+        "mig-mag",
+        "handrail"
+       ],
+       "phrases": [
+        {
+         "t": "Coupe la cornière à mille deux cents millimètres.",
+         "pt": "Corta a cantoneira a mil e duzentos milímetros.",
+         "en": "Cut the angle section to 1,200 millimetres."
+        },
+        {
+         "t": "Plie la tôle à quatre-vingt-dix degrés sur la presse plieuse.",
+         "pt": "Dobra a chapa a noventa graus na quinadora.",
+         "en": "Bend the plate to ninety degrees on the press brake."
+        },
+        {
+         "t": "La poutrelle est une IPE deux cents, galvanisée à chaud.",
+         "pt": "A viga é uma IPE 200, galvanizada a quente.",
+         "en": "The beam is an IPE 200, hot-dip galvanized."
+        },
+        {
+         "t": "Fais une soudure d’angle de six millimètres sur tout le pourtour.",
+         "pt": "Faz uma soldadura de ângulo de seis milímetros em todo o contorno.",
+         "en": "Make a six millimetre fillet weld all around."
+        },
+        {
+         "t": "Serre les boulons après avoir aligné l’ossature.",
+         "pt": "Aperta os parafusos depois de alinhar a estrutura.",
+         "en": "Tighten the bolts after aligning the frame."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Plie la tôle sur la ___.",
+         "options": [
+          "presse plieuse",
+          "cisaille guillotine",
+          "main courante"
+         ],
+         "answer": "presse plieuse"
+        },
+        {
+         "type": "fill",
+         "text": "Fais une soudure d’___ de six millimètres.",
+         "options": [
+          "angle",
+          "bout",
+          "boulon"
+         ],
+         "answer": "angle"
+        },
+        {
+         "type": "order",
+         "answer": "La poutrelle est galvanisée à chaud"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Explique como preparar e montar uma guarda metálica.",
+         "en": "Explain how to prepare and install a steel handrail."
+        },
+        "model": "D’abord on coupe les profilés et on plie les tôles. Ensuite on soude les poteaux, on fait galvaniser les pièces et on boulonne la main courante sur le chantier."
+       }
       }
      ]
     }

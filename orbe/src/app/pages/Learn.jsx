@@ -30,7 +30,7 @@ export function SayButton({ text, lang, label }) {
 const CAT_ICON = {
   safety: 'M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6l-8-3Z', tools: 'M14 6l4 4-9 9H5v-4l9-9Zm2-2 4 4', pipe: 'M3 9h18v6H3zM7 9v6M17 9v6', fittings: 'M4 14V8a4 4 0 0 1 4-4h6M4 14h6v6M14 4v6h6',
   flanges: 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 5a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z', valves: 'M3 9v6l9-3-9-3Zm18 0v6l-9-3 9-3ZM12 12V5m-3 0h6', drawings: 'M4 18 12 4l8 14H4Zm4-4h8',
-  welding: 'M4 20 14 10m2-6 4 4-6 6-4-4 6-6ZM4 16l2 2', inspection: 'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm5 11 5 5', work: 'M4 8h16v11H4zM9 8V5h6v3',
+  welding: 'M4 20 14 10m2-6 4 4-6 6-4-4 6-6ZM4 16l2 2', metalwork: 'M5 5h14M5 19h14M12 5v14M8 5v3M16 5v3M8 16v3M16 16v3', inspection: 'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12Zm5 11 5 5', work: 'M4 8h16v11H4zM9 8V5h6v3',
 };
 export const CatIcon = ({ cat, size = 40 }) => (
   <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden="true" style={{ color: 'var(--earth)' }}>

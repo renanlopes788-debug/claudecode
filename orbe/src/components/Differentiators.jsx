@@ -45,7 +45,7 @@ export default function Differentiators() {
     <section ref={root} className="diff" aria-labelledby="diff-title">
       <div className="wrap section grid diff-grid">
         <div className="diff-intro">
-          <p className="label" data-reveal="fade"><span className="num">(04)</span> {t.diff.label}</p>
+          <p className="label" data-reveal="fade"><span className="num">(05)</span> {t.diff.label}</p>
           <h2 id="diff-title" className="h1" data-reveal="lines">
             <Lines lines={t.diff.title} italic={[1]} />
           </h2>

@@ -537,6 +537,90 @@
         },
         "model": "Today we installed two spools and welded eight joints. We lost one hour waiting for the crane."
        }
+      },
+      {
+       "slug": "metalwork-structures",
+       "title": {
+        "pt": "Serralharia e estruturas",
+        "en": "Metalwork and structures"
+       },
+       "topic": "metalwork",
+       "intro": {
+        "pt": "Perfis, cortes, dobras e ligações: o vocabulário do serralheiro na oficina e na montagem em obra.",
+        "en": "Sections, cuts, bends and connections: the metalworker’s vocabulary in the shop and on site."
+       },
+       "vocab": [
+        "steel-section",
+        "i-beam",
+        "angle-section",
+        "press-brake",
+        "guillotine",
+        "bolted-joint",
+        "galvanizing",
+        "fillet-weld",
+        "mig-mag",
+        "handrail"
+       ],
+       "phrases": [
+        {
+         "t": "Cut the angle section to one thousand two hundred millimetres.",
+         "pt": "Corte a cantoneira a mil e duzentos milímetros.",
+         "en": "Cut the angle section to one thousand two hundred millimetres."
+        },
+        {
+         "t": "Bend the plate on the press brake to ninety degrees.",
+         "pt": "Dobre a chapa na quinadora a noventa graus.",
+         "en": "Bend the plate on the press brake to ninety degrees."
+        },
+        {
+         "t": "The beam is an IPE two hundred, hot-dip galvanized.",
+         "pt": "A viga é uma IPE 200, galvanizada a quente.",
+         "en": "The beam is an IPE two hundred, hot-dip galvanized."
+        },
+        {
+         "t": "Weld a six millimetre fillet weld all around.",
+         "pt": "Faça uma soldadura de ângulo de seis milímetros em todo o contorno.",
+         "en": "Weld a six millimetre fillet weld all around."
+        },
+        {
+         "t": "Torque the bolts after the frame is aligned.",
+         "pt": "Aperte os parafusos depois de alinhar a estrutura.",
+         "en": "Torque the bolts after the frame is aligned."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Bend the plate on the ___ to ninety degrees.",
+         "options": [
+          "press brake",
+          "guillotine",
+          "handrail"
+         ],
+         "answer": "press brake"
+        },
+        {
+         "type": "fill",
+         "text": "Weld a six millimetre ___ weld all around.",
+         "options": [
+          "fillet",
+          "butt",
+          "bolted"
+         ],
+         "answer": "fillet"
+        },
+        {
+         "type": "order",
+         "answer": "The beam is hot-dip galvanized"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Explique a um colega como preparar e montar uma guarda metálica.",
+         "en": "Explain to a colleague how to prepare and install a steel handrail."
+        },
+        "model": "First we cut the sections and bend the plates. Then we weld the posts with fillet welds, galvanize the parts and bolt the handrail on site."
+       }
       }
      ]
     }

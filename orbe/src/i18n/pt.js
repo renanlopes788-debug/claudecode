@@ -1,14 +1,15 @@
 // Português (Portugal) — idioma por defeito
 export default {
   meta: {
-    title: 'ORBE — Tubagem industrial e caldeiraria',
+    title: 'ORBE — Soldadura, tubagem, caldeiraria e serralharia',
     description:
-      'A ORBE forma profissionais de tubagem e caldeiraria em línguas, transforma a sua experiência num CV profissional automático e liga-os a empresas registadas.',
+      'A ORBE forma soldadores, tubistas, caldeireiros e serralheiros em línguas, transforma a sua experiência num CV profissional automático e liga-os a empresas registadas.',
   },
   nav: {
     skip: 'Saltar para o conteúdo',
     about: 'Sobre',
     work: 'Portfólio',
+    trades: 'Ofícios',
     services: 'Plataforma',
     contact: 'Contacto',
     login: 'Entrar',
@@ -19,7 +20,7 @@ export default {
   },
   loader: 'A preparar a oficina',
   hero: {
-    kicker: 'Tubagem industrial · Caldeiraria · Metalomecânica',
+    kicker: 'Soldadura · Tubagem · Caldeiraria · Serralharia',
     title: ['O ofício', 'sem', 'fronteiras.'],
     lead:
       'Ensinamos línguas técnicas, transformamos a sua experiência num CV profissional e ligamos o seu trabalho às empresas certas. Um só acesso, todo o percurso.',
@@ -28,12 +29,12 @@ export default {
     scroll: 'Descer · Explorar · ',
     index: 'N.º 01',
     place: 'Lisboa — Portugal',
-    alt: 'Soldador com máscara a soldar uma peça metálica, com faíscas em primeiro plano.',
+    alt: 'Soldador a trabalhar numa estrutura metálica dentro de uma nave de fabrico, com faíscas.',
   },
   intro: {
     label: 'Quem somos',
     statement:
-      'A ORBE é uma empresa de metalomecânica altamente especializada. Unimos tecnologia e mão de obra técnica qualificada para que cada tubista, soldador e caldeireiro chegue onde o seu ofício merece.',
+      'A ORBE é uma empresa de metalomecânica altamente especializada. Unimos tecnologia e mão de obra técnica qualificada para que cada soldador, tubista, caldeireiro e serralheiro chegue onde o seu ofício merece.',
     body: [
       'Conhecemos a obra por dentro: os isométricos, as paragens programadas, a pressão das inspeções. Foi daí que nasceu a plataforma — da falta de uma ponte séria entre profissionais qualificados e as empresas que precisam deles, em qualquer país.',
       'A tecnologia trata do repetitivo: o CV, a correspondência, o envio. As pessoas tratam do resto.',
@@ -41,7 +42,7 @@ export default {
     missionLabel: 'Missão',
     mission: 'Valorizar o trabalho técnico, com rigor, em qualquer língua.',
     stats: [
-      { n: '06', label: 'ofícios técnicos — do tubista ao projetista' },
+      { n: '04', label: 'ofícios no lançamento — soldador, tubista, caldeireiro, serralheiro' },
       { n: 'A1—B2', label: 'percurso de inglês e francês técnico' },
       { n: '03', label: 'línguas para o CV automático: PT, EN, FR' },
       { n: '01', label: 'acesso individual para todo o percurso' },
@@ -130,24 +131,24 @@ export default {
         alt: 'Unidade industrial iluminada à noite, com vapor e chaminé.',
       },
       {
-        img: 'large-shaft',
-        title: 'Componentes de grande porte',
-        material: 'Aço forjado · Ø 900 mm',
-        scope: 'Montagem com tolerância ±0,1 mm',
-        place: 'Lisboa, PT',
-        year: '2024',
-        alt: 'Técnico de colete laranja junto a um veio metálico de grandes dimensões.',
+        img: 'metal-structure',
+        title: 'Estrutura metálica de nave',
+        material: 'Aço S275 e S355 · perfis IPE e HEB',
+        scope: 'EN 1090-2 EXC2 · soldadura MAG e montagem',
+        place: 'Leiria, PT',
+        year: '2025',
+        alt: 'Serralheiro a soldar uma estrutura de perfis metálicos numa oficina.',
       },
     ],
   },
   services: {
     label: 'A plataforma',
     title: ['Quatro ferramentas,', 'um só percurso.'],
-    lead: 'Tudo o que um profissional de tubagem e caldeiraria precisa para crescer — e tudo o que uma empresa precisa para o encontrar.',
+    lead: 'Tudo o que um soldador, tubista, caldeireiro ou serralheiro precisa para crescer — e tudo o que uma empresa precisa para o encontrar.',
     items: [
       {
         title: 'Inglês e francês técnicos',
-        text: 'Do vocabulário de válvulas e flanges à entrevista de emprego. Lições curtas do A1 ao B2, glossário ilustrado com áudio, flashcards com repetição espaçada e prática oral gravada.',
+        text: 'Do vocabulário de soldadura, flanges e perfis metálicos à entrevista de emprego. Lições curtas do A1 ao B2, glossário ilustrado com áudio, flashcards com repetição espaçada e prática oral gravada.',
         tags: ['Inglês', 'Francês', 'A1—B2', 'Certificado'],
         img: 'drawing-review',
         alt: 'Dois técnicos de capacete a analisar um desenho em conjunto.',
@@ -168,7 +169,7 @@ export default {
       },
       {
         title: 'Biblioteca técnica',
-        text: 'Manuais, tabelas de schedules e classes de flanges, checklists, glossário EN—PT—FR e modelos de relatório diário. Pesquisável, com favoritos e downloads em PDF.',
+        text: 'Manuais, tabelas de schedules, flanges e perfis, símbolos de soldadura, checklists, glossário EN—PT—FR e modelos de relatório diário. Pesquisável, com favoritos e downloads em PDF.',
         tags: ['Manuais', 'Tabelas', 'Glossário', 'Ferramentas'],
         img: 'drawings',
         alt: 'Vista de cima de uma secretária com desenhos técnicos e ferramentas.',
@@ -204,7 +205,7 @@ export default {
     items: [
       {
         title: 'Foco técnico',
-        text: 'Feito para tubagem e caldeiraria. Cada lição, campo de perfil e filtro fala a linguagem da obra: processos, posições, normas, schedules.',
+        text: 'Feito para soldadura, tubagem, caldeiraria e serralharia. Cada lição, campo de perfil e filtro fala a linguagem da obra e da oficina: processos, posições, normas, perfis, schedules.',
       },
       {
         title: 'Automação com controlo',
@@ -223,6 +224,19 @@ export default {
     quote: 'Um bom soldador lê um desenho como quem lê uma língua. Nós ensinamos as duas.',
     quoteBy: 'ORBE',
     alt: 'Interior de uma nave de fabrico com estrutura metálica e luz natural.',
+  },
+  trades: {
+    label: 'Ofícios',
+    title: ['Os ofícios', 'do metal.'],
+    lead: 'Começamos por quatro ofícios que trabalham lado a lado em qualquer obra ou oficina. Outros vão juntar-se.',
+    marquee: 'Soldadura — Tubagem — Caldeiraria — Serralharia — ',
+    more: 'Mais ofícios técnicos em breve.',
+    items: [
+      { name: 'Soldador', text: 'Arco, raiz e acabamento. Qualificações ISO 9606 e ASME IX, posições até 6G.', tags: ['SMAW', 'GTAW', 'GMAW', '6G'], img: 'trade-welder', alt: 'Soldador de máscara a soldar com arco elétrico.' },
+      { name: 'Tubista', text: 'Isométricos, spools e linhas de processo, do traçado ao teste hidrostático.', tags: ['ASME B31.3', 'B16.5', 'Spools'], img: 'piping-stainless', alt: 'Linhas de tubagem em aço inoxidável numa instalação de processo.' },
+      { name: 'Caldeireiro', text: 'Chapa, reservatórios e caldeiras. Traçagem, corte, calandragem e montagem.', tags: ['ASME VIII', 'API 650', 'Chapa'], img: 'trade-boilermaker', alt: 'Caldeireiro a cortar chapa grossa com faíscas.' },
+      { name: 'Serralheiro', text: 'Estruturas, perfis e caixilharia. Corte, quinagem, soldadura e montagem.', tags: ['EN 1090', 'Perfis', 'Estruturas'], img: 'trade-metalworker', alt: 'Serralheiro a soldar numa estrutura metálica de um edifício.' },
+    ],
   },
   contact: {
     label: 'Contacto',

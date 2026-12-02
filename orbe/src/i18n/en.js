@@ -1,14 +1,15 @@
 // English
 export default {
   meta: {
-    title: 'ORBE — Industrial piping and boilermaking',
+    title: 'ORBE — Welding, piping, boilermaking and metalwork',
     description:
-      'ORBE trains piping and boilermaking professionals in languages, turns their experience into an automatic professional CV and connects them with registered companies.',
+      'ORBE trains welders, pipefitters, boilermakers and metalworkers in languages, turns their experience into an automatic professional CV and connects them with registered companies.',
   },
   nav: {
     skip: 'Skip to content',
     about: 'About',
     work: 'Portfolio',
+    trades: 'Trades',
     services: 'Platform',
     contact: 'Contact',
     login: 'Log in',
@@ -19,7 +20,7 @@ export default {
   },
   loader: 'Preparing the workshop',
   hero: {
-    kicker: 'Industrial piping · Boilermaking · Metalworking',
+    kicker: 'Welding · Piping · Boilermaking · Metalwork',
     title: ['Craft', 'without', 'borders.'],
     lead:
       'We teach technical languages, turn your experience into a professional CV and connect your work with the right companies. One login, the whole journey.',
@@ -28,12 +29,12 @@ export default {
     scroll: 'Scroll · Explore · ',
     index: 'No. 01',
     place: 'Lisbon — Portugal',
-    alt: 'Welder in a mask welding a metal part, with sparks in the foreground.',
+    alt: 'Welder working on a steel structure inside a fabrication hall, with sparks.',
   },
   intro: {
     label: 'Who we are',
     statement:
-      'ORBE is a highly specialised metalworking company. We combine technology with qualified technical craftsmanship so that every pipefitter, welder and boilermaker gets where their trade deserves.',
+      'ORBE is a highly specialised metalworking company. We combine technology with qualified technical craftsmanship so that every welder, pipefitter, boilermaker and metalworker gets where their trade deserves.',
     body: [
       'We know the job from the inside: the isometrics, the shutdowns, the pressure of inspections. That is where the platform came from — the lack of a serious bridge between qualified professionals and the companies that need them, in any country.',
       'Technology handles the repetitive: the CV, the matching, the sending. People handle the rest.',
@@ -41,7 +42,7 @@ export default {
     missionLabel: 'Mission',
     mission: 'To value technical work, with rigour, in any language.',
     stats: [
-      { n: '06', label: 'technical trades — from pipefitter to designer' },
+      { n: '04', label: 'launch trades — welder, pipefitter, boilermaker, metalworker' },
       { n: 'A1—B2', label: 'technical English and French pathway' },
       { n: '03', label: 'languages for the automatic CV: PT, EN, FR' },
       { n: '01', label: 'individual login for the whole journey' },
@@ -130,24 +131,24 @@ export default {
         alt: 'Industrial plant lit up at night, with steam and a chimney.',
       },
       {
-        img: 'large-shaft',
-        title: 'Large-scale components',
-        material: 'Forged steel · Ø 900 mm',
-        scope: 'Assembly to ±0.1 mm tolerance',
-        place: 'Lisbon, PT',
-        year: '2024',
-        alt: 'Technician in an orange vest next to a very large metal shaft.',
+        img: 'metal-structure',
+        title: 'Steel-framed hall',
+        material: 'S275 and S355 steel · IPE and HEB sections',
+        scope: 'EN 1090-2 EXC2 · MAG welding and erection',
+        place: 'Leiria, PT',
+        year: '2025',
+        alt: 'Metalworker welding a frame of steel sections in a workshop.',
       },
     ],
   },
   services: {
     label: 'The platform',
     title: ['Four tools,', 'one journey.'],
-    lead: 'Everything a piping and boilermaking professional needs to grow — and everything a company needs to find them.',
+    lead: 'Everything a welder, pipefitter, boilermaker or metalworker needs to grow — and everything a company needs to find them.',
     items: [
       {
         title: 'Technical English and French',
-        text: 'From valve and flange vocabulary to the job interview. Short lessons from A1 to B2, an illustrated glossary with audio, spaced-repetition flashcards and recorded speaking practice.',
+        text: 'From welding, flange and steel-section vocabulary to the job interview. Short lessons from A1 to B2, an illustrated glossary with audio, spaced-repetition flashcards and recorded speaking practice.',
         tags: ['English', 'French', 'A1—B2', 'Certificate'],
         img: 'drawing-review',
         alt: 'Two technicians in hard hats reviewing a drawing together.',
@@ -168,7 +169,7 @@ export default {
       },
       {
         title: 'Technical library',
-        text: 'Handbooks, schedule and flange class tables, checklists, an EN—PT—FR glossary and daily report templates. Searchable, with bookmarks and PDF downloads.',
+        text: 'Handbooks, schedule, flange and section tables, welding symbols, checklists, an EN—PT—FR glossary and daily report templates. Searchable, with bookmarks and PDF downloads.',
         tags: ['Handbooks', 'Tables', 'Glossary', 'Tools'],
         img: 'drawings',
         alt: 'Top view of a desk with technical drawings and tools.',
@@ -204,7 +205,7 @@ export default {
     items: [
       {
         title: 'Technical focus',
-        text: 'Built for piping and boilermaking. Every lesson, profile field and filter speaks the language of the site: processes, positions, codes, schedules.',
+        text: 'Built for welding, piping, boilermaking and metalwork. Every lesson, profile field and filter speaks the language of the site and the shop: processes, positions, codes, sections, schedules.',
       },
       {
         title: 'Automation with control',
@@ -223,6 +224,19 @@ export default {
     quote: 'A good welder reads a drawing the way one reads a language. We teach both.',
     quoteBy: 'ORBE',
     alt: 'Interior of a fabrication hall with a steel structure and natural light.',
+  },
+  trades: {
+    label: 'Trades',
+    title: ['The trades', 'of steel.'],
+    lead: 'We start with four trades that work side by side on every site and in every shop. More will follow.',
+    marquee: 'Welding — Piping — Boilermaking — Metalwork — ',
+    more: 'More technical trades soon.',
+    items: [
+      { name: 'Welder', text: 'Arc, root and cap. ISO 9606 and ASME IX qualifications, positions up to 6G.', tags: ['SMAW', 'GTAW', 'GMAW', '6G'], img: 'trade-welder', alt: 'Welder in a helmet arc welding.' },
+      { name: 'Pipefitter', text: 'Isometrics, spools and process lines, from layout to hydrotest.', tags: ['ASME B31.3', 'B16.5', 'Spools'], img: 'piping-stainless', alt: 'Stainless steel piping runs in a process installation.' },
+      { name: 'Boilermaker', text: 'Plate, vessels and boilers. Layout, cutting, rolling and assembly.', tags: ['ASME VIII', 'API 650', 'Plate'], img: 'trade-boilermaker', alt: 'Boilermaker cutting heavy plate with sparks.' },
+      { name: 'Metalworker', text: 'Structures, sections and frames. Cutting, bending, welding and erection.', tags: ['EN 1090', 'Sections', 'Structures'], img: 'trade-metalworker', alt: 'Metalworker welding on the steel frame of a building.' },
+    ],
   },
   contact: {
     label: 'Contact',

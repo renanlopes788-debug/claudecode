@@ -12,12 +12,10 @@ import { parseJson, today } from '../lib/util.js';
  * Hard filters: professional unavailable, or a different trade with no relation → no match.
  */
 const RELATED = {
-  pipefitter: ['welder', 'supervisor'],
-  welder: ['pipefitter', 'boilermaker'],
-  boilermaker: ['fabricator', 'welder'],
-  fabricator: ['boilermaker'],
-  supervisor: ['pipefitter'],
-  designer: [],
+  welder: ['pipefitter', 'boilermaker', 'metalworker'],
+  pipefitter: ['welder'],
+  boilermaker: ['welder', 'metalworker'],
+  metalworker: ['welder', 'boilermaker'],
 };
 
 const norm = (s) => String(s || '').toLowerCase().replace(/[\s\-_.]/g, '');
