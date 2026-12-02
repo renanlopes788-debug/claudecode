@@ -74,7 +74,7 @@ export default function Hero({ onSection, onLogin }) {
             <p className="hero-lead" data-hero-fade>{t.hero.lead}</p>
             <div className="hero-ctas" data-hero-fade>
               <Magnetic>
-                <a href="/entrar" className="btn btn--light-solid" onClick={(e) => { e.preventDefault(); onLogin(); }}>
+                <a href="/app/registar" className="btn btn--light-solid" onClick={(e) => { e.preventDefault(); onLogin(); }}>
                   {t.hero.ctaPro}
                   <Arrow />
                 </a>

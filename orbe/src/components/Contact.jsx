@@ -99,20 +99,20 @@ function ContactForm() {
   );
 }
 
-export default function Contact({ onLogin }) {
+export default function Contact({ onRegister }) {
   const { t } = useI18n();
   const root = useRef(null);
   useReveal(root);
 
-  const Cta = ({ data, idx }) => (
+  const Cta = ({ data, idx, company }) => (
     <a
-      href="/entrar"
+      href={company ? '/app/registar?tipo=empresa' : '/app/registar'}
       className="contact-cta"
       data-reveal="fade"
       data-delay={idx * 0.1}
       onClick={(e) => {
         e.preventDefault();
-        onLogin();
+        onRegister(company);
       }}
     >
       <span className="micro">{data.kicker}</span>
@@ -135,7 +135,7 @@ export default function Contact({ onLogin }) {
 
         <div className="contact-ctas">
           <Cta data={t.contact.pro} idx={0} />
-          <Cta data={t.contact.company} idx={1} />
+          <Cta data={t.contact.company} idx={1} company />
         </div>
 
         <div className="grid contact-bottom">

@@ -10,7 +10,7 @@ import Contact from '../components/Contact.jsx';
 import Footer from '../components/Footer.jsx';
 import { ScrollTrigger, scrollToTarget } from '../lib/motion.js';
 
-export default function Home({ onLogin }) {
+export default function Home({ onLogin, onRegister }) {
   const [active, setActive] = useState(null);
   const onSection = (id) => scrollToTarget(id);
 
@@ -32,13 +32,13 @@ export default function Home({ onLogin }) {
     <>
       <Header onSection={onSection} onLogin={onLogin} active={active} />
       <main id="conteudo">
-        <Hero onSection={onSection} onLogin={onLogin} />
+        <Hero onSection={onSection} onLogin={() => onRegister(false)} />
         <Intro />
         <Portfolio />
         <Services />
         <CutCalculator />
         <Differentiators />
-        <Contact onLogin={onLogin} />
+        <Contact onLogin={onLogin} onRegister={onRegister} />
       </main>
       <Footer onSection={onSection} />
     </>

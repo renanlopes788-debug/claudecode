@@ -24,7 +24,8 @@ export function CurtainProvider({ children }) {
   // Intro loader
   useLayoutEffect(() => {
     const el = root.current;
-    if (reducedMotion()) {
+    // The intro plays on the editorial home only; application pages open straight away.
+    if (reducedMotion() || window.location.pathname !== '/') {
       gsap.set(el, { autoAlpha: 0 });
       setReady(true);
       return undefined;

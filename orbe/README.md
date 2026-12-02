@@ -1,41 +1,70 @@
-# ORBE — public website
+# ORBE
 
-Editorial website for ORBE: technical languages, automatic CV, company matching and a technical library for industrial piping and boilermaking professionals.
+Plataforma para profissionais de tubagem industrial e caldeiraria: línguas técnicas, CV automático, ligação a empresas registadas e biblioteca técnica, com um só login.
 
-## Run locally
+## Executar localmente
 
 ```bash
-npm install && npm run dev
+npm install
+npm run dev
 ```
 
-Open http://localhost:5173. Production build: `npm run build && npm run preview`.
+- Site e aplicação: http://localhost:5173
+- API: http://localhost:8787 (o Vite encaminha `/api`)
+- Na primeira execução são criados dados de demonstração. Todas as contas usam a palavra-passe `OrbeDemo#2026`:
 
-## Stack
+| Função | Email |
+| --- | --- |
+| Profissional | `joao.silva@orbe.test` (também `ana.costa@`, `carlos.mendes@`) |
+| Empresa | `recrutement@normandie.test` (também `jobs@rhein.test`, `rh@atlantico.test`) |
+| Equipa RH | `rh@orbe.test` |
+| Administração | `admin@orbe.test` |
 
-- React 18 + Vite 5, plain modern CSS (custom properties, no UI kit)
-- GSAP 3 + ScrollTrigger for scroll animation, Lenis for smooth scroll
-- Self-hosted variable fonts: Fraunces (display serif) and Inter Tight (text)
-- Images: AVIF + WebP, responsive `srcset`, blurred placeholders, lazy loading
+Em desenvolvimento, os emails ficam na caixa de saída: entre como admin › *Correio (dev)*.
 
-## Structure
+Outros comandos:
+
+```bash
+npm test            # 25 testes automáticos (unitários + API)
+npm run build       # build de produção do front end
+npm start           # produção: API + front end compilado em http://localhost:8787
+npm run db:reset    # apaga data/ (BD e ficheiros); os dados de demo são recriados no arranque seguinte
+npm run images      # volta a gerar as fotografias otimizadas
+```
+
+Requer Node.js 22.5 ou superior (usa o SQLite nativo do Node).
+
+## Arquitetura
 
 ```
-src/
-  i18n/            pt.js (default, PT-PT), en.js, fr.js: all site copy
-  lib/             i18n context, motion (GSAP/Lenis), router, scroll reveals
-  components/      Header, Hero, Intro, Portfolio (+ lightbox), Services,
-                   CutCalculator, Differentiators, Contact, Footer,
-                   Curtain (loader + page transitions), Cursor, Logo, Picture
-  pages/           Home, Login (lazy-loaded at /entrar)
-  styles/          tokens.css (design tokens), base.css, one file per section
-scripts/build-images.mjs   downloads, colour-grades and encodes the photography
+src/                    React + Vite + GSAP
+  components, pages     site público editorial (8 secções, PT/EN/FR)
+  app/                  aplicação, carregada à parte (lazy)
+    ui.jsx              design system (botões, campos, anel de progresso, tabelas, modais…)
+    pages/              painéis e ecrãs por função
+server/                 API Express
+  migrations/           esquema relacional (SQLite; portável para PostgreSQL)
+  routes/               auth, profile, cv, sending, public, company, hr, learn, library, admin, me
+  services/             matching, CV (HTML + PDF), envio, aprendizagem, biblioteca, email, armazenamento, antivírus
+  jobs/queue.js         fila de tarefas persistente (CV, emails, envio automático, validade de certificações)
+  content/<língua>/     pacotes de aprendizagem (nova língua = nova pasta, sem alterar código)
+tests/                  node:test
+docs/                   plano de testes, segurança e privacidade, guias de utilizador
 ```
 
-## Notes
+**Autenticação:** scrypt, sessões em cookie HttpOnly, verificação de email, recuperação, 2FA TOTP, bloqueio por tentativas, RBAC, CSRF.
+**CV:** gerado do perfil e portfólio em PT/EN/FR, 3 modelos editoriais, adaptado a cada vaga; versão web e PDF com as fontes da marca.
+**Matching:** pontuação explicável (ofício, certificações válidas, processos, posições com cobertura 6G, localização e mobilidade, normas, materiais, experiência, disponibilidade, línguas).
+**Envio automático:** consentimento explícito, preferências, limites, 90 dias entre envios à mesma empresa, link seguro de 30 dias, anulação de subscrição, histórico completo.
+**Línguas:** EN e FR, A1–B2, glossário EN-PT-FR com áudio (síntese de voz), exercícios corrigidos no servidor, flashcards SM-2, gravação de voz, certificados que atualizam o CV.
+**Biblioteca:** manual técnico, tabelas, checklists, glossário e modelos gerados em PDF; acessos gratuito, premium e curso; versões; estatísticas.
 
-- **Logo**: `src/components/Logo.jsx` is a vector redraw of the supplied mark. Swap in the official SVG there; every usage goes through that file.
-- **Languages**: PT-PT is the default. The choice is remembered, and `?lang=en` or `?lang=fr` forces a language. To add a language, add a dictionary and one line to `LANGS` in `src/lib/i18n.jsx`.
-- **Motion**: all animation is disabled under `prefers-reduced-motion`. The custom cursor only appears on devices with a fine pointer.
-- **Forms** (contact, newsletter, login) validate client-side only. They are connected to the backend in the MVP phase.
-- **Placeholders**: `contacto@orbe.pt`, social links and portfolio captions should be replaced with real data.
-- **Images**: `npm run images` regenerates `public/img` (needs network access to Unsplash and Pexels, plus `curl`).
+### Passar a produção
+
+Ver `docs/seguranca-e-privacidade.md` (secção F). Em resumo: PostgreSQL gerido, armazenamento de objetos (S3/R2/GCS), fornecedor de email com domínio verificado (SPF/DKIM/DMARC), ClamAV ativo, HTTPS, segredos fora do repositório e backups.
+
+## Marca e imagens
+
+- O logo em `src/components/Logo.jsx` é um redesenho vetorial do ficheiro fornecido. Para usar o ficheiro oficial, substitua-o aí: todas as utilizações passam por esse componente.
+- As fotografias são de licença livre (Unsplash/Pexels), ver `CREDITS.md`. As legendas do portfólio no site são exemplos até haver obra real dos profissionais.
+- Dados de exemplo a substituir: `contacto@orbe.pt` e as ligações para redes sociais.

@@ -2,8 +2,8 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
 export default defineConfig({
-  // relative asset URLs so the build also runs from a sub-path or a static preview host
-  base: './',
+  // Absolute paths for the real app (deep links like /app/cv). VITE_BASE=./ builds a static preview.
+  base: process.env.VITE_BASE || '/',
   plugins: [react()],
   server: {
     host: true,

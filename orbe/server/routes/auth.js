@@ -15,6 +15,7 @@ export const POLICY_VERSION = '2026-12';
 authenticator.options = { window: 1 };
 
 const r = Router();
+// Brute-force protection on credential and token endpoints only (not on session checks).
 const limiter = rateLimit({
   windowMs: 15 * 60 * 1000,
   limit: config.isTest ? 1000 : 30,
@@ -22,7 +23,7 @@ const limiter = rateLimit({
   legacyHeaders: false,
   message: { error: 'rate_limited' },
 });
-r.use(limiter);
+for (const p of ['/register', '/verify', '/login', '/login/2fa', '/forgot', '/reset', '/password', '/2fa/enable', '/2fa/disable']) r.post(p, limiter);
 
 function issueToken(userId, purpose, hours) {
   const token = randomToken();

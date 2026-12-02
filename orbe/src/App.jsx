@@ -1,17 +1,21 @@
-import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react';
+import { lazy, Suspense, useEffect, useLayoutEffect } from 'react';
 import Lenis from 'lenis';
 import { I18nProvider, useI18n } from './lib/i18n.jsx';
 import { gsap, ScrollTrigger, setLenis, reducedMotion } from './lib/motion.js';
-import { navigate, usePath, ROUTES } from './lib/router.js';
+import { navigate, usePath } from './lib/router.js';
 import { CurtainProvider, useCurtain } from './components/Curtain.jsx';
 import Cursor from './components/Cursor.jsx';
 import Home from './pages/Home.jsx';
+import { AuthProvider } from './app/auth.jsx';
+import { ToastProvider } from './app/ui.jsx';
 
-const Login = lazy(() => import('./pages/Login.jsx'));
+// The application (auth, dashboards, tools) is a separate chunk: the public site stays light.
+const AppRoot = lazy(() => import('./app/AppRoot.jsx'));
 
-function useSmoothScroll() {
+/** Smooth scroll for the editorial site only (the application scrolls natively). */
+function useSmoothScroll(enabled) {
   useLayoutEffect(() => {
-    if (reducedMotion()) return undefined;
+    if (!enabled || reducedMotion()) return undefined;
     const lenis = new Lenis({ duration: 1.15, easing: (t) => Math.min(1, 1.001 - 2 ** (-10 * t)) });
     setLenis(lenis);
     lenis.on('scroll', ScrollTrigger.update);
@@ -23,58 +27,50 @@ function useSmoothScroll() {
       lenis.destroy();
       setLenis(null);
     };
-  }, []);
+  }, [enabled]);
 }
 
 function Routes() {
   const { t } = useI18n();
   const path = usePath();
   const { transition } = useCurtain();
-  const [page, setPage] = useState(path === ROUTES.login ? 'login' : 'home');
-
-  // Browser back/forward
-  useEffect(() => {
-    const next = path === ROUTES.login ? 'login' : 'home';
-    if (next !== page) transition(() => setPage(next));
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [path]);
+  const isHome = path === '/' || path === '';
+  useSmoothScroll(isHome);
 
   useLayoutEffect(() => {
-    window.scrollTo(0, 0);
-    ScrollTrigger.refresh();
-  }, [page]);
-
+    if (isHome) ScrollTrigger.refresh();
+  }, [isHome]);
   useEffect(() => {
     document.fonts?.ready.then(() => ScrollTrigger.refresh());
   }, []);
 
-  const go = (to) => transition(() => {
-    navigate(ROUTES[to]);
-    setPage(to);
-  });
+  const go = (to) => transition(() => navigate(to));
 
   return (
     <>
       <a href="#conteudo" className="skip-link">{t.nav.skip}</a>
-      {page === 'login' ? (
-        <Suspense fallback={null}>
-          <Login onBack={() => go('home')} />
-        </Suspense>
+      {isHome ? (
+        <Home onLogin={() => go('/entrar')} onRegister={(company) => go(company ? '/app/registar?tipo=empresa' : '/app/registar')} />
       ) : (
-        <Home onLogin={() => go('login')} />
+        <Suspense fallback={null}>
+          <AppRoot path={path} />
+        </Suspense>
       )}
     </>
   );
 }
 
 export default function App() {
-  useSmoothScroll();
   return (
     <I18nProvider>
-      <CurtainProvider>
-        <Routes />
-        <Cursor />
-      </CurtainProvider>
+      <AuthProvider>
+        <ToastProvider>
+          <CurtainProvider>
+            <Routes />
+            <Cursor />
+          </CurtainProvider>
+        </ToastProvider>
+      </AuthProvider>
     </I18nProvider>
   );
 }
