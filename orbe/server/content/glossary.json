@@ -1,0 +1,590 @@
+[
+ {
+  "id": "hard-hat",
+  "category": "safety",
+  "en": "hard hat",
+  "pt": "capacete",
+  "fr": "casque de chantier"
+ },
+ {
+  "id": "safety-glasses",
+  "category": "safety",
+  "en": "safety glasses",
+  "pt": "óculos de proteção",
+  "fr": "lunettes de protection"
+ },
+ {
+  "id": "gloves",
+  "category": "safety",
+  "en": "gloves",
+  "pt": "luvas",
+  "fr": "gants"
+ },
+ {
+  "id": "ear-protection",
+  "category": "safety",
+  "en": "ear protection",
+  "pt": "proteção auditiva",
+  "fr": "protection auditive"
+ },
+ {
+  "id": "safety-boots",
+  "category": "safety",
+  "en": "safety boots",
+  "pt": "botas de segurança",
+  "fr": "chaussures de sécurité"
+ },
+ {
+  "id": "harness",
+  "category": "safety",
+  "en": "harness",
+  "pt": "arnês",
+  "fr": "harnais"
+ },
+ {
+  "id": "welding-helmet",
+  "category": "welding",
+  "en": "welding helmet",
+  "pt": "máscara de soldar",
+  "fr": "masque de soudeur"
+ },
+ {
+  "id": "grinder",
+  "category": "tools",
+  "en": "angle grinder",
+  "pt": "rebarbadora",
+  "fr": "meuleuse"
+ },
+ {
+  "id": "wrench",
+  "category": "tools",
+  "en": "wrench",
+  "pt": "chave",
+  "fr": "clé"
+ },
+ {
+  "id": "tape-measure",
+  "category": "tools",
+  "en": "tape measure",
+  "pt": "fita métrica",
+  "fr": "mètre ruban"
+ },
+ {
+  "id": "level",
+  "category": "tools",
+  "en": "spirit level",
+  "pt": "nível",
+  "fr": "niveau à bulle"
+ },
+ {
+  "id": "chain-block",
+  "category": "tools",
+  "en": "chain block",
+  "pt": "talha de corrente",
+  "fr": "palan à chaîne"
+ },
+ {
+  "id": "torque-wrench",
+  "category": "tools",
+  "en": "torque wrench",
+  "pt": "chave dinamométrica",
+  "fr": "clé dynamométrique"
+ },
+ {
+  "id": "pipe",
+  "category": "pipe",
+  "en": "pipe",
+  "pt": "tubo",
+  "fr": "tube"
+ },
+ {
+  "id": "elbow",
+  "category": "fittings",
+  "en": "elbow",
+  "pt": "curva",
+  "fr": "coude"
+ },
+ {
+  "id": "tee",
+  "category": "fittings",
+  "en": "tee",
+  "pt": "tê",
+  "fr": "té"
+ },
+ {
+  "id": "reducer",
+  "category": "fittings",
+  "en": "reducer",
+  "pt": "redução",
+  "fr": "réduction"
+ },
+ {
+  "id": "cap",
+  "category": "fittings",
+  "en": "cap",
+  "pt": "tampão",
+  "fr": "fond bombé"
+ },
+ {
+  "id": "flange",
+  "category": "flanges",
+  "en": "flange",
+  "pt": "flange",
+  "fr": "bride"
+ },
+ {
+  "id": "gasket",
+  "category": "flanges",
+  "en": "gasket",
+  "pt": "junta",
+  "fr": "joint"
+ },
+ {
+  "id": "bolt",
+  "category": "flanges",
+  "en": "stud bolt",
+  "pt": "perno roscado",
+  "fr": "tige filetée"
+ },
+ {
+  "id": "nut",
+  "category": "flanges",
+  "en": "nut",
+  "pt": "porca",
+  "fr": "écrou"
+ },
+ {
+  "id": "valve",
+  "category": "valves",
+  "en": "valve",
+  "pt": "válvula",
+  "fr": "vanne"
+ },
+ {
+  "id": "schedule",
+  "category": "pipe",
+  "en": "schedule (wall thickness)",
+  "pt": "schedule (espessura)",
+  "fr": "schedule (épaisseur)"
+ },
+ {
+  "id": "outside-diameter",
+  "category": "pipe",
+  "en": "outside diameter",
+  "pt": "diâmetro exterior",
+  "fr": "diamètre extérieur"
+ },
+ {
+  "id": "spool",
+  "category": "pipe",
+  "en": "spool",
+  "pt": "spool",
+  "fr": "spool (tronçon préfabriqué)"
+ },
+ {
+  "id": "gate-valve",
+  "category": "valves",
+  "en": "gate valve",
+  "pt": "válvula de cunha",
+  "fr": "robinet-vanne"
+ },
+ {
+  "id": "globe-valve",
+  "category": "valves",
+  "en": "globe valve",
+  "pt": "válvula de globo",
+  "fr": "robinet à soupape"
+ },
+ {
+  "id": "check-valve",
+  "category": "valves",
+  "en": "check valve",
+  "pt": "válvula de retenção",
+  "fr": "clapet anti-retour"
+ },
+ {
+  "id": "ball-valve",
+  "category": "valves",
+  "en": "ball valve",
+  "pt": "válvula de esfera",
+  "fr": "vanne à boisseau sphérique"
+ },
+ {
+  "id": "butterfly-valve",
+  "category": "valves",
+  "en": "butterfly valve",
+  "pt": "válvula de borboleta",
+  "fr": "vanne papillon"
+ },
+ {
+  "id": "weld-neck",
+  "category": "flanges",
+  "en": "weld neck flange",
+  "pt": "flange de pescoço",
+  "fr": "bride à collerette"
+ },
+ {
+  "id": "slip-on",
+  "category": "flanges",
+  "en": "slip-on flange",
+  "pt": "flange slip-on",
+  "fr": "bride à emboîter"
+ },
+ {
+  "id": "blind-flange",
+  "category": "flanges",
+  "en": "blind flange",
+  "pt": "flange cega",
+  "fr": "bride pleine"
+ },
+ {
+  "id": "raised-face",
+  "category": "flanges",
+  "en": "raised face",
+  "pt": "face ressaltada",
+  "fr": "portée de joint surélevée"
+ },
+ {
+  "id": "isometric",
+  "category": "drawings",
+  "en": "isometric drawing",
+  "pt": "isométrico",
+  "fr": "isométrique"
+ },
+ {
+  "id": "pid",
+  "category": "drawings",
+  "en": "P&ID",
+  "pt": "P&ID (diagrama de tubagem e instrumentação)",
+  "fr": "schéma TI (P&ID)"
+ },
+ {
+  "id": "line-number",
+  "category": "drawings",
+  "en": "line number",
+  "pt": "número de linha",
+  "fr": "numéro de ligne"
+ },
+ {
+  "id": "elevation",
+  "category": "drawings",
+  "en": "elevation",
+  "pt": "cota de elevação",
+  "fr": "altitude (cote)"
+ },
+ {
+  "id": "north-arrow",
+  "category": "drawings",
+  "en": "north arrow",
+  "pt": "seta norte",
+  "fr": "flèche du nord"
+ },
+ {
+  "id": "centreline",
+  "category": "drawings",
+  "en": "centreline",
+  "pt": "linha de eixo",
+  "fr": "axe"
+ },
+ {
+  "id": "bop",
+  "category": "drawings",
+  "en": "bottom of pipe (BOP)",
+  "pt": "geratriz inferior (BOP)",
+  "fr": "génératrice inférieure (BOP)"
+ },
+ {
+  "id": "weld-number",
+  "category": "drawings",
+  "en": "weld number",
+  "pt": "número de soldadura",
+  "fr": "numéro de soudure"
+ },
+ {
+  "id": "revision",
+  "category": "drawings",
+  "en": "revision",
+  "pt": "revisão",
+  "fr": "indice de révision"
+ },
+ {
+  "id": "take-off",
+  "category": "drawings",
+  "en": "take-off",
+  "pt": "take-off (cota do acessório)",
+  "fr": "encombrement"
+ },
+ {
+  "id": "toolbox-talk",
+  "category": "safety",
+  "en": "toolbox talk",
+  "pt": "conversa de segurança",
+  "fr": "quart d’heure sécurité"
+ },
+ {
+  "id": "hot-work-permit",
+  "category": "safety",
+  "en": "hot work permit",
+  "pt": "autorização de trabalho a quente",
+  "fr": "permis de feu"
+ },
+ {
+  "id": "fire-watch",
+  "category": "safety",
+  "en": "fire watch",
+  "pt": "vigia de incêndio",
+  "fr": "surveillant incendie"
+ },
+ {
+  "id": "confined-space",
+  "category": "safety",
+  "en": "confined space",
+  "pt": "espaço confinado",
+  "fr": "espace confiné"
+ },
+ {
+  "id": "loto",
+  "category": "safety",
+  "en": "lockout/tagout",
+  "pt": "bloqueio e etiquetagem",
+  "fr": "consignation"
+ },
+ {
+  "id": "gas-test",
+  "category": "safety",
+  "en": "gas test",
+  "pt": "medição de gases",
+  "fr": "contrôle d’atmosphère"
+ },
+ {
+  "id": "near-miss",
+  "category": "safety",
+  "en": "near miss",
+  "pt": "quase-acidente",
+  "fr": "presqu’accident"
+ },
+ {
+  "id": "scaffold",
+  "category": "safety",
+  "en": "scaffold",
+  "pt": "andaime",
+  "fr": "échafaudage"
+ },
+ {
+  "id": "wps",
+  "category": "welding",
+  "en": "WPS (welding procedure specification)",
+  "pt": "EPS (especificação do procedimento de soldadura)",
+  "fr": "DMOS (descriptif de mode opératoire)"
+ },
+ {
+  "id": "pqr",
+  "category": "welding",
+  "en": "PQR",
+  "pt": "RQPS (registo de qualificação)",
+  "fr": "QMOS"
+ },
+ {
+  "id": "root-pass",
+  "category": "welding",
+  "en": "root pass",
+  "pt": "passe de raiz",
+  "fr": "passe de racine"
+ },
+ {
+  "id": "hot-pass",
+  "category": "welding",
+  "en": "hot pass",
+  "pt": "passe a quente",
+  "fr": "passe à chaud"
+ },
+ {
+  "id": "fill-pass",
+  "category": "welding",
+  "en": "fill pass",
+  "pt": "passe de enchimento",
+  "fr": "passe de remplissage"
+ },
+ {
+  "id": "cap-pass",
+  "category": "welding",
+  "en": "cap pass",
+  "pt": "passe de acabamento",
+  "fr": "passe de finition"
+ },
+ {
+  "id": "preheat",
+  "category": "welding",
+  "en": "preheat",
+  "pt": "pré-aquecimento",
+  "fr": "préchauffage"
+ },
+ {
+  "id": "interpass",
+  "category": "welding",
+  "en": "interpass temperature",
+  "pt": "temperatura entre passes",
+  "fr": "température entre passes"
+ },
+ {
+  "id": "filler-rod",
+  "category": "welding",
+  "en": "filler rod",
+  "pt": "vareta de adição",
+  "fr": "baguette d’apport"
+ },
+ {
+  "id": "purge",
+  "category": "welding",
+  "en": "back purge",
+  "pt": "purga (proteção de raiz)",
+  "fr": "protection envers (purge)"
+ },
+ {
+  "id": "bevel",
+  "category": "welding",
+  "en": "bevel",
+  "pt": "chanfro",
+  "fr": "chanfrein"
+ },
+ {
+  "id": "root-gap",
+  "category": "welding",
+  "en": "root gap",
+  "pt": "abertura de raiz",
+  "fr": "écartement à la racine"
+ },
+ {
+  "id": "tack-weld",
+  "category": "welding",
+  "en": "tack weld",
+  "pt": "ponto de soldadura",
+  "fr": "point de soudure"
+ },
+ {
+  "id": "radiography",
+  "category": "inspection",
+  "en": "radiography (RT)",
+  "pt": "radiografia",
+  "fr": "radiographie"
+ },
+ {
+  "id": "ultrasonic",
+  "category": "inspection",
+  "en": "ultrasonic testing (UT)",
+  "pt": "ultrassons",
+  "fr": "contrôle par ultrasons"
+ },
+ {
+  "id": "dye-penetrant",
+  "category": "inspection",
+  "en": "dye penetrant (PT)",
+  "pt": "líquidos penetrantes",
+  "fr": "ressuage"
+ },
+ {
+  "id": "magnetic-particle",
+  "category": "inspection",
+  "en": "magnetic particle (MT)",
+  "pt": "partículas magnéticas",
+  "fr": "magnétoscopie"
+ },
+ {
+  "id": "visual-inspection",
+  "category": "inspection",
+  "en": "visual inspection (VT)",
+  "pt": "inspeção visual",
+  "fr": "contrôle visuel"
+ },
+ {
+  "id": "porosity",
+  "category": "inspection",
+  "en": "porosity",
+  "pt": "porosidade",
+  "fr": "porosité"
+ },
+ {
+  "id": "lack-of-fusion",
+  "category": "inspection",
+  "en": "lack of fusion",
+  "pt": "falta de fusão",
+  "fr": "manque de fusion"
+ },
+ {
+  "id": "undercut",
+  "category": "inspection",
+  "en": "undercut",
+  "pt": "mordedura",
+  "fr": "caniveau"
+ },
+ {
+  "id": "hydrotest",
+  "category": "inspection",
+  "en": "hydrostatic test",
+  "pt": "teste hidrostático",
+  "fr": "épreuve hydraulique"
+ },
+ {
+  "id": "repair",
+  "category": "inspection",
+  "en": "weld repair",
+  "pt": "reparação de soldadura",
+  "fr": "réparation de soudure"
+ },
+ {
+  "id": "shift",
+  "category": "work",
+  "en": "shift",
+  "pt": "turno",
+  "fr": "poste (équipe)"
+ },
+ {
+  "id": "overtime",
+  "category": "work",
+  "en": "overtime",
+  "pt": "horas extra",
+  "fr": "heures supplémentaires"
+ },
+ {
+  "id": "foreman",
+  "category": "work",
+  "en": "foreman",
+  "pt": "encarregado",
+  "fr": "chef d’équipe"
+ },
+ {
+  "id": "handover",
+  "category": "work",
+  "en": "handover",
+  "pt": "passagem de turno",
+  "fr": "passation"
+ },
+ {
+  "id": "rfi",
+  "category": "work",
+  "en": "RFI (request for information)",
+  "pt": "RFI (pedido de informação)",
+  "fr": "demande d’information (RFI)"
+ },
+ {
+  "id": "shutdown",
+  "category": "work",
+  "en": "shutdown",
+  "pt": "paragem",
+  "fr": "arrêt programmé"
+ },
+ {
+  "id": "clash",
+  "category": "work",
+  "en": "clash",
+  "pt": "interferência",
+  "fr": "interférence"
+ },
+ {
+  "id": "misalignment",
+  "category": "work",
+  "en": "misalignment",
+  "pt": "desalinhamento",
+  "fr": "désalignement"
+ }
+]

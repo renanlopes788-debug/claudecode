@@ -4,21 +4,37 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "concurrently -k -n web,api -c gray,blue \"vite\" \"node --no-warnings --watch-path=server server/index.js\"",
+    "dev:web": "vite",
+    "dev:api": "node --no-warnings --watch-path=server server/index.js",
     "build": "vite build",
+    "start": "NODE_ENV=production node --no-warnings server/index.js",
     "preview": "vite preview",
-    "images": "node scripts/build-images.mjs"
+    "test": "NODE_ENV=test QUIET_JOBS=1 node --no-warnings --test --test-concurrency=1 tests/*.test.js",
+    "images": "node scripts/build-images.mjs",
+    "db:reset": "rm -rf data"
   },
   "dependencies": {
     "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/inter-tight": "^5.3.0",
+    "@fontsource/fraunces": "^5.1.1",
+    "@fontsource/inter-tight": "^5.1.1",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
     "gsap": "^3.12.5",
+    "helmet": "^8.0.0",
     "lenis": "^1.1.13",
+    "multer": "^1.4.5-lts.1",
+    "otplib": "^12.0.1",
+    "pdfkit": "^0.15.2",
+    "qrcode": "^1.5.4",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
     "sharp": "^0.33.5",
     "vite": "^5.4.11"
   }

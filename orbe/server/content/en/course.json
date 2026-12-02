@@ -1,0 +1,1063 @@
+{
+ "code": "en",
+ "name": "English",
+ "native": {
+  "pt": "Inglês",
+  "en": "English",
+  "fr": "Anglais"
+ },
+ "speech": "en-GB",
+ "levels": [
+  {
+   "level": "A1",
+   "units": [
+    {
+     "id": "site-basics",
+     "title": {
+      "pt": "Primeiros dias na obra",
+      "en": "First days on site"
+     },
+     "lessons": [
+      {
+       "slug": "tools-ppe",
+       "title": {
+        "pt": "Ferramentas e EPI",
+        "en": "Tools and PPE"
+       },
+       "topic": "safety",
+       "intro": {
+        "pt": "Antes de qualquer trabalho, o equipamento de proteção individual. Aprenda os nomes do EPI e das ferramentas que vai pedir todos os dias.",
+        "en": "PPE comes before any job. Learn the names of the protective equipment and tools you ask for every day."
+       },
+       "vocab": [
+        "hard-hat",
+        "safety-glasses",
+        "gloves",
+        "ear-protection",
+        "safety-boots",
+        "harness",
+        "grinder",
+        "wrench",
+        "tape-measure",
+        "level"
+       ],
+       "phrases": [
+        {
+         "t": "Put on your hard hat and safety glasses.",
+         "pt": "Coloque o capacete e os óculos de proteção.",
+         "en": "Put on your hard hat and safety glasses."
+        },
+        {
+         "t": "Can you pass me the tape measure, please?",
+         "pt": "Pode passar-me a fita métrica, por favor?",
+         "en": "Can you pass me the tape measure, please?"
+        },
+        {
+         "t": "Wear ear protection when you use the grinder.",
+         "pt": "Use proteção auditiva quando usar a rebarbadora.",
+         "en": "Wear ear protection when you use the grinder."
+        },
+        {
+         "t": "You need a harness above two metres.",
+         "pt": "Precisa de arnês acima de dois metros.",
+         "en": "You need a harness above two metres."
+        },
+        {
+         "t": "Where is the spirit level?",
+         "pt": "Onde está o nível?",
+         "en": "Where is the spirit level?"
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Wear ___ when you use the grinder.",
+         "options": [
+          "ear protection",
+          "a flange",
+          "a tee"
+         ],
+         "answer": "ear protection"
+        },
+        {
+         "type": "fill",
+         "text": "You need a ___ above two metres.",
+         "options": [
+          "harness",
+          "wrench",
+          "gasket"
+         ],
+         "answer": "harness"
+        },
+        {
+         "type": "order",
+         "answer": "Can you pass me the wrench please"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Peça a um colega a fita métrica e o nível.",
+         "en": "Ask a colleague for the tape measure and the spirit level."
+        },
+        "model": "Can you pass me the tape measure and the spirit level, please?"
+       }
+      },
+      {
+       "slug": "pipe-fittings",
+       "title": {
+        "pt": "Tubo e acessórios",
+        "en": "Pipe and fittings"
+       },
+       "topic": "pipe",
+       "intro": {
+        "pt": "Os acessórios mudam a direção, o diâmetro ou fecham a linha. Saber o nome certo evita erros no pedido de material.",
+        "en": "Fittings change direction or size, or close a line. The right name avoids mistakes when you order material."
+       },
+       "vocab": [
+        "pipe",
+        "elbow",
+        "tee",
+        "reducer",
+        "cap",
+        "flange",
+        "gasket",
+        "bolt",
+        "nut",
+        "valve"
+       ],
+       "phrases": [
+        {
+         "t": "We need two elbows and one tee.",
+         "pt": "Precisamos de duas curvas e um tê.",
+         "en": "We need two elbows and one tee."
+        },
+        {
+         "t": "The reducer goes from four inch to two inch.",
+         "pt": "A redução vai de quatro para duas polegadas.",
+         "en": "The reducer goes from four inch to two inch."
+        },
+        {
+         "t": "Check the gasket before you tighten the bolts.",
+         "pt": "Verifique a junta antes de apertar os pernos.",
+         "en": "Check the gasket before you tighten the bolts."
+        },
+        {
+         "t": "Put a cap on the end of the line.",
+         "pt": "Coloque um tampão no fim da linha.",
+         "en": "Put a cap on the end of the line."
+        },
+        {
+         "t": "This valve is closed.",
+         "pt": "Esta válvula está fechada.",
+         "en": "This valve is closed."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "The ___ changes the pipe size.",
+         "options": [
+          "reducer",
+          "elbow",
+          "cap"
+         ],
+         "answer": "reducer"
+        },
+        {
+         "type": "fill",
+         "text": "Check the ___ before you tighten the bolts.",
+         "options": [
+          "gasket",
+          "harness",
+          "level"
+         ],
+         "answer": "gasket"
+        },
+        {
+         "type": "order",
+         "answer": "We need two elbows and one tee"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Diga ao armazém de que acessórios precisa: duas curvas, um tê e uma redução.",
+         "en": "Tell the store which fittings you need: two elbows, one tee and one reducer."
+        },
+        "model": "I need two elbows, one tee and one reducer, please."
+       }
+      },
+      {
+       "slug": "numbers-dimensions",
+       "title": {
+        "pt": "Números e dimensões",
+        "en": "Numbers and dimensions"
+       },
+       "topic": "measurements",
+       "intro": {
+        "pt": "Ler cotas em voz alta: polegadas, milímetros e frações. Em inglês diz-se \"two inch pipe\" (sem plural) e \"three-quarter inch\".",
+        "en": "Reading dimensions aloud: inches, millimetres and fractions. Say \"two inch pipe\" (no plural) and \"three-quarter inch\"."
+       },
+       "vocab": [
+        "outside-diameter",
+        "schedule",
+        "tape-measure",
+        "centreline",
+        "elevation"
+       ],
+       "phrases": [
+        {
+         "t": "It's a two inch pipe, schedule forty.",
+         "pt": "É um tubo de duas polegadas, schedule 40.",
+         "en": "It's a two inch pipe, schedule forty."
+        },
+        {
+         "t": "The length is one thousand two hundred millimetres.",
+         "pt": "O comprimento é mil e duzentos milímetros.",
+         "en": "The length is one thousand two hundred millimetres."
+        },
+        {
+         "t": "Three-quarter inch.",
+         "pt": "Três quartos de polegada.",
+         "en": "Three-quarter inch."
+        },
+        {
+         "t": "Six metres, centre to centre.",
+         "pt": "Seis metros, de eixo a eixo.",
+         "en": "Six metres, centre to centre."
+        },
+        {
+         "t": "The elevation is plus four point five.",
+         "pt": "A cota é mais quatro vírgula cinco.",
+         "en": "The elevation is plus four point five."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "choice",
+         "q": {
+          "pt": "Como se lê 1 1/2\"?",
+          "en": "How do you say 1 1/2\"?"
+         },
+         "options": [
+          "one and a half inch",
+          "one point two inch",
+          "eleven inch"
+         ],
+         "answer": 0
+        },
+        {
+         "type": "choice",
+         "q": {
+          "pt": "Como se lê 4,5 em inglês?",
+          "en": "How do you read 4.5?"
+         },
+         "options": [
+          "four point five",
+          "four comma five",
+          "forty-five"
+         ],
+         "answer": 0
+        },
+        {
+         "type": "fill",
+         "text": "It's a two ___ pipe.",
+         "options": [
+          "inch",
+          "inches",
+          "inched"
+         ],
+         "answer": "inch"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Leia em voz alta: tubo de 6\", schedule 80, 2.400 mm.",
+         "en": "Read aloud: 6\" pipe, schedule 80, 2,400 mm."
+        },
+        "model": "Six inch pipe, schedule eighty, two thousand four hundred millimetres."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "A2",
+   "units": [
+    {
+     "id": "the-job",
+     "title": {
+      "pt": "O trabalho",
+      "en": "The job"
+     },
+     "lessons": [
+      {
+       "slug": "valves-flanges",
+       "title": {
+        "pt": "Válvulas e flanges",
+        "en": "Valves and flanges"
+       },
+       "topic": "valves",
+       "intro": {
+        "pt": "Cada válvula tem uma função: isolar, regular ou impedir o retorno. As flanges ligam tubo, válvulas e equipamento.",
+        "en": "Each valve has a job: isolate, throttle or stop backflow. Flanges join pipe, valves and equipment."
+       },
+       "vocab": [
+        "gate-valve",
+        "globe-valve",
+        "check-valve",
+        "ball-valve",
+        "butterfly-valve",
+        "weld-neck",
+        "slip-on",
+        "blind-flange",
+        "raised-face"
+       ],
+       "phrases": [
+        {
+         "t": "A gate valve is for isolation, not for throttling.",
+         "pt": "Uma válvula de cunha é para isolar, não para regular.",
+         "en": "A gate valve is for isolation, not for throttling."
+        },
+        {
+         "t": "Install the check valve in the direction of flow.",
+         "pt": "Instale a válvula de retenção no sentido do fluxo.",
+         "en": "Install the check valve in the direction of flow."
+        },
+        {
+         "t": "The weld neck flange is class three hundred, raised face.",
+         "pt": "A flange de pescoço é classe 300, face ressaltada.",
+         "en": "The weld neck flange is class three hundred, raised face."
+        },
+        {
+         "t": "Fit a blind flange for the hydrotest.",
+         "pt": "Monte uma flange cega para o teste hidrostático.",
+         "en": "Fit a blind flange for the hydrotest."
+        },
+        {
+         "t": "Tighten the bolts in a star pattern.",
+         "pt": "Aperte os pernos em cruz.",
+         "en": "Tighten the bolts in a star pattern."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Install the ___ valve in the direction of flow.",
+         "options": [
+          "check",
+          "gate",
+          "blind"
+         ],
+         "answer": "check"
+        },
+        {
+         "type": "fill",
+         "text": "Tighten the bolts in a ___ pattern.",
+         "options": [
+          "star",
+          "line",
+          "circle"
+         ],
+         "answer": "star"
+        },
+        {
+         "type": "order",
+         "answer": "Fit a blind flange for the hydrotest"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Explique para que serve uma válvula de retenção e como se instala.",
+         "en": "Explain what a check valve is for and how to install it."
+        },
+        "model": "A check valve stops backflow. You install it in the direction of flow, following the arrow on the body."
+       }
+      },
+      {
+       "slug": "reading-drawings",
+       "title": {
+        "pt": "Ler um isométrico",
+        "en": "Reading an isometric"
+       },
+       "topic": "drawings",
+       "intro": {
+        "pt": "O isométrico mostra uma linha em 3D com cotas, número de linha, soldaduras e lista de material. Aprenda a falar dele com o encarregado.",
+        "en": "An isometric shows one line in 3D with dimensions, line number, welds and material list. Learn to talk about it with your foreman."
+       },
+       "vocab": [
+        "isometric",
+        "pid",
+        "line-number",
+        "elevation",
+        "north-arrow",
+        "centreline",
+        "bop",
+        "weld-number",
+        "revision",
+        "spool"
+       ],
+       "phrases": [
+        {
+         "t": "Which revision is this isometric?",
+         "pt": "Qual é a revisão deste isométrico?",
+         "en": "Which revision is this isometric?"
+        },
+        {
+         "t": "The line number is on the top right.",
+         "pt": "O número de linha está no canto superior direito.",
+         "en": "The line number is on the top right."
+        },
+        {
+         "t": "Check the north arrow before you start.",
+         "pt": "Confirme a seta norte antes de começar.",
+         "en": "Check the north arrow before you start."
+        },
+        {
+         "t": "Weld number twelve is a field weld.",
+         "pt": "A soldadura número doze é de campo.",
+         "en": "Weld number twelve is a field weld."
+        },
+        {
+         "t": "The bottom of pipe elevation is plus three point two.",
+         "pt": "A cota da geratriz inferior é mais três vírgula dois.",
+         "en": "The bottom of pipe elevation is plus three point two."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Check the ___ arrow before you start.",
+         "options": [
+          "north",
+          "left",
+          "flow"
+         ],
+         "answer": "north"
+        },
+        {
+         "type": "fill",
+         "text": "Which ___ is this isometric?",
+         "options": [
+          "revision",
+          "valve",
+          "shift"
+         ],
+         "answer": "revision"
+        },
+        {
+         "type": "order",
+         "answer": "Weld number twelve is a field weld"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Descreva a um colega a linha do isométrico: número de linha, revisão e cota.",
+         "en": "Describe the line on the isometric to a colleague: line number, revision and elevation."
+        },
+        "model": "This is line 6 inch P-1024, revision C. The bottom of pipe elevation is plus three point two."
+       }
+      },
+      {
+       "slug": "daily-report",
+       "title": {
+        "pt": "O relatório diário",
+        "en": "The daily report"
+       },
+       "topic": "reporting",
+       "intro": {
+        "pt": "No relatório diário usa-se o passado simples: o que fizemos, quantas juntas, horas e atrasos.",
+        "en": "Daily reports use the past simple: what we did, how many joints, hours and delays."
+       },
+       "vocab": [
+        "shift",
+        "overtime",
+        "foreman",
+        "spool",
+        "weld-number",
+        "handover"
+       ],
+       "phrases": [
+        {
+         "t": "We installed three spools on rack two.",
+         "pt": "Montámos três spools no rack dois.",
+         "en": "We installed three spools on rack two."
+        },
+        {
+         "t": "We welded six joints, all passed visual inspection.",
+         "pt": "Soldámos seis juntas, todas aprovadas na inspeção visual.",
+         "en": "We welded six joints, all passed visual inspection."
+        },
+        {
+         "t": "We lost two hours because of rain.",
+         "pt": "Perdemos duas horas por causa da chuva.",
+         "en": "We lost two hours because of rain."
+        },
+        {
+         "t": "Tomorrow we will start the hydrotest.",
+         "pt": "Amanhã vamos começar o teste hidrostático.",
+         "en": "Tomorrow we will start the hydrotest."
+        },
+        {
+         "t": "The crew worked one hour of overtime.",
+         "pt": "A equipa fez uma hora extra.",
+         "en": "The crew worked one hour of overtime."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Yesterday we ___ six joints.",
+         "options": [
+          "welded",
+          "weld",
+          "welding"
+         ],
+         "answer": "welded"
+        },
+        {
+         "type": "fill",
+         "text": "We lost two hours ___ of rain.",
+         "options": [
+          "because",
+          "so",
+          "but"
+         ],
+         "answer": "because"
+        },
+        {
+         "type": "order",
+         "answer": "Tomorrow we will start the hydrotest"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Faça o relatório do seu turno: o que fizeram, juntas soldadas e atrasos.",
+         "en": "Give the report of your shift: what you did, joints welded and delays."
+        },
+        "model": "Today we installed two spools and welded eight joints. We lost one hour waiting for the crane."
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "B1",
+   "units": [
+    {
+     "id": "safe-and-right",
+     "title": {
+      "pt": "Seguro e bem feito",
+      "en": "Safe and right"
+     },
+     "lessons": [
+      {
+       "slug": "toolbox-talk",
+       "title": {
+        "pt": "Conversa de segurança",
+        "en": "Toolbox talk"
+       },
+       "topic": "safety",
+       "intro": {
+        "pt": "A conversa de segurança antes do turno: riscos, autorizações e medidas. Use \"must\" para obrigações e \"don't\" para proibições.",
+        "en": "The toolbox talk before the shift: hazards, permits and controls. Use \"must\" for obligations and \"don't\" for prohibitions."
+       },
+       "vocab": [
+        "toolbox-talk",
+        "hot-work-permit",
+        "fire-watch",
+        "confined-space",
+        "loto",
+        "gas-test",
+        "near-miss",
+        "scaffold"
+       ],
+       "phrases": [
+        {
+         "t": "Today's job is hot work next to the tank, so we need a permit.",
+         "pt": "O trabalho de hoje é a quente junto ao tanque, por isso precisamos de autorização.",
+         "en": "Today's job is hot work next to the tank, so we need a permit."
+        },
+        {
+         "t": "The fire watch must stay thirty minutes after the last weld.",
+         "pt": "O vigia de incêndio tem de ficar trinta minutos depois da última soldadura.",
+         "en": "The fire watch must stay thirty minutes after the last weld."
+        },
+        {
+         "t": "Don't enter the confined space before the gas test.",
+         "pt": "Não entre no espaço confinado antes da medição de gases.",
+         "en": "Don't enter the confined space before the gas test."
+        },
+        {
+         "t": "Is the line locked out and tagged?",
+         "pt": "A linha está bloqueada e etiquetada?",
+         "en": "Is the line locked out and tagged?"
+        },
+        {
+         "t": "Report every near miss to the supervisor.",
+         "pt": "Comunique todos os quase-acidentes ao supervisor.",
+         "en": "Report every near miss to the supervisor."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "The fire watch ___ stay after the last weld.",
+         "options": [
+          "must",
+          "can't",
+          "doesn't"
+         ],
+         "answer": "must"
+        },
+        {
+         "type": "fill",
+         "text": "Don't enter the confined space before the ___.",
+         "options": [
+          "gas test",
+          "handover",
+          "cap pass"
+         ],
+         "answer": "gas test"
+        },
+        {
+         "type": "order",
+         "answer": "Report every near miss to the supervisor"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Conduza uma conversa de segurança curta para um trabalho a quente.",
+         "en": "Lead a short toolbox talk for a hot work job."
+        },
+        "model": "Good morning. Today we have hot work on rack three. The permit is signed, the fire watch stays thirty minutes after the last weld, and the extinguisher is here."
+       }
+      },
+      {
+       "slug": "welding-procedures",
+       "title": {
+        "pt": "EPS e soldadura",
+        "en": "WPS and welding"
+       },
+       "topic": "welding",
+       "intro": {
+        "pt": "A especificação do procedimento (WPS) define processo, passes, temperaturas e material de adição. Saiba descrevê-la.",
+        "en": "The WPS defines process, passes, temperatures and filler. Learn to describe it."
+       },
+       "vocab": [
+        "wps",
+        "pqr",
+        "root-pass",
+        "hot-pass",
+        "fill-pass",
+        "cap-pass",
+        "preheat",
+        "interpass",
+        "filler-rod",
+        "purge",
+        "bevel",
+        "root-gap"
+       ],
+       "phrases": [
+        {
+         "t": "The root pass is GTAW, fill and cap are SMAW.",
+         "pt": "A raiz é GTAW, enchimento e acabamento são SMAW.",
+         "en": "The root pass is GTAW, fill and cap are SMAW."
+        },
+        {
+         "t": "Preheat to one hundred and fifty degrees before welding.",
+         "pt": "Pré-aqueça a cento e cinquenta graus antes de soldar.",
+         "en": "Preheat to one hundred and fifty degrees before welding."
+        },
+        {
+         "t": "Keep the interpass temperature below two hundred and fifty degrees.",
+         "pt": "Mantenha a temperatura entre passes abaixo de duzentos e cinquenta graus.",
+         "en": "Keep the interpass temperature below two hundred and fifty degrees."
+        },
+        {
+         "t": "Stainless needs a back purge with argon.",
+         "pt": "O inox precisa de purga com árgon.",
+         "en": "Stainless needs a back purge with argon."
+        },
+        {
+         "t": "The root gap is three millimetres.",
+         "pt": "A abertura de raiz é de três milímetros.",
+         "en": "The root gap is three millimetres."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Stainless needs a back ___ with argon.",
+         "options": [
+          "purge",
+          "bevel",
+          "flange"
+         ],
+         "answer": "purge"
+        },
+        {
+         "type": "fill",
+         "text": "Keep the ___ temperature below 250 °C.",
+         "options": [
+          "interpass",
+          "preheat",
+          "outside"
+         ],
+         "answer": "interpass"
+        },
+        {
+         "type": "order",
+         "answer": "The root pass is GTAW"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Explique a sequência de passes e a temperatura de pré-aquecimento de uma junta.",
+         "en": "Explain the pass sequence and preheat of a joint."
+        },
+        "model": "We preheat to one hundred and fifty degrees. The root is GTAW, then a hot pass, two fill passes and the cap with SMAW."
+       }
+      },
+      {
+       "slug": "problems-rfi",
+       "title": {
+        "pt": "Problemas e RFI",
+        "en": "Problems and RFIs"
+       },
+       "topic": "communication",
+       "intro": {
+        "pt": "Quando algo não bate certo: descrever o problema, propor uma solução e pedir confirmação por escrito (RFI).",
+        "en": "When something doesn't fit: describe the problem, propose a solution and ask for written confirmation (RFI)."
+       },
+       "vocab": [
+        "rfi",
+        "clash",
+        "misalignment",
+        "spool",
+        "take-off",
+        "revision"
+       ],
+       "phrases": [
+        {
+         "t": "The spool doesn't fit: there is a clash with the cable tray.",
+         "pt": "O spool não encaixa: há interferência com a esteira de cabos.",
+         "en": "The spool doesn't fit: there is a clash with the cable tray."
+        },
+        {
+         "t": "The flanges are misaligned by about five millimetres.",
+         "pt": "As flanges estão desalinhadas cerca de cinco milímetros.",
+         "en": "The flanges are misaligned by about five millimetres."
+        },
+        {
+         "t": "Could you confirm the elevation, please?",
+         "pt": "Pode confirmar a cota, por favor?",
+         "en": "Could you confirm the elevation, please?"
+        },
+        {
+         "t": "I suggest we move the support three hundred millimetres north.",
+         "pt": "Sugiro mover o suporte trezentos milímetros para norte.",
+         "en": "I suggest we move the support three hundred millimetres north."
+        },
+        {
+         "t": "We will raise an RFI and wait for the answer.",
+         "pt": "Vamos emitir um RFI e aguardar resposta.",
+         "en": "We will raise an RFI and wait for the answer."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "Could you ___ the elevation, please?",
+         "options": [
+          "confirm",
+          "weld",
+          "purge"
+         ],
+         "answer": "confirm"
+        },
+        {
+         "type": "fill",
+         "text": "There is a ___ with the cable tray.",
+         "options": [
+          "clash",
+          "cap",
+          "tee"
+         ],
+         "answer": "clash"
+        },
+        {
+         "type": "order",
+         "answer": "We will raise an RFI"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Explique ao engenheiro que um spool não encaixa e proponha uma solução.",
+         "en": "Tell the engineer a spool doesn't fit and propose a solution."
+        },
+        "model": "Spool 14 doesn't fit because of a clash with the cable tray. I suggest we move the support north. Could you confirm before we cut?"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "B2",
+   "units": [
+    {
+     "id": "career",
+     "title": {
+      "pt": "Carreira",
+      "en": "Career"
+     },
+     "lessons": [
+      {
+       "slug": "inspection-ndt",
+       "title": {
+        "pt": "Inspeção e END",
+        "en": "Inspection and NDT"
+       },
+       "topic": "inspection",
+       "intro": {
+        "pt": "Discutir resultados de ensaios não destrutivos com o inspetor: defeitos, causas e reparações.",
+        "en": "Discuss NDT results with the inspector: defects, causes and repairs."
+       },
+       "vocab": [
+        "radiography",
+        "ultrasonic",
+        "dye-penetrant",
+        "magnetic-particle",
+        "visual-inspection",
+        "porosity",
+        "lack-of-fusion",
+        "undercut",
+        "repair",
+        "hydrotest"
+       ],
+       "phrases": [
+        {
+         "t": "The radiograph shows porosity in the root.",
+         "pt": "A radiografia mostra porosidade na raiz.",
+         "en": "The radiograph shows porosity in the root."
+        },
+        {
+         "t": "It's probably lack of fusion at the side wall.",
+         "pt": "Provavelmente é falta de fusão na parede do chanfro.",
+         "en": "It's probably lack of fusion at the side wall."
+        },
+        {
+         "t": "We'll grind it out and repair it under the same WPS.",
+         "pt": "Vamos desbastar e reparar com a mesma EPS.",
+         "en": "We'll grind it out and repair it under the same WPS."
+        },
+        {
+         "t": "The undercut is within the acceptance criteria.",
+         "pt": "A mordedura está dentro dos critérios de aceitação.",
+         "en": "The undercut is within the acceptance criteria."
+        },
+        {
+         "t": "The line is ready for the hydrostatic test.",
+         "pt": "A linha está pronta para o teste hidrostático.",
+         "en": "The line is ready for the hydrostatic test."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "The radiograph shows ___ in the root.",
+         "options": [
+          "porosity",
+          "gasket",
+          "shift"
+         ],
+         "answer": "porosity"
+        },
+        {
+         "type": "fill",
+         "text": "The undercut is ___ the acceptance criteria.",
+         "options": [
+          "within",
+          "under",
+          "between"
+         ],
+         "answer": "within"
+        },
+        {
+         "type": "order",
+         "answer": "We will repair it under the same WPS"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Explique ao inspetor a causa provável de um defeito e a reparação proposta.",
+         "en": "Explain to the inspector the likely cause of a defect and the proposed repair."
+        },
+        "model": "The porosity was probably caused by wind on the gas shield. We will grind it out, add a screen and repair it under the same WPS."
+       }
+      },
+      {
+       "slug": "job-interview",
+       "title": {
+        "pt": "A entrevista de emprego",
+        "en": "The job interview"
+       },
+       "topic": "career",
+       "intro": {
+        "pt": "Apresentar a experiência com números concretos: anos, processos, posições, normas e projetos.",
+        "en": "Present your experience with concrete numbers: years, processes, positions, codes and projects."
+       },
+       "vocab": [
+        "wps",
+        "shutdown",
+        "foreman",
+        "spool"
+       ],
+       "phrases": [
+        {
+         "t": "I have twelve years of experience as a pipe welder.",
+         "pt": "Tenho doze anos de experiência como soldador de tubagem.",
+         "en": "I have twelve years of experience as a pipe welder."
+        },
+        {
+         "t": "I'm qualified in 6G with GTAW and SMAW.",
+         "pt": "Estou qualificado em 6G com GTAW e SMAW.",
+         "en": "I'm qualified in 6G with GTAW and SMAW."
+        },
+        {
+         "t": "My last project was a refinery shutdown in France.",
+         "pt": "O meu último projeto foi uma paragem numa refinaria em França.",
+         "en": "My last project was a refinery shutdown in France."
+        },
+        {
+         "t": "My repair rate was under two percent.",
+         "pt": "A minha taxa de reparação foi inferior a dois por cento.",
+         "en": "My repair rate was under two percent."
+        },
+        {
+         "t": "I'm available from next month and I can relocate.",
+         "pt": "Estou disponível a partir do próximo mês e posso mudar de residência.",
+         "en": "I'm available from next month and I can relocate."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "I have twelve years ___ experience.",
+         "options": [
+          "of",
+          "in",
+          "with"
+         ],
+         "answer": "of"
+        },
+        {
+         "type": "fill",
+         "text": "I'm ___ in 6G with GTAW.",
+         "options": [
+          "qualified",
+          "qualify",
+          "qualifying"
+         ],
+         "answer": "qualified"
+        },
+        {
+         "type": "order",
+         "answer": "I am available from next month"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Apresente-se numa entrevista em 30 segundos.",
+         "en": "Introduce yourself in a 30-second interview answer."
+        },
+        "model": "I'm a pipe welder with twelve years of experience, qualified in 6G with GTAW and SMAW. I worked on refinery shutdowns in Portugal and France and I'm available from next month."
+       }
+      },
+      {
+       "slug": "supervising",
+       "title": {
+        "pt": "Liderar uma equipa",
+        "en": "Leading a crew"
+       },
+       "topic": "leadership",
+       "intro": {
+        "pt": "Dar instruções claras, planear o dia e fazer a passagem de turno. Use condicionais: \"If the crane is late, we will...\".",
+        "en": "Give clear instructions, plan the day and hand over the shift. Use conditionals: \"If the crane is late, we will...\""
+       },
+       "vocab": [
+        "foreman",
+        "handover",
+        "shift",
+        "toolbox-talk",
+        "shutdown"
+       ],
+       "phrases": [
+        {
+         "t": "First we fit up spool nine, then we start the welds on rack two.",
+         "pt": "Primeiro montamos o spool nove, depois começamos as soldaduras no rack dois.",
+         "en": "First we fit up spool nine, then we start the welds on rack two."
+        },
+        {
+         "t": "If the crane is late, we will prepare the bevels.",
+         "pt": "Se a grua atrasar, preparamos os chanfros.",
+         "en": "If the crane is late, we will prepare the bevels."
+        },
+        {
+         "t": "Make sure every joint has its weld number.",
+         "pt": "Garanta que cada junta tem o seu número de soldadura.",
+         "en": "Make sure every joint has its weld number."
+        },
+        {
+         "t": "For the handover: two welds are open and preheat is on.",
+         "pt": "Para a passagem: duas soldaduras estão abertas e o pré-aquecimento está ligado.",
+         "en": "For the handover: two welds are open and preheat is on."
+        },
+        {
+         "t": "Let me know if you need anything.",
+         "pt": "Diga-me se precisar de alguma coisa.",
+         "en": "Let me know if you need anything."
+        }
+       ],
+       "exercises": [
+        {
+         "type": "fill",
+         "text": "If the crane is late, we ___ prepare the bevels.",
+         "options": [
+          "will",
+          "would",
+          "did"
+         ],
+         "answer": "will"
+        },
+        {
+         "type": "fill",
+         "text": "Make ___ every joint has its weld number.",
+         "options": [
+          "sure",
+          "safe",
+          "clear"
+         ],
+         "answer": "sure"
+        },
+        {
+         "type": "order",
+         "answer": "Let me know if you need anything"
+        }
+       ],
+       "speaking": {
+        "prompt": {
+         "pt": "Faça a passagem de turno ao encarregado seguinte.",
+         "en": "Hand over the shift to the next foreman."
+        },
+        "model": "Two welds on line P-1024 are open with preheat on. Spool nine is fitted but not welded. The permit expires at six."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

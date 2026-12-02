@@ -4,33 +4,7 @@ import { useReveal } from '../lib/useReveal.js';
 import Lines from './Lines.jsx';
 import '../styles/calc.css';
 
-const NPS = [0.5, 0.75, 1, 1.5, 2, 2.5, 3, 4, 6, 8, 10, 12, 14, 16, 18, 20, 24];
-// Long-radius take-offs (mm) per inch of NPS
-const TAKEOFF = { none: 0, lr90: 38.1, lr45: 15.9 };
-const MM_PER_IN = 25.4;
-
-export function cutLength({ c2c, nps, a, b, gap }) {
-  const tA = TAKEOFF[a] * nps;
-  const tB = TAKEOFF[b] * nps;
-  const joints = (a !== 'none' ? 1 : 0) + (b !== 'none' ? 1 : 0);
-  const gaps = joints * gap;
-  return { cut: c2c - tA - tB - gaps, takeoffs: tA + tB, gaps };
-}
-
-/** mm → feet-inches to the nearest 1/16″ */
-export function toFtIn(mm) {
-  const sixteenths = Math.round((Math.abs(mm) / MM_PER_IN) * 16);
-  const ft = Math.floor(sixteenths / 192);
-  const rem = sixteenths - ft * 192;
-  const inch = Math.floor(rem / 16);
-  let frac = rem % 16;
-  let den = 16;
-  while (frac && frac % 2 === 0) {
-    frac /= 2;
-    den /= 2;
-  }
-  return `${mm < 0 ? '−' : ''}${ft}′ ${inch}${frac ? ` ${frac}/${den}` : ''}″`;
-}
+import { NPS_SIZES as NPS, MM_PER_IN, cutLength, toFtIn } from '../lib/pipe.js';
 
 const fmt = (n, lang) => new Intl.NumberFormat(lang, { maximumFractionDigits: 1, minimumFractionDigits: 1 }).format(n);
 
