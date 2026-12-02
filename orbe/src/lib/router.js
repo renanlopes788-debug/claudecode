@@ -3,6 +3,13 @@ import { useEffect, useState } from 'react';
 /** Minimal history router shared by the site and the application. */
 export const ROUTES = { home: '/', login: '/entrar', app: '/app' };
 
+/** Paths that belong to the application; everything else shows the editorial site (also when hosted under a sub-path). */
+const APP_PATHS = ['/entrar', '/app', '/p', '/design-system'];
+export const isAppPath = (path) => APP_PATHS.some((p) => path === p || path.startsWith(`${p}/`));
+
+/** Static preview build (no API server): the members area is not available. */
+export const STATIC_PREVIEW = import.meta.env.VITE_STATIC_PREVIEW === '1';
+
 const listeners = new Set();
 export function navigate(path, { replace = false } = {}) {
   const current = window.location.pathname + window.location.search;

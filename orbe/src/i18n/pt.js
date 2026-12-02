@@ -311,5 +311,6 @@ export default {
     required: 'Campo obrigatório.',
     invalidEmail: 'Introduza um email válido.',
   },
+  preview: 'Pré-visualização do site: a área reservada (registo e login) funciona na versão com servidor.',
   cursor: { view: 'Ver', drag: 'Arrastar' },
 };

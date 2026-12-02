@@ -311,5 +311,6 @@ export default {
     required: 'Champ obligatoire.',
     invalidEmail: 'Saisissez un email valide.',
   },
+  preview: 'Aperçu du site : l’espace membre (inscription et connexion) fonctionne dans la version avec serveur.',
   cursor: { view: 'Voir', drag: 'Glisser' },
 };

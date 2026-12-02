@@ -311,5 +311,6 @@ export default {
     required: 'Required field.',
     invalidEmail: 'Enter a valid email.',
   },
+  preview: 'Site preview: the members area (sign-up and login) works in the version with the server.',
   cursor: { view: 'View', drag: 'Drag' },
 };

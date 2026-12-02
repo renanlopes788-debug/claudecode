@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import manifest from '../data/images.json';
 
-const BASE = import.meta.env.BASE_URL;
+// Resolved once at start-up, so images keep working after client-side navigation or under a sub-path.
+const BASE = new URL(import.meta.env.BASE_URL, document.baseURI).href;
 
 /**
  * Responsive art-directed image: AVIF → WebP, srcset/sizes, intrinsic size to avoid

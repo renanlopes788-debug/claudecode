@@ -1,5 +1,6 @@
 import { createContext, useCallback, useContext, useLayoutEffect, useRef, useState } from 'react';
 import { gsap, reducedMotion, getLenis } from '../lib/motion.js';
+import { isAppPath, STATIC_PREVIEW } from '../lib/router.js';
 import { useI18n } from '../lib/i18n.jsx';
 import Logo from './Logo.jsx';
 import '../styles/curtain.css';
@@ -25,7 +26,7 @@ export function CurtainProvider({ children }) {
   useLayoutEffect(() => {
     const el = root.current;
     // The intro plays on the editorial home only; application pages open straight away.
-    if (reducedMotion() || window.location.pathname !== '/') {
+    if (reducedMotion() || (!STATIC_PREVIEW && isAppPath(window.location.pathname))) {
       gsap.set(el, { autoAlpha: 0 });
       setReady(true);
       return undefined;

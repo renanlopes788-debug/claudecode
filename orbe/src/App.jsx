@@ -2,12 +2,12 @@ import { lazy, Suspense, useEffect, useLayoutEffect } from 'react';
 import Lenis from 'lenis';
 import { I18nProvider, useI18n } from './lib/i18n.jsx';
 import { gsap, ScrollTrigger, setLenis, reducedMotion } from './lib/motion.js';
-import { navigate, usePath } from './lib/router.js';
+import { isAppPath, navigate, usePath, STATIC_PREVIEW } from './lib/router.js';
 import { CurtainProvider, useCurtain } from './components/Curtain.jsx';
 import Cursor from './components/Cursor.jsx';
 import Home from './pages/Home.jsx';
 import { AuthProvider } from './app/auth.jsx';
-import { ToastProvider } from './app/ui.jsx';
+import { ToastProvider, useToast } from './app/ui.jsx';
 
 // The application (auth, dashboards, tools) is a separate chunk: the public site stays light.
 const AppRoot = lazy(() => import('./app/AppRoot.jsx'));
@@ -34,7 +34,8 @@ function Routes() {
   const { t } = useI18n();
   const path = usePath();
   const { transition } = useCurtain();
-  const isHome = path === '/' || path === '';
+  const toast = useToast();
+  const isHome = STATIC_PREVIEW || !isAppPath(path);
   useSmoothScroll(isHome);
 
   useLayoutEffect(() => {
@@ -44,7 +45,13 @@ function Routes() {
     document.fonts?.ready.then(() => ScrollTrigger.refresh());
   }, []);
 
-  const go = (to) => transition(() => navigate(to));
+  const go = (to) => {
+    if (STATIC_PREVIEW) {
+      toast(t.preview);
+      return;
+    }
+    transition(() => navigate(to));
+  };
 
   return (
     <>
