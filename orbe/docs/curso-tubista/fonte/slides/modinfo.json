@@ -1,0 +1,446 @@
+{
+"M0": {
+"fecho": 12,
+"resumo": [
+"O tubista transforma o desenho em tubagem: é dele a geometria — cotas, ângulos, níveis e folgas.",
+"Um spool é um troço pré-fabricado na oficina; na obra ligam-se os spools com soldaduras de campo.",
+"Faz-se na oficina tudo o que for possível; na obra, só o ajuste final.",
+"Fluido, pressão e temperatura decidem o material, a espessura e a classe das flanges.",
+"Conheça os termos de Portugal, do Brasil e do inglês: vai ouvi-los todos na mesma obra."
+],
+"quiz": [
+[
+"M0 · 1",
+"★",
+"O que é um spool?"
+],
+[
+"M0 · 2",
+"★",
+"Quem fecha as juntas: o tubista ou o soldador? E de quem é a geometria?"
+],
+[
+"M0 · 3",
+"★",
+"Como se diz «tubagem» no Brasil? E em inglês?"
+],
+[
+"M0 · 4",
+"★★",
+"Porque é que se deixa o tubo com 100–150 mm a mais na ponta de uma soldadura de campo?"
+],
+[
+"M0 · 5",
+"★★",
+"Onde se põe a purga e onde se põe o respiro de uma linha?"
+],
+[
+"M0 · 6",
+"★★★",
+"Uma flange classe 150 de aço-carbono aguenta 19 bar à temperatura ambiente. Aguenta o mesmo a 400 °C? Porquê?"
+]
+]
+},
+"M1": {
+"fecho": 18,
+"resumo": [
+"EPI completo e em bom estado antes de começar: máscara, óculos, luvas, botas, proteção auditiva.",
+"A rebarbadora é a máquina que mais acidentes causa: resguardo, duas mãos, disco certo.",
+"Acima de 25 kg peça ajuda ou use meios mecânicos; nunca fique sob carga suspensa.",
+"Trabalho a quente em obra só com autorização, extintor e vigilância de 30 minutos no fim.",
+"Acidente: proteger, alertar (112), socorrer."
+],
+"quiz": [
+[
+"M1 · 1",
+"★",
+"Que EPI usa para rebarbar um bisel?"
+],
+[
+"M1 · 2",
+"★",
+"O que significa um sinal circular azul?"
+],
+[
+"M1 · 3",
+"★★",
+"Quanto pesa uma vara de 6 m de tubo DN150 SCH 40? Pode levantá-la sozinho?"
+],
+[
+"M1 · 4",
+"★★",
+"De que cor é a ogiva de uma garrafa de oxigénio? Que cuidado especial exige?"
+],
+[
+"M1 · 5",
+"★★",
+"Quanto tempo se vigia a zona depois de um trabalho a quente?"
+],
+[
+"M1 · 6",
+"★★★",
+"Um colega leva um choque elétrico e fica agarrado ao cabo. O que faz, e por que ordem?"
+]
+]
+},
+"M2": {
+"fecho": 26,
+"resumo": [
+"Escreva sempre a conta e prove-a pela operação inversa. Arredonde só no fim, ao milímetro.",
+"Polegadas × 25,4 = milímetros. Perímetro = π × diâmetro exterior.",
+"Calculadora em DEG: sin 30 tem de dar 0,5.",
+"Num triângulo retângulo: c = √(a² + b²). A 45°, percurso = desvio × 1,414.",
+"Triângulos quaisquer: lei dos senos (dois ângulos e um lado) e lei dos cossenos (dois lados e o ângulo entre eles)."
+],
+"quiz": [
+[
+"M2 · 1",
+"★",
+"Calcule e prove: 1000 − 152 − 152 − 6."
+],
+[
+"M2 · 2",
+"★",
+"Converta 4 ⅜\" em milímetros."
+],
+[
+"M2 · 3",
+"★",
+"Some 2 ¼\" + 1 ⅜\". Dê o resultado em polegadas e em milímetros."
+],
+[
+"M2 · 4",
+"★★",
+"Qual é o perímetro de um tubo de 8\"? E um quarto desse perímetro?"
+],
+[
+"M2 · 5",
+"★★",
+"Um tubo de 4\" pesa 16,1 kg/m. Quanto pesam 4,5 m?"
+],
+[
+"M2 · 6",
+"★★",
+"Triângulo retângulo com catetos de 600 e 800 mm. Quanto mede a hipotenusa?"
+],
+[
+"M2 · 7",
+"★★★",
+"Um desvio de 300 mm faz-se num percurso de 600 mm. Qual é o ângulo das curvas?"
+],
+[
+"M2 · 8",
+"★★★",
+"Dois troços de 500 e 700 mm fazem entre si 60°. Quanto mede o lado que fecha o triângulo?"
+]
+]
+},
+"M3": {
+"fecho": 42,
+"resumo": [
+"Um tubo define-se pelo tamanho nominal (DN ou NPS) e pela espessura (schedule). Com a fita mede-se o diâmetro exterior.",
+"Acessórios: mudar de direção, derivar, mudar de diâmetro, ligar e fechar. Peça-os sempre com os cinco dados.",
+"Flanges só unem com o mesmo tamanho, classe e face. Aperto sempre em estrela.",
+"Válvulas: retenção, globo e segurança têm sentido de montagem. Procure a seta.",
+"Inox com ferramentas próprias; aços ligados com pré-aquecimento; nunca trocar materiais «parecidos»."
+],
+"quiz": [
+[
+"M3 · 1",
+"★",
+"Qual é o diâmetro exterior de um tubo de 6\"? E a espessura em SCH 40?"
+],
+[
+"M3 · 2",
+"★",
+"Que redução usa numa linha horizontal para não acumular ar? E numa linha vertical?"
+],
+[
+"M3 · 3",
+"★★",
+"Uma flange ASME classe 150 pode ligar a uma flange PN16? Porquê?"
+],
+[
+"M3 · 4",
+"★★",
+"Que válvula escolhe para regular caudal? E para bloquear com um quarto de volta?"
+],
+[
+"M3 · 5",
+"★★",
+"Porque é que não se pode usar no inox uma escova que já tocou em aço-carbono?"
+],
+[
+"M3 · 6",
+"★★★",
+"Escreva o pedido completo de uma curva de 90° de raio longo para uma linha de 4\" SCH 40 em aço-carbono."
+]
+]
+},
+"M4": {
+"fecho": 52,
+"resumo": [
+"O isométrico não está à escala: mandam as cotas, nunca o tamanho do traço.",
+"Cada linha é o eixo do tubo; as horizontais desenham-se a 30°; a seta do norte orienta tudo.",
+"Triângulo sombreado deitado = desvio horizontal; ao alto = desvio vertical.",
+"Seis passos: legenda, norte, cotas, soldaduras, elevações, extremidades.",
+"Antes de cortar, passe a lista de verificação. Cota que não fecha: pergunte e peça por escrito."
+],
+"quiz": [
+[
+"M4 · 1",
+"★",
+"Num isométrico, um troço de 5 m pode parecer mais curto do que um de 1 m? O que manda?"
+],
+[
+"M4 · 2",
+"★",
+"O que significam FW e BW?"
+],
+[
+"M4 · 3",
+"★★",
+"Uma linha de 6\" tem BOP = EL +2000. Qual é a elevação do eixo?"
+],
+[
+"M4 · 4",
+"★★",
+"Na designação 4\"-P-2031-B2, qual é o diâmetro e qual é a classe de material?"
+]
+]
+},
+"M5": {
+"fecho": 57,
+"resumo": [
+"Avanço = distância do centro do acessório à sua face. Vem da tabela, nunca de cabeça.",
+"Corte = cota − avanços − folgas. Uma folga (normalmente 3 mm) por cada soldadura topo a topo.",
+"Flanges WN descontam-se pela altura Y; válvulas e niples pelo comprimento face a face.",
+"Prove sempre: tubo + avanços + folgas = cota.",
+"A lista de cortes é o primeiro documento do spool."
+],
+"quiz": [
+[
+"M5 · 1",
+"★",
+"Tubo de 2\" entre duas curvas de 90° LR. Cota entre eixos: 500 mm. Comprimento de corte?"
+],
+[
+"M5 · 2",
+"★★",
+"Tubo de 4\" entre duas curvas de 90° LR. Cota entre eixos: 800 mm. Comprimento de corte?"
+],
+[
+"M5 · 3",
+"★★",
+"Tubo de 6\" da face de uma flange WN classe 150 ao eixo de uma curva de 90° LR. Cota: 750 mm. Corte?"
+],
+[
+"M5 · 4",
+"★★",
+"Tubo de 3\" entre uma curva de 90° SR e um tê igual. Cota entre eixos: 900 mm. Corte?"
+]
+]
+},
+"M6": {
+"fecho": 62,
+"resumo": [
+"Desvio a 45°: percurso = desvio × 1,414 (entre centros). Depois tiram-se avanços e folgas.",
+"Outros ângulos: muda só a constante (30° → 2,000; 60° → 1,155; 22,5° → 2,613).",
+"Desvio composto: primeiro o desvio real √(L² + V²); depois é um desvio simples.",
+"Curva cortada: avanço = R × tan(θ ÷ 2). Gomos: ângulo de corte = total ÷ (2 × soldaduras).",
+"Redução excêntrica: diferença de eixos = (DE maior − DE menor) ÷ 2."
+],
+"quiz": [
+[
+"M6 · 1",
+"★",
+"Desvio a 45° num tubo de 2\". Desvio: 250 mm. Percurso entre centros e corte do tubo em diagonal?"
+],
+[
+"M6 · 2",
+"★★",
+"Desvio composto: lateral 600 mm, vertical 800 mm, curvas de 45°. Qual é o percurso entre centros?"
+],
+[
+"M6 · 3",
+"★★",
+"Curva de 90° LR de 4\" cortada a 30°. Qual é o avanço?"
+],
+[
+"M6 · 4",
+"★★",
+"Redução excêntrica 8\" × 6\". Qual é a diferença entre os eixos?"
+],
+[
+"M6 · 5",
+"★★",
+"Curva de gomos de 90° com 3 soldaduras. Qual é o ângulo de cada corte?"
+],
+[
+"M6 · 6",
+"★★★",
+"Desvio de 300 mm com curvas de 60°. Percurso e projeção entre centros?"
+]
+]
+},
+"M7": {
+"fecho": 67,
+"resumo": [
+"Bisel 37,5°, talão 1,6 mm, folga 2,4–3,2 mm — salvo indicação da EPS.",
+"Junta em metal branco: 25 mm para cada lado, por dentro e por fora.",
+"Trace com a cinta, corte por fora do risco, verifique a esquadria em quatro posições.",
+"Marque as quatro linhas de centro com punção e transfira o vazamento antes de cortar.",
+"Boca de lobo: 16 geratrizes, ordenadas da tabela, molde para repetir."
+],
+"quiz": [
+[
+"M7 · 1",
+"★",
+"Quais são os valores típicos do ângulo do bisel, do talão e da folga da raiz?"
+],
+[
+"M7 · 2",
+"★",
+"Pode cortar inox com oxicorte? Que método usa?"
+],
+[
+"M7 · 3",
+"★★",
+"Que defeito aparece se a folga da raiz for pequena de mais?"
+],
+[
+"M7 · 4",
+"★★",
+"Boca de lobo de 4\" em 4\": qual é a ordenada na geratriz a 45°? E a distância entre geratrizes?"
+]
+]
+},
+"M8": {
+"fecho": 74,
+"resumo": [
+"Nivele o tubo primeiro: é a referência de tudo.",
+"Folga com o calço, paredes à face, esquadria em dois planos — e só depois o primeiro ponto, em cima.",
+"Pontos em cruz: 12 h, 6 h, 3 h, 9 h, verificando entre cada um.",
+"Flanges: furos fora dos eixos e face em esquadria.",
+"Antes de entregar ao soldador: autoverificação completa."
+],
+"quiz": [
+[
+"M8 · 1",
+"★",
+"Onde se dá o primeiro ponto? E porque é que ainda se pode corrigir depois dele?"
+],
+[
+"M8 · 2",
+"★★",
+"Quantos pontos e de que comprimento leva uma junta de DN100?"
+],
+[
+"M8 · 3",
+"★★",
+"Prática 4: calcule o corte do tubo em diagonal (2\", desvio 300 mm, curvas de 45°)."
+],
+[
+"M8 · 4",
+"★★★",
+"A segunda curva do SP-01 ficou rodada 1°. Quanto fica fora a ponta de T3, a 800 mm?"
+]
+]
+},
+"M9": {
+"fecho": 79,
+"resumo": [
+"Rastreabilidade: cada peça ligada ao seu certificado pelo n.º de vazamento; cada soldadura ligada ao soldador.",
+"Copie o vazamento antes de cortar — para os dois pedaços.",
+"Soldaduras numeradas na ordem do fluxo; tudo registado no mapa de soldadura.",
+"Conheça as tolerâncias e os sete erros clássicos.",
+"Quase todos os defeitos de raiz começam na montagem: folga, talão, limpeza, alinhamento."
+],
+"quiz": [
+[
+"M9 · 1",
+"★",
+"Para que serve o número de vazamento?"
+],
+[
+"M9 · 2",
+"★★",
+"Quantas polegadas de soldadura tem um spool com 6 soldaduras de 4\"?"
+],
+[
+"M9 · 3",
+"★★",
+"Uma cota de 1000 mediu 1004 mm. Está dentro da tolerância habitual?"
+],
+[
+"M9 · 4",
+"★★★",
+"A radiografia mostra porosidade numa junta. Que causa de montagem procura primeiro?"
+]
+]
+},
+"M10": {
+"fecho": 86,
+"resumo": [
+"Divide-se a linha em spools pelo transporte, pelo peso e pelo acesso; entre eles ficam soldaduras de campo.",
+"O acerto deixa comprimento a mais para cortar à medida real da obra.",
+"Cada suporte tem uma função: apoiar, guiar, travar ou fixar. Monte-os como no desenho.",
+"O aço cresce 1,2 mm/m por cada 100 °C.",
+"Flanges de equipamentos alinham-se sem forçar. O ensaio hidrostático é a prova final."
+],
+"quiz": [
+[
+"M10 · 1",
+"★",
+"Qual é a diferença entre uma guia e um ponto fixo?"
+],
+[
+"M10 · 2",
+"★★",
+"Quanto cresce uma linha de aço-carbono de 40 m que aquece 150 °C?"
+],
+[
+"M10 · 3",
+"★★",
+"Uma linha de água de 4\" tem 20 m. Quantos vãos (e apoios) precisa, no mínimo, pela tabela?"
+],
+[
+"M10 · 4",
+"★★",
+"Pressão de projeto 10 bar. Qual é a pressão do ensaio hidrostático, com fator 1,5?"
+]
+]
+},
+"M11": {
+"fecho": 90,
+"resumo": [
+"Equipamentos sob pressão: Diretiva 2014/68/UE, DL 111-D/2017 em Portugal.",
+"Normas por assunto: EN 13480 / ASME B31.3 para a tubagem; EN 1092-1 (PN) e B16.5 (classe) para flanges — não misture.",
+"Certificado 3.1 ligado à peça pelo vazamento.",
+"END: VT sempre; PT e MT à superfície; RT e UT no interior.",
+"PIE: respeite os pontos H, W e R."
+],
+"quiz": [
+[
+"M11 · 1",
+"★",
+"Que diretiva europeia regula os equipamentos sob pressão?"
+],
+[
+"M11 · 2",
+"★",
+"Que tipo de certificado EN 10204 é o mais pedido para materiais de tubagem?"
+],
+[
+"M11 · 3",
+"★★",
+"Que ensaios mostram defeitos no interior de uma soldadura?"
+],
+[
+"M11 · 4",
+"★★",
+"Pode usar partículas magnéticas num tubo de inox 316L? Porquê?"
+]
+]
+}
+}
