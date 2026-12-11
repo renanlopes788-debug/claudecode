@@ -4,7 +4,7 @@ const path = require('path');
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage();
-  await p.goto('file://' + path.join(__dirname, 'manual.html'), { waitUntil: 'networkidle' });
+  await p.goto('file://' + path.join(__dirname, process.argv[3] || 'manual.html'), { waitUntil: 'networkidle' });
   await p.evaluate(() => document.fonts.ready);
   const issues = await p.evaluate(() => {
     const mm = 96 / 25.4, out = [];
