@@ -1,0 +1,4 @@
+capitulos.*.json
+tts/
+__pycache__/
+*.part.mp3
