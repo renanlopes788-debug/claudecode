@@ -1,0 +1,293 @@
+<section class="page part" data-parte="II|Materiais: aço carbono, inox e componentes">
+  <div class="bg" style="background-image:url(img/inox-manometro.jpg)"></div>
+  <div class="in">
+    <div class="pnum">II</div>
+    <h1>Materiais</h1>
+    <p>O inox é o centro do seu trabalho; o aço carbono aparece nos suportes, nas utilidades e nas linhas de vapor. Saber nomear cada material e cada peça é o primeiro passo para ser levado a sério.</p>
+    <ul><li><b>5</b>Aço carbono e aço inox</li><li><b>6</b>Inox higiénico: alimentar e farmacêutico</li><li><b>7</b>Tubo e acessórios</li><li><b>8</b>Flanges, juntas e aperto</li><li><b>9</b>Válvulas</li><li><b>10</b>Suportes</li></ul>
+  </div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="05" data-cap="5|Aço carbono e aço inox">
+  <div class="chap"><span class="n">5</span><h1>Aço carbono e aço inox</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>explicar em inglês as diferenças entre os dois materiais e as regras que mudam a forma de trabalhar.</div>
+  <p class="lead">O inox (<i>stainless steel</i>) não enferruja porque tem pelo menos <b>10,5 % de crómio</b>, que forma uma película invisível de óxido: a <b>passive layer</b>. Tudo o que fazemos com o inox serve para não destruir essa película. O aço carbono (<i>carbon steel</i>) não tem essa proteção: protege-se com tinta, galvanização ou isolamento.</p>
+  <table class="t">
+    <tr><th></th><th>Carbon steel (CS)</th><th>Stainless steel (SS)</th></tr>
+    <tr><td><b>Common grades</b></td><td>ASTM A106 Gr B, A53, A333 (low temp.), EN P235GH, P265GH</td><td>304 / 304L (1.4301 / 1.4307), 316 / 316L (1.4401 / 1.4404), duplex 2205 (1.4462)</td></tr>
+    <tr><td><b>Typical service</b></td><td>steam, condensate, fire water, cooling water, oil, gas, compressed air</td><td>food, dairy, beer, pharma, chemicals, demineralised water, CIP</td></tr>
+    <tr><td><b>Protection</b></td><td>paint, primer, galvanising, insulation</td><td>passive layer (chromium oxide): keep it clean</td></tr>
+    <tr><td><b>Magnetic?</b></td><td>yes</td><td>austenitic (304/316): no, or very little</td></tr>
+    <tr><td><b>Welding</b></td><td>TIG root, MAG / stick fill; preheat on thick walls</td><td>TIG with <b>back purge</b>; low heat input; interpass max ~150 °C</td></tr>
+    <tr><td><b>Filler</b></td><td>ER70S-6, E7018</td><td>ER308L for 304L, ER316L for 316L</td></tr>
+    <tr><td><b>After welding</b></td><td>clean, grind, paint</td><td>remove heat tint: pickle and passivate</td></tr>
+    <tr><td><b>Tools</b></td><td>normal tools</td><td><b>dedicated tools</b>: brushes, discs, files for SS only</td></tr>
+    <tr><td><b>Big enemy</b></td><td>rust (oxygen + water)</td><td>contamination with iron, chlorides, heat tint</td></tr>
+  </table>
+  <div class="g12">
+    <figure class="ph"><img src="../img/inox.jpg" style="height:56mm"><figcaption><b>Fig. #</b> Inox: limpo, sem tinta, a camada passiva faz o trabalho.</figcaption></figure>
+    <div>
+      <h3>Como se diz «L» e porque importa</h3>
+      <p>O <b>L</b> de 304L e 316L quer dizer <b>low carbon</b> (carbono ≤ 0,03 %). Menos carbono significa menos <b>sensitisation</b>: o crómio não se «gasta» a formar carbonetos junto à soldadura, e a zona soldada continua inoxidável. Por isso quase todo o inox de tubagem soldada é «L».</p>
+      <div class="say"><span class="lab">SAY</span>«Is this 316 or 316L? The cert says 1.4404, so it's 316L.» · «The 316 has molybdenum: better against chlorides.»</div>
+    </div>
+  </div>
+  <h3>Ler a marcação de um tubo de inox</h3>
+  <div class="formula"><div class="f">ASTM A312 TP316L · 2" Sch 10S · SMLS · HT 4A217 · EN 10204 3.1</div><div class="s">norma · tipo 316L · 2 polegadas, série 10S · sem costura (seamless) · número de corrida · certificado 3.1</div></div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="05">
+  <h2>Vocabulário do aço carbono</h2>
+  {{V:cs}}
+  <div class="g2 mt">
+    <figure class="ph"><img src="../guia-linhas/img/vapor-isolado.jpg" style="height:52mm"><figcaption><b>Fig. #</b> Linhas de vapor em aço carbono, isoladas e revestidas.</figcaption></figure>
+    <div>
+      <div class="say"><span class="lab">SAY</span>«This is a steam line, so it's carbon steel, P235GH. Do we need preheat?» · «Paint the welds after NDT, not before.»</div>
+      <div class="box atencao mt"><span class="lab">Galvanizado</span>Soldar ou cortar aço galvanizado liberta fumos de zinco (febre dos fumos metálicos). Peça sempre aspiração e máscara. Diga: <i>«We need fume extraction for the galvanised steel.»</i></div>
+    </div>
+  </div>
+  <div class="dlg"><h3>Diálogo: pré-aquecimento</h3>
+    <p class="y"><b>You:</b> The WPS for this steam line says preheat 100 degrees. What do we use: gas torch or electric mats?</p>
+    <p><b>Supervisor:</b> Gas torch is fine for this wall. Check it with the temperature crayon, 75 mm each side.</p>
+    <p class="y"><b>You:</b> OK. And between passes, keep it above 100, below 250?</p>
+    <p><b>Supervisor:</b> Correct. It's all in the WPS.</p>
+    <p class="n">«Temperature crayon / tempil stick» = lápis termoindicador. «Electric mats» = mantas de aquecimento elétrico.</p></div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="05">
+  <h2>Vocabulário do aço inox</h2>
+  {{V:ss}}
+  <h2 class="mt">As regras de ouro do inox, em inglês</h2>
+  <div class="g2">
+    <ol class="s">
+      <li><b>Keep it separate.</b> Store stainless away from carbon steel, on wood or plastic, never on steel racks.</li>
+      <li><b>Use dedicated tools.</b> Brushes, discs and files marked "SS only". Never use a brush that touched carbon steel.</li>
+      <li><b>No grinding CS nearby.</b> Sparks from carbon steel leave iron particles on stainless: they rust later.</li>
+      <li><b>Lift it with soft slings.</b> No chains or steel hooks directly on the pipe.</li>
+    </ol>
+    <ol class="s" start="5">
+      <li><b>Always purge.</b> No back purge, no root: the inside oxidises ("sugaring").</li>
+      <li><b>Mark with the right marker.</b> Chloride- and sulphur-free markers only. No soapstone inside hygienic tube.</li>
+      <li><b>Low heat input.</b> Short arc, controlled interpass temperature.</li>
+      <li><b>Clean the heat tint.</b> Pickle and passivate, or as the spec says.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="05">
+  <h2>Contaminação, coloração térmica e decapagem</h2>
+  <div class="g21">
+    <div>
+      <p>A <b>heat tint</b> (coloração térmica) é a película colorida que aparece junto à soldadura: palha, azul, castanho, cinzento. Quanto mais escura, mais crómio se perdeu e menos resistente à corrosão fica a zona. Muitas especificações aceitam apenas <b>palha clara</b> (<i>light straw</i>) por dentro do tubo.</p>
+      <table class="t ph2">
+        <tr><th>Cor</th><th>Como se diz</th><th>Normalmente</th></tr>
+        <tr><td>Prateado / sem cor</td><td>silver, no colour</td><td>acceptable</td></tr>
+        <tr><td>Palha clara</td><td>light straw</td><td>acceptable (most specs)</td></tr>
+        <tr><td>Palha escura / dourado</td><td>dark straw / gold</td><td>check the spec</td></tr>
+        <tr><td>Azul / roxo</td><td>blue / purple</td><td>rejected inside, clean outside</td></tr>
+        <tr><td>Cinzento / preto, granulado</td><td>grey / black, sugared</td><td>rejected: cut out</td></tr>
+      </table>
+      <h3 class="mt">Limpar e passivar</h3>
+      <ol class="s">
+        <li><b>Brush</b> with a stainless wire brush or use a non-woven pad.</li>
+        <li><b>Pickle:</b> apply pickling paste (acid) with a plastic brush; leave it for the time on the label.</li>
+        <li><b>Rinse</b> with clean water until neutral (pH paper).</li>
+        <li><b>Passivate</b> (if specified): the passive layer forms again.</li>
+      </ol>
+    </div>
+    <div class="col">
+      <figure class="ph"><img src="img/inox-maquina.jpg" style="height:112mm;object-position:50% 40%"><figcaption><b>Fig. #</b> Inox bem acabado: sem coloração, sem salpicos, sem marcas de ferro.</figcaption></figure>
+      <div class="box atencao"><span class="lab">Pasta decapante</span>É ácido (fluorídrico e nítrico): luvas de nitrilo, óculos, viseira e avental. Nunca deixar secar ao sol. Recolher a água de lavagem: <i>«Where do we dispose of the rinse water?»</i></div>
+    </div>
+  </div>
+  <div class="dlg"><h3>Diálogo: o inspetor encontra manchas de ferrugem</h3>
+    <p><b>QC:</b> There are rust spots on this spool. Stainless doesn't rust. What happened?</p>
+    <p class="y"><b>You:</b> It's surface contamination. Somebody was grinding carbon steel next to our rack yesterday.</p>
+    <p><b>QC:</b> OK. I want it cleaned and passivated before it goes up.</p>
+    <p class="y"><b>You:</b> No problem. We'll pickle it, rinse it and I'll call you for a re-inspection. Can we get a screen between us and the steel workers?</p>
+    <p class="n">Repare: explicar a causa e propor a solução, sem discutir. E pedir uma barreira para que não volte a acontecer.</p></div>
+  <div class="g2">
+    <div class="box mais"><span class="lab">Teste de ferro livre</span>Quando há dúvida, o inspetor pode fazer um <b>ferroxyl test</b> (reagente que fica azul onde há ferro livre) ou um teste de humidade. Diga: <i>«Can we do a ferroxyl test to check if it's free iron?»</i></div>
+    <div class="say"><span class="lab">SAY</span>«Keep the stainless covered when they're grinding nearby.» · «These spools need to be wrapped in plastic for transport.» · «Rust spots: clean, pickle, rinse, re-inspect.»</div>
+  </div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="06" data-cap="6|Inox higiénico: alimentar e farmacêutico">
+  <div class="chap"><span class="n">6</span><h1>Inox higiénico: alimentar e farmacêutico</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>conhecer o mundo do tubo higiénico, muito comum nos Países Baixos (laticínios, cerveja, sumos, farmacêutica), e as palavras que o definem.</div>
+  <p class="lead">Os Países Baixos são um dos maiores produtores de laticínios e de equipamento alimentar da Europa. Muito do inox que vai montar será <b>higiénico</b>: tubo fino, polido por dentro, soldado orbitalmente e ligado por <i>clamps</i>. Aqui as regras são outras: <b>tudo o que fica por dentro toca no alimento.</b></p>
+  <figure class="dgf">{{D:pipe_dims}}<figcaption><b>Fig. #</b> «Pipe» e «tube» não são a mesma coisa: a diferença está em como se dá a medida.</figcaption></figure>
+  <div class="g3">
+    <div class="card t"><span class="pill">1</span><h3>No dead legs</h3><p>Uma derivação fechada guarda produto e bactérias. Regra comum: comprimento da derivação ≤ 1,5 a 2 vezes o diâmetro.</p></div>
+    <div class="card t"><span class="pill">2</span><h3>Fully drainable</h3><p>A linha tem de esvaziar sozinha. Pendente contínua, sem «barrigas», para os pontos de dreno.</p></div>
+    <div class="card t"><span class="pill">3</span><h3>Smooth inside</h3><p>Raiz lisa, sem degrau (<i>hi-lo</i>), sem coloração, sem fendas. Verificado com boroscópio.</p></div>
+  </div>
+  <div class="g2">
+    <figure class="ph"><img src="../guia-linhas/img/tanques.jpg" style="height:62mm"><figcaption><b>Fig. #</b> Tanques de inox: produto, CIP e água quente partilham a mesma fábrica.</figcaption></figure>
+    <div>
+      <h3>Onde vai encontrar inox nos Países Baixos</h3>
+      <table class="t ph2">
+        <tr><td>Dairy (zuivel)</td><td>leite, queijo, iogurte, leite em pó</td></tr>
+        <tr><td>Brewery / beverages</td><td>cerveja, sumos, refrigerantes</td></tr>
+        <tr><td>Food processing</td><td>molhos, chocolate, batata, óleos</td></tr>
+        <tr><td>Pharma / biotech</td><td>água purificada (PW), WFI, vapor puro</td></tr>
+        <tr><td>Chemical</td><td>ácidos, solventes, água desmineralizada</td></tr>
+        <tr><td>Water treatment</td><td>osmose inversa, dosagem de químicos</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="06">
+  <h2>Vocabulário do inox higiénico</h2>
+  {{V:hyg}}
+  <figure class="dgf mt">{{D:clamp}}<figcaption><b>Fig. #</b> Ligação clamp: duas virolas soldadas ao tubo, uma junta e a abraçadeira apertada à mão.</figcaption></figure>
+  <div class="say"><span class="lab">SAY</span>«Is this a 2-inch clamp or a DN 50 clamp? They're not the same.» · «Hand-tight only: if you use a spanner, you crush the gasket.»</div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="06">
+  <h2>Trabalhar em obra higiénica</h2>
+  <div class="g21">
+    <div>
+      <table class="t ph2">
+        <tr><th>Situação</th><th>Em inglês</th></tr>
+        <tr><td>Medida de tubo</td><td>It's 53 by 1.5, DIN tube. / It's 2-inch OD tube, 16 gauge.</td></tr>
+        <tr><td>Corte</td><td>Cut it square with the orbital saw, then deburr inside and out.</td></tr>
+        <tr><td>Esquadria</td><td>The end must be square within 0.2 mm, or the orbital weld will fail.</td></tr>
+        <tr><td>Provete</td><td>Make a test coupon before production. QC wants to see the inside.</td></tr>
+        <tr><td>Pendente</td><td>Keep a minimum slope of 1 % back to the tank.</td></tr>
+        <tr><td>Derivação</td><td>Keep the branch as short as possible: no dead legs.</td></tr>
+        <tr><td>Suportes</td><td>Use hygienic clamps with rubber inserts, open design, easy to clean.</td></tr>
+        <tr><td>Proteção</td><td>Keep the end caps on until you weld. No dirt inside.</td></tr>
+        <tr><td>Juntas clamp</td><td>New gasket every time. Don't over-tighten the clamp.</td></tr>
+        <tr><td>Inspeção</td><td>QC will check every weld with the borescope and record it.</td></tr>
+        <tr><td>Registo</td><td>Write the weld number, date and welder ID on the weld log.</td></tr>
+        <tr><td>Limpeza</td><td>No grease, no markers, no tape residue inside the tube.</td></tr>
+      </table>
+    </div>
+    <div class="col">
+      <figure class="ph"><img src="../guia-linhas/img/quimicos.jpg" style="height:58mm"><figcaption><b>Fig. #</b> Tubagem de inox numa unidade de processo.</figcaption></figure>
+      <div class="kpi" style="grid-template-columns:1fr"><div><b>Ra ≤ 0,8 µm</b><span>acabamento interior típico em linhas alimentares</span></div></div>
+      <div class="kpi" style="grid-template-columns:1fr;margin-top:2mm"><div><b>≥ 1 %</b><span>pendente mínima habitual para drenagem total</span></div></div>
+    </div>
+  </div>
+  <div class="dlg"><h3>Diálogo: soldadura orbital</h3>
+    <p><b>Engineer:</b> All the product lines are orbital welded. Is your welder qualified for orbital?</p>
+    <p class="y"><b>You:</b> He's qualified for manual TIG, 6G. For orbital we need to check his certificate. Do you provide the orbital machine?</p>
+    <p><b>Engineer:</b> Yes, we have two. First weld of every day is a test coupon, and the inside is checked.</p>
+    <p class="y"><b>You:</b> Understood: coupon first, borescope check, then production. And the manual welds?</p>
+    <p><b>Engineer:</b> Only on utilities and supports. Never on product contact lines.</p>
+    <p class="n">Nunca prometa o que não sabe: «we need to check» é uma resposta profissional. E repita as regras para confirmar.</p></div>
+  <h3>Medidas de tubo higiénico mais comuns</h3>
+  <table class="t" style="font-size:8.4pt">
+    <tr><th>Nominal</th><th class="n">DN 25</th><th class="n">DN 40</th><th class="n">DN 50</th><th class="n">DN 65</th><th class="n">DN 80</th><th class="n">DN 100</th></tr>
+    <tr><td>DIN 11850 series 2 (mm)</td><td class="n">29 x 1.5</td><td class="n">41 x 1.5</td><td class="n">53 x 1.5</td><td class="n">70 x 2.0</td><td class="n">85 x 2.0</td><td class="n">104 x 2.0</td></tr>
+    <tr><td>Inch OD tube, ASTM A270 (mm)</td><td class="n">25.4 x 1.65</td><td class="n">38.1 x 1.65</td><td class="n">50.8 x 1.65</td><td class="n">63.5 x 1.65</td><td class="n">76.2 x 1.65</td><td class="n">101.6 x 2.11</td></tr>
+  </table>
+  <p class="small">Há outras séries (DIN 11850 série 1 e 3, ISO 1127, DIN 11866). Confirme sempre o OD e a espessura no desenho: um clamp DIN não serve num tubo em polegadas.</p>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="07" data-cap="7|Tubo e acessórios">
+  <div class="chap"><span class="n">7</span><h1>Tubo e acessórios</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>nomear o tubo, as suas pontas e medidas, e todos os acessórios de uma linha.</div>
+  {{V:pipe}}
+  <div class="g2 mt">
+    <figure class="ph"><img src="../img/tubos-stack.jpg" style="height:46mm"><figcaption><b>Fig. #</b> Tubos em armazém: verifique a marcação antes de levar.</figcaption></figure>
+    <div class="say"><span class="lab">SAY</span>«What's the marking on this pipe? 316L, seamless, 2-inch, schedule 10S, heat number 4A217.» · «I need one random length of 3-inch, schedule 40, bevelled end.»</div>
+  </div>
+  <div class="formula"><div class="f">quantity · item · size · angle / type · end · material · schedule</div><div class="s">A ordem para pedir qualquer peça: «Two · elbows · 2-inch · 90° long radius · butt weld · 316L · schedule 10S.»</div></div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="07">
+  <h2>Acessórios (fittings)</h2>
+  <figure class="dgf w70">{{D:acessorios}}<figcaption><b>Fig. #</b> Os acessórios mais comuns, com o nome em inglês.</figcaption></figure>
+  {{V:fittings}}
+  <div class="g2 mt">
+    <figure class="ph"><img src="../img/acessorios.jpg" style="height:34mm"><figcaption><b>Fig. #</b> Acessórios à espera de montagem.</figcaption></figure>
+    <div class="say"><span class="lab">SAY</span>«Eccentric reducer, <b>flat side up</b>, on the pump suction.» · «It's a reducing tee: run is 3-inch, branch is 2-inch.» · «We need a short-radius elbow here: no room for a long radius.»</div>
+  </div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="08" data-cap="8|Flanges, juntas e aperto">
+  <div class="chap"><span class="n">8</span><h1>Flanges, juntas e aperto</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>falar de tipos de flange, faces, juntas, pernos e sequência de aperto.</div>
+  <figure class="dgf w80">{{D:flange}}<figcaption><b>Fig. #</b> Ligação flangeada em corte.</figcaption></figure>
+  {{V:flanges}}
+  <div class="g2 mt">
+    <div class="box dica"><span class="lab">Regra dos dois furos</span>Numa flange, os furos ficam <b>desencontrados</b> do eixo vertical e horizontal: nunca um furo no topo. Em inglês: <i>«two-holing»</i> ou <i>«bolt holes straddle the centreline»</i>.</div>
+    <div class="say"><span class="lab">SAY</span>«Is it a weld neck or a slip-on?» · «Class 150 raised face, or PN 16?» · «Protect the faces with the plastic covers until bolting.»</div>
+  </div>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="08">
+  <h2>Juntas, pernos e binário</h2>
+  {{V:gaskets}}
+  <div class="g2 mt">
+    <div class="dlg"><h3>Diálogo: aperto de uma flange</h3>
+      <p><b>Supervisor:</b> What torque are you using on these?</p>
+      <p class="y"><b>You:</b> One hundred and twenty newton metres, from the bolting table. Three passes, star pattern: thirty, sixty, a hundred percent, then one check pass.</p>
+      <p><b>Supervisor:</b> Lubricated?</p>
+      <p class="y"><b>You:</b> Yes, anti-seize on the threads and under the nuts. I'll mark the flange when it's done.</p>
+      <p class="n">Saber dizer a sequência de aperto em inglês mostra profissionalismo.</p></div>
+    <div>
+      <figure class="ph"><img src="../img/junta-flange.jpg" style="height:44mm"><figcaption><b>Fig. #</b> Junta de flange: sempre nova, sempre centrada.</figcaption></figure>
+      <div class="say mt"><span class="lab">SAY</span>«The bolt holes don't line up: the flange is rotated half a hole.» · «We're short of two studs on this joint.»</div>
+    </div>
+  </div>
+  <h3>Problemas comuns numa ligação flangeada</h3>
+  <table class="t ph2">
+    <tr><td>Faces não paralelas</td><td>The flanges aren't parallel: there's a 3 mil gap at the top.</td></tr>
+    <tr><td>Furos desalinhados</td><td>The bolt holes are out by half a hole. We can't force it.</td></tr>
+    <tr><td>Junta errada</td><td>This gasket is for PN 16, the flange is class 150.</td></tr>
+    <tr><td>Pernos curtos</td><td>The studs are too short: no thread showing past the nut.</td></tr>
+    <tr><td>Fuga no ensaio</td><td>It's leaking at the flange: we'll depressurise and retorque.</td></tr>
+  </table>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="09" data-cap="9|Válvulas">
+  <div class="chap"><span class="n">9</span><h1>Válvulas</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>nomear os tipos de válvula, as suas peças e o estado em que se encontram.</div>
+  <figure class="dgf w80">{{D:valvulas}}<figcaption><b>Fig. #</b> Os principais tipos de válvula e para que servem.</figcaption></figure>
+  {{V:valves}}
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="09">
+  <h2>Falar de válvulas em obra</h2>
+  <div class="g2">
+    <figure class="ph"><img src="../img/valvula-volante.jpg" style="height:60mm"><figcaption><b>Fig. #</b> Válvula de volante: «Turn it clockwise to close.»</figcaption></figure>
+    <table class="t ph2">
+      <tr><th>Situação</th><th>Em inglês</th></tr>
+      <tr><td>Abrir / fechar</td><td>Open it fully / close it fully. Righty-tighty, lefty-loosey.</td></tr>
+      <tr><td>Sentido</td><td>Clockwise to close, anticlockwise to open.</td></tr>
+      <tr><td>Instalar</td><td>The arrow must point in the flow direction.</td></tr>
+      <tr><td>Orientação</td><td>Install it with the stem up / horizontal, never down.</td></tr>
+      <tr><td>Proteção</td><td>Open the ball valve before welding: the seats can burn.</td></tr>
+      <tr><td>Peças soltas</td><td>Take the internals out before welding the socket-weld valve.</td></tr>
+      <tr><td>Não toque</td><td>That valve is tagged and locked: don't operate it.</td></tr>
+    </table>
+  </div>
+  <div class="dlg"><h3>Diálogo: a válvula não veda</h3>
+    <p><b>Operator:</b> I've closed the valve upstream. You can open the flange.</p>
+    <p class="y"><b>You:</b> Thanks. Is the line drained and depressurised? Can you show me the drain?</p>
+    <p><b>Operator:</b> It's drained, but that valve is a bit old.</p>
+    <p class="y"><b>You:</b> Then I'll crack the flange slowly, bottom bolts last. If it's still passing, we stop and we need a blind or a second isolation.</p>
+    <p><b>Operator:</b> Fair enough. I'll stay here while you do it.</p>
+    <p class="n">«To crack a flange» = desapertar só um pouco para ver se há pressão ou líquido. Desaperte primeiro os pernos do lado oposto a si.</p></div>
+  <div class="box atencao"><span class="lab">Válvulas de esfera e soldadura</span>Em válvulas de esfera soldadas, os vedantes de PTFE queimam com o calor. Siga a instrução do fabricante: abrir a válvula, desmontar o corpo central ou arrefecer. Diga ao soldador: «Abre a válvula e solda com calma, para não queimar as sedes.»</div>
+  <h3>O estado de uma válvula</h3>
+  <table class="t ph2">
+    <tr><td>fully open / fully closed / half open</td><td>totalmente aberta / fechada / meio aberta</td></tr>
+    <tr><td>throttled</td><td>estrangulada (parcialmente aberta para regular)</td></tr>
+    <tr><td>stuck / seized</td><td>presa / gripada</td></tr>
+    <tr><td>leaking at the gland / passing</td><td>a pingar no bucim / não veda (deixa passar)</td></tr>
+    <tr><td>tagged out / locked</td><td>consignada / com cadeado</td></tr>
+  </table>
+</section>
+
+<section class="page" data-k="Parte II · Materiais" data-g="10" data-cap="10|Suportes">
+  <div class="chap"><span class="n">10</span><h1>Suportes</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>nomear cada tipo de suporte e explicar o que faz: segurar, guiar ou fixar.</div>
+  <figure class="dgf w70">{{D:suportes}}<figcaption><b>Fig. #</b> Tipos de suporte: apoio, guia, ponto fixo, pendural e mola.</figcaption></figure>
+  {{V:supports}}
+  <div class="box atencao"><span class="lab">Inox sobre aço carbono</span>O inox não deve assentar diretamente no aço carbono (corrosão galvânica e contaminação). Use separadores ou abraçadeiras com borracha. Diga: <i>«We need isolation pads between the stainless pipe and the steel beam.»</i></div>
+</section>

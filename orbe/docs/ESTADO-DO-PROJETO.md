@@ -56,6 +56,17 @@ Este ficheiro resume o que foi feito e as regras combinadas, para continuarmos d
     `python3 build.py pt|en|fr` e depois `NODE_PATH=$(npm root -g) node render.cjs guia.<lang>.html <saída>.pdf`.
   - Fotos Pexels/Unsplash em `fonte/guia-linhas/img/` (e reutiliza `fonte/img/`).
   - Marca confirmada pelo utilizador: OrbeTech (não «OrbeEdTech»).
+- **Manual «Inglês de obra para tubistas: aço carbono e inox»** (67 páginas, explicações PT-PT, conteúdo em inglês):
+  `OrbeTech-Ingles-de-Obra-Tubista.pdf`. Feito para o utilizador, que vai trabalhar como tubista nos Países Baixos
+  a partir de 4 de janeiro de 2027 (maioritariamente inox; é o único da equipa que fala inglês e interpreta para o soldador).
+  - 5 partes, 20 capítulos + anexos: números e polegadas, pessoas, documentos, isométricos; aço carbono, inox, inox higiénico,
+    tubo, acessórios, flanges, válvulas, suportes; ferramentas, verbos, cálculos, soldadura, purga, defeitos, montagem e ensaio;
+    segurança (VCA, LMRA, autorizações); frases-chave, 8 diálogos, interpretação para o soldador, cultura holandesa, mensagens;
+    abreviaturas, glossário EN–PT automático (409 termos), exercícios com soluções, créditos.
+  - Fonte em `fonte/ingles-obra/`: vocabulário em `vocab.py` (marcadores `{{V:chave}}`, glossário `{{GLOSS:n/N}}`),
+    esquemas novos em `diag2.py` (reutiliza `../guia-linhas/diag.py` em inglês), `python3 build.py` e depois
+    `NODE_PATH=$(npm root -g) node render.cjs manual.html <saída>.pdf`.
+  - Próximos passos possíveis: guia de bolso, áudio em inglês dos diálogos, simulações de conversa (Claude como encarregado holandês).
 
 ## Ideias em aberto para retomar
 

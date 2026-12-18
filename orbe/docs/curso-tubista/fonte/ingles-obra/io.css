@@ -1,0 +1,36 @@
+/* Componentes próprios do manual de inglês de obra */
+table.vt{font-size:8.3pt}
+table.vt td{padding:.9mm 1.8mm}
+table.vt td:first-child{font-weight:700;color:var(--navy);width:30%}
+table.vt td:nth-child(2){width:27%}
+table.vt td:nth-child(3){color:#3D4656;font-style:italic}
+table.vt.two td:first-child{width:50%}
+.en{font-weight:700;color:var(--navy)}
+.say{background:#EAF2FC;border-radius:2mm;padding:2.6mm 3.4mm;font-size:9.2pt}
+.say .lab{color:var(--blue);font-weight:800;margin-right:1.2mm}
+.dlg{background:#fff;border:1px solid var(--line);border-radius:2.4mm;padding:3mm 3.8mm;font-size:9pt}
+.dlg h3{margin:0 0 1.6mm;font-size:10pt;color:var(--navy)}
+.dlg p{margin:.9mm 0;line-height:1.38}
+.dlg p b{display:inline-block;min-width:21mm;color:var(--blue)}
+.dlg p.y b{color:var(--orange)}
+.dlg p.n{color:#5B6472;font-size:8.2pt;font-style:italic;border-top:1px dashed var(--line);padding-top:1.4mm;margin-top:2mm}
+table.ph2{font-size:8.4pt}
+table.ph2 td{padding:1mm 1.8mm}
+table.ph2 td:nth-child(2){font-weight:600;color:var(--navy)}
+table.ph2 td:first-child{width:34%;color:#3D4656}
+table.gl{font-size:7.3pt;width:100%;border-collapse:collapse}
+table.gl td{padding:.55mm 1.4mm;border-bottom:1px solid var(--line);vertical-align:top}
+table.gl td.e{font-weight:700;color:var(--navy);width:24%}
+table.gl td.p{width:26%;color:#2C3442}
+table.gl td.sep{width:0;padding:0;border-left:1px solid var(--line)}
+table.gl tr.L td{background:#F4F6F9;color:var(--orange);font-weight:900;font-size:8pt;padding-top:.8mm}
+.ab{columns:2;column-gap:6mm;font-size:8pt}
+.ab div{break-inside:avoid;padding:.55mm 0;border-bottom:1px solid var(--line)}
+.ab div b{display:inline-block;min-width:17mm;color:var(--navy)}
+.plan td:first-child{width:22mm;font-weight:700;color:var(--navy)}
+.tick{display:inline-block;width:3.2mm;height:3.2mm;border:1.4px solid var(--navy);border-radius:.6mm;margin-right:1.4mm;vertical-align:-.5mm}
+.page.dl .dlg{font-size:10pt;padding:3.6mm 4.4mm}
+.page.dl .dlg p{margin:1.5mm 0;line-height:1.45}
+.page.dl .dlg p.n{font-size:9pt}
+.ab{font-size:8.8pt}
+.ab div{padding:1.1mm 0}
