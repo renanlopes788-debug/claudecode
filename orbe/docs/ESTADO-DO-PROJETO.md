@@ -55,7 +55,7 @@ Este ficheiro resume o que foi feito e as regras combinadas, para continuarmos d
   - Fonte em `fonte/guia-linhas/`: `pages-<lang>/*.html`, esquemas SVG trilingues em `diag.py`,
     `python3 build.py pt|en|fr` e depois `NODE_PATH=$(npm root -g) node render.cjs guia.<lang>.html <saída>.pdf`.
   - Fotos Pexels/Unsplash em `fonte/guia-linhas/img/` (e reutiliza `fonte/img/`).
-  - O utilizador escreveu «OrbeEdTech»: usou-se a marca OrbeTech; confirmar se é um novo nome.
+  - Marca confirmada pelo utilizador: OrbeTech (não «OrbeEdTech»).
 
 ## Ideias em aberto para retomar
 
