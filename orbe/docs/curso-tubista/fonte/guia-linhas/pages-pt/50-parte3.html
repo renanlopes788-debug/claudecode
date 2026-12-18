@@ -1,0 +1,102 @@
+<section class="page part" data-parte="III|Ler o mapa: o P&amp;ID">
+  <div class="bg" style="background-image:url(../img/desenhos.jpg)"></div>
+  <div class="in">
+    <div class="pnum">III</div>
+    <h1>Ler o mapa: o P&amp;ID</h1>
+    <p>O P&amp;ID é o mapa da instalação. Quem o sabe ler percebe a linha antes de a ver, e encontra-a no meio de mil tubos.</p>
+    <ul><li><b>16</b>Como se lê um P&amp;ID: símbolos, códigos e um exemplo resolvido passo a passo</li></ul>
+  </div>
+</section>
+
+<section class="page" data-k="Parte III · Ler o mapa: o P&amp;ID" data-g="16" data-cap="16|Como se lê um P&amp;ID">
+  <div class="chap"><span class="n">16</span><h1>Como se lê um P&amp;ID</h1></div>
+  <div class="box obj"><span class="lab">Objetivo</span>distinguir os desenhos de um projeto, reconhecer os símbolos e ler um P&amp;ID do princípio ao fim.</div>
+  <p class="lead"><b>P&amp;ID</b> quer dizer <i>Piping and Instrumentation Diagram</i>: diagrama de tubagem e instrumentação. Mostra <b>todas</b> as linhas, válvulas, instrumentos e equipamentos e como se ligam, mas <b>não</b> mostra distâncias, cotas nem a posição real no espaço.</p>
+  <table class="t">
+    <tr><th>Desenho</th><th>O que mostra</th><th>O que não mostra</th><th>Quem mais usa</th></tr>
+    <tr><td><b>PFD</b> (fluxograma de processo)</td><td>Os grandes equipamentos e caudais, pressões e temperaturas principais</td><td>Válvulas pequenas, drenos, instrumentos de campo</td><td>Engenheiros de processo</td></tr>
+    <tr><td><b>P&amp;ID</b></td><td>Todas as linhas, válvulas, instrumentos, números de linha e classes</td><td>Distâncias, cotas, posição no espaço</td><td>Todos: projeto, operação, manutenção, montagem</td></tr>
+    <tr><td><b>Implantação / 3D</b></td><td>Onde fica cada equipamento e por onde passam as linhas</td><td>Pormenor de cada linha</td><td>Projetistas, encarregados</td></tr>
+    <tr><td><b>Isométrico</b></td><td>Uma linha em 3D, com cotas, materiais e soldas</td><td>O resto da instalação</td><td>Tubistas, soldadores, controlo de qualidade</td></tr>
+  </table>
+  <div class="g2">
+    <div class="cmp"><span class="lab">Comparação</span>o P&amp;ID é o mapa do metro: mostra todas as linhas, estações e ligações, mas não as distâncias reais nem as curvas dos túneis. O isométrico é a planta detalhada de uma única estação.</div>
+    <div class="box dica"><span class="lab">Dica de oficina</span>o isométrico diz <b>como</b> montar; o P&amp;ID diz <b>porquê</b>. Quando o isométrico tem uma válvula que parece não fazer sentido, abra o P&amp;ID e veja a função dela no sistema.</div>
+  </div>
+  <h2>Os símbolos básicos</h2>
+  <figure class="dgf w70">{{D:pid_simbolos}}<figcaption><b>Fig. #</b> Símbolos mais usados (base ISA 5.1 / ISO 10628). Cada projeto tem uma folha de legenda: consulte-a sempre.</figcaption></figure>
+</section>
+
+<section class="page" data-k="Parte III · Ler o mapa: o P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">Os códigos: equipamentos, instrumentos e linhas</h2>
+  <div class="g3">
+    <div class="card t"><span class="pill">Equipamentos</span><h3>Letra + número</h3><p><b>P</b>-101 bomba · <b>T</b>-101 tanque · <b>E</b>-101 permutador · <b>V</b>-101 vaso · <b>C</b>-101 compressor · <b>K</b> ou <b>B</b> caldeira (depende do projeto). Bombas em paralelo: <b>P-101A / P-101B</b> (uma trabalha, outra de reserva).</p></div>
+    <div class="card t"><span class="pill">Instrumentos</span><h3>Letras + número da malha</h3><p>As letras dizem o que mede e o que faz (cap. 12). O número é o da <b>malha</b>: FT-104, FIC-104 e FV-104 trabalham juntos. Círculo simples: no campo. Com traço: na sala de controlo.</p></div>
+    <div class="card t"><span class="pill">Linhas</span><h3>Diâmetro-fluido-número-classe</h3><p><b>3"-W-1001-A1</b>: 3 polegadas, água (W), linha 1001, classe A1. Pode juntar o isolamento (IH, IC, IP) e a traçagem.</p></div>
+  </div>
+  <h2>Os detalhes que mais escapam</h2>
+  <div class="g2">
+    <ul class="d">
+      <li><b>Mudança de classe</b>: um traço com as duas classes indicadas (por exemplo, A1 | B2), normalmente numa válvula ou flange. A partir dali, os materiais mudam.</li>
+      <li><b>Mudança de diâmetro</b>: o símbolo da redução, com os dois diâmetros.</li>
+      <li><b>Limite de fornecimento</b>: onde acaba o trabalho de um empreiteiro e começa o de outro.</li>
+      <li><b>Notas</b>: «inclinação 1:100», «sem bolsas», «mínimo 10 D retos», «válvula selada aberta (CSO)». São ordens, não sugestões.</li>
+    </ul>
+    <ul class="d">
+      <li><b>Setas de continuação</b>: a linha continua noutra folha; a seta indica o número do desenho.</li>
+      <li><b>Válvulas normalmente fechadas (NC)</b>: desenhadas a cheio ou com a indicação NC. Drenos, respiros e by-passes costumam ser NC.</li>
+      <li><b>Pacotes</b> (<i>skids</i>): equipamentos que vêm montados de fábrica, dentro de um retângulo tracejado.</li>
+      <li><b>Revisões</b>: um triângulo com a letra da revisão marca o que mudou. Trabalhe sempre com a revisão em vigor.</li>
+    </ul>
+  </div>
+  <div class="box atencao"><span class="lab">Atenção</span>um P&amp;ID desatualizado é perigoso: a manutenção isola a válvula errada, o operador abre o que devia estar fechado. Quando a montagem obrigar a uma alteração, ela tem de voltar ao P&amp;ID (<b>«como construído»</b>).</div>
+  <div class="g12">
+    <figure class="ph"><img src="../img/desenhos.jpg" style="height:52mm"><figcaption><b>Fig. #</b> Desenhos de projeto em cima da bancada: P&amp;ID, isométricos e folhas de suporte trabalham juntos.</figcaption></figure>
+    <div class="mentor"><div class="av">M</div><div><b class="who">Nota do mentor</b>Quando receber um P&amp;ID pela primeira vez, faça como eu fazia: imprima-o, pegue num marcador e pinte a linha de processo principal, do princípio ao fim. Depois pinte, com outra cor, as linhas que entram e saem dela. Em meia hora fica a conhecer o sistema melhor do que muita gente que lá trabalha há anos.</div></div>
+  </div>
+</section>
+
+<section class="page" data-k="Parte III · Ler o mapa: o P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">Exemplo resolvido: a água de arrefecimento</h2>
+  <p class="lead">Este é um P&amp;ID simplificado de um circuito de água de arrefecimento. Os números laranja indicam a ordem pela qual o vamos ler na página seguinte. Tente lê-lo sozinho primeiro.</p>
+  <figure class="dgf">{{D:pid_exemplo}}<figcaption><b>Fig. #</b> P&amp;ID didático: tanque, duas bombas em paralelo, permutador com PSV e controlo de caudal.</figcaption></figure>
+  <div class="g2">
+    <div class="box obj"><span class="lab">Desafio</span>antes de virar a página, responda: quantas bombas trabalham ao mesmo tempo? Onde está a proteção contra sobrepressão? Qual é o diâmetro da linha que sai do tanque? O que acontece ao caudal se o permutador sujar?</div>
+    <div class="box dica"><span class="lab">Método</span>leia sempre na mesma ordem: <b>1)</b> carimbo e legenda, <b>2)</b> equipamentos, <b>3)</b> linha principal no sentido do fluido, <b>4)</b> válvulas, <b>5)</b> instrumentos e malhas, <b>6)</b> drenos, respiros e notas.</div>
+  </div>
+  <h2>Abreviaturas que vai encontrar ao lado das válvulas</h2>
+  <table class="t">
+    <tr><th>Sigla</th><th>Significado</th><th>Na prática</th></tr>
+    <tr><td><b>NO / NC</b></td><td>Normalmente aberta / normalmente fechada</td><td>Posição da válvula em funcionamento normal</td></tr>
+    <tr><td><b>LO / LC</b></td><td>Bloqueada aberta / bloqueada fechada (com cadeado)</td><td>Só se manobra com autorização</td></tr>
+    <tr><td><b>CSO / CSC</b></td><td>Selada aberta / selada fechada</td><td>Típico nas válvulas antes e depois das PSV</td></tr>
+    <tr><td><b>FC / FO / FL</b></td><td>Falha fecha / falha abre / falha fica</td><td>O que a válvula de controlo faz se faltar o ar ou a energia: escolhe-se a posição mais segura</td></tr>
+    <tr><td><b>TYP.</b></td><td>Típico</td><td>O pormenor repete-se em todos os casos iguais</td></tr>
+    <tr><td><b>SP / HLL / LLL</b></td><td>Ponto especial / nível alto / nível baixo</td><td>Notas de projeto ligadas a instrumentos e alarmes</td></tr>
+  </table>
+</section>
+
+<section class="page" data-k="Parte III · Ler o mapa: o P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">A leitura, passo a passo</h2>
+  <table class="t">
+    <tr><th>Nº</th><th>O que se vê</th><th>O que significa</th></tr>
+    <tr><td><b>1</b></td><td>T-101, tanque de água</td><td>A origem do circuito. Tem nível de líquido: a bomba aspira por baixo.</td></tr>
+    <tr><td><b>2</b></td><td>Linha 3"-W-1001-A1</td><td>Sucção comum em 3", água, classe A1 (aço carbono, Class 150). Tudo nesta linha segue a classe A1.</td></tr>
+    <tr><td><b>3</b></td><td>P-101A e P-101B, cada uma com válvula de bloqueio na sucção</td><td>Duas bombas em paralelo: uma trabalha, a outra fica de reserva. Os bloqueios permitem tirar uma bomba com a outra em serviço.</td></tr>
+    <tr><td><b>4</b></td><td>Retenção + bloqueio na descarga de cada bomba</td><td>O arranjo clássico: a retenção impede que a bomba em serviço empurre água para trás pela bomba parada.</td></tr>
+    <tr><td><b>5</b></td><td>PI-102 no coletor de descarga</td><td>Manómetro local: o operador vê a pressão de descarga.</td></tr>
+    <tr><td><b>6</b></td><td>E-101, permutador, linha 2"-W-1002-A1</td><td>A água arrefece o processo. Depois das bombas, a linha reduz para 2".</td></tr>
+    <tr><td><b>7</b></td><td>PSV-105 no permutador e TI-103 à saída</td><td>A PSV protege o permutador contra sobrepressão (por exemplo, se a água ficar presa e aquecer). O TI mostra a temperatura de saída.</td></tr>
+    <tr><td><b>8</b></td><td>FT-104 → FIC-104 → FV-104 (tracejado)</td><td>Malha de controlo de caudal: mede, decide na sala de controlo (círculo com traço) e atua na válvula.</td></tr>
+    <tr><td><b>9</b></td><td>Bloqueios e by-pass com globo à volta da FV-104</td><td>A estação de controlo: permite reparar a válvula de controlo regulando à mão no by-pass.</td></tr>
+    <tr><td><b>10</b></td><td>Dreno no ponto baixo da sucção</td><td>Para esvaziar o coletor de sucção e as bombas.</td></tr>
+  </table>
+  <div class="ex"><span class="pill g">Respostas ao desafio</span>
+    <p>Trabalha <b>uma</b> bomba (A ou B); a outra é de reserva. A proteção contra sobrepressão é a <b>PSV-105</b>. A linha que sai do tanque é de <b>3"</b>. Se o permutador sujar, a perda de carga aumenta e o caudal tenderia a baixar, mas o <b>FIC-104 abre mais a FV-104</b> para o manter, até ao limite em que a válvula fica toda aberta. Nessa altura, o operador vê o alarme e chama a manutenção.</p></div>
+  <div class="g2">
+    <div class="box mais"><span class="lab">O que o tubista tira daqui</span>número das linhas a montar, classe (materiais), localização das retenções e do sentido, ligações para PI, TI e FT, posição dos drenos e as flanges para retirar a FV-104 e a PSV.</div>
+    <div class="box atencao"><span class="lab">O que o P&amp;ID não diz</span>comprimentos, cotas, curvas, orientação das derivações e posição dos suportes. Isso está no <b>isométrico</b> e nos desenhos de suportes. Nunca monte a partir do P&amp;ID.</div>
+  </div>
+  <div class="cmp"><span class="lab">Comparação</span>«falha fecha» é como o travão de mão de um camião de ar comprimido: se o ar falhar, o travão aperta sozinho, porque parado é a posição segura. Numa linha de combustível para um queimador, a válvula de controlo é FC pela mesma razão.</div>
+  <div class="box obj"><span class="lab">Exercício</span>o cliente quer poder retirar o permutador E-101 sem parar as bombas. Que válvulas acrescentava no P&amp;ID, e onde? (Pista: pense em bloqueios à entrada e à saída do permutador e num by-pass.)</div>
+</section>
