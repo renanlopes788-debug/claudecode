@@ -408,7 +408,7 @@ def valvulas():
     b += f'<line x1="{x+100}" y1="{y+94}" x2="{x+100}" y2="{y+40}" stroke="{NAVY}" stroke-width="3"/><path d="M{x+76},{y+58} h48 v22 h-48 z" fill="{g}" stroke="{NAVY}" stroke-width="1.4"/><ellipse cx="{x+100}" cy="{y+38}" rx="22" ry="5.5" fill="none" stroke="{RED}" stroke-width="3"/>'
     b += f'<path d="M{x+28},{y+118} H{x+100} V{y+90} H{x+170}" fill="none" stroke="{ORANGE}" stroke-width="1.8" marker-end="url(#ah)"/>'
     # esfera
-    x, y, c = cell(2, T('Esfera', 'Ball', 'Robinet à tournant sphérique'), T('¼ de volta · abre/fecha rápido', '¼ turn · quick on/off', '¼ de tour · ouverture/fermeture rapide'))
+    x, y, c = cell(2, T('Esfera', 'Ball', 'Robinet à boisseau sphérique'), T('¼ de volta · abre/fecha rápido', '¼ turn · quick on/off', '¼ de tour · ouverture/fermeture rapide'))
     b += c + f'<rect x="{x+20}" y="{y+90}" width="160" height="34" fill="{f}" stroke="{NAVY}" stroke-width="1.4"/>'
     b += f'<circle cx="{x+100}" cy="{y+107}" r="30" fill="{g}" stroke="{NAVY}" stroke-width="1.6"/><rect x="{x+70}" y="{y+96}" width="60" height="22" fill="{f}"/>'
     b += f'<line x1="{x+100}" y1="{y+77}" x2="{x+100}" y2="{y+55}" stroke="{NAVY}" stroke-width="3"/><rect x="{x+98}" y="{y+50}" width="62" height="9" rx="3" fill="{RED}"/>'
@@ -616,7 +616,7 @@ def pid_simbolos():
         (lambda x, y: sig([(x, y), (x + 60, y)], 'p'), T('Sinal pneumático', 'Pneumatic signal', 'Signal pneumatique')),
         (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_gate(x + 30, y, 10), T('Válvula de gaveta', 'Gate valve', 'Robinet-vanne')),
         (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_globe(x + 30, y, 10), T('Válvula globo', 'Globe valve', 'Soupape (globe)')),
-        (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_ball(x + 30, y, 10), T('Válvula de esfera', 'Ball valve', 'Robinet à tournant sphérique')),
+        (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_ball(x + 30, y, 10), T('Válvula de esfera', 'Ball valve', 'Robinet à boisseau sphérique')),
         (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_butterfly(x + 30, y, 10), T('Válvula de borboleta', 'Butterfly valve', 'Vanne papillon')),
         (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_check(x + 30, y, 10, 1), T('Retenção (seta = sentido)', 'Check valve (arrow = direction)', 'Clapet (flèche = sens)')),
         (lambda x, y: pipe([(x, y), (x + 60, y)], 1.5, NAVY) + v_control(x + 30, y + 6, 10), T('Válvula de controlo', 'Control valve', 'Vanne de régulation')),

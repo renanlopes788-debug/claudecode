@@ -48,6 +48,14 @@ Este ficheiro resume o que foi feito e as regras combinadas, para continuarmos d
   - Scripts em `fonte/build/audio-i18n/`, pela ordem `texto.py` → `norma.py` → `fala.py`.
   - Para refazer: descarregar o modelo `kokoro-v1.0.onnx` e `voices-v1.0.bin` (thewh1teagle/kokoro-onnx, release model-files-v1.0) para `audio-i18n/tts/`, depois correr `python3 texto.py en` e `python3 fala.py en` (o mesmo com `fr`).
   - Limitações: voz sintética; os termos portugueses do glossário são lidos com sotaque estrangeiro.
+- **Guia do Mentor «Como funciona uma linha de tubagem»** (55 páginas, PT/EN/FR):
+  `OrbeTech-Guia-Linhas-de-Tubagem-PT.pdf`, `OrbeTech-Piping-Lines-Guide-EN.pdf`, `OrbeTech-Guide-Lignes-de-Tuyauterie-FR.pdf`.
+  - 5 partes, 20 capítulos: funcionamento geral, componentes e funções, válvulas, leitura de P&ID,
+    linhas de vapor, ar comprimido e químicos, do projeto ao arranque; glossário, revisão e créditos.
+  - Fonte em `fonte/guia-linhas/`: `pages-<lang>/*.html`, esquemas SVG trilingues em `diag.py`,
+    `python3 build.py pt|en|fr` e depois `NODE_PATH=$(npm root -g) node render.cjs guia.<lang>.html <saída>.pdf`.
+  - Fotos Pexels/Unsplash em `fonte/guia-linhas/img/` (e reutiliza `fonte/img/`).
+  - O utilizador escreveu «OrbeEdTech»: usou-se a marca OrbeTech; confirmar se é um novo nome.
 
 ## Ideias em aberto para retomar
 

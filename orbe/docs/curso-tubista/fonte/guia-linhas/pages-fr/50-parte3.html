@@ -1,0 +1,102 @@
+<section class="page part" data-parte="III|Lire la carte : le P&amp;ID">
+  <div class="bg" style="background-image:url(../img/desenhos.jpg)"></div>
+  <div class="in">
+    <div class="pnum">III</div>
+    <h1>Lire la carte : le P&amp;ID</h1>
+    <p>Le P&amp;ID est la carte de l’installation. Celui qui sait le lire comprend la ligne avant de la voir, et la retrouve au milieu de mille tubes.</p>
+    <ul><li><b>16</b>Comment lire un P&amp;ID : symboles, codes et exemple résolu pas à pas</li></ul>
+  </div>
+</section>
+
+<section class="page" data-k="Partie III · Lire la carte : le P&amp;ID" data-g="16" data-cap="16|Comment lire un P&amp;ID">
+  <div class="chap"><span class="n">16</span><h1>Comment lire un P&amp;ID</h1></div>
+  <div class="box obj"><span class="lab">Objectif</span>distinguer les plans d’un projet, reconnaître les symboles et lire un P&amp;ID du début à la fin.</div>
+  <p class="lead"><b>P&amp;ID</b> signifie <i>Piping and Instrumentation Diagram</i> : schéma de tuyauterie et d’instrumentation (on dit aussi PID ou TI). Il montre <b>toutes</b> les lignes, robinets, instruments et équipements et la façon dont ils sont reliés, mais il ne montre <b>pas</b> les distances, les cotes ni la position réelle dans l’espace.</p>
+  <table class="t">
+    <tr><th>Plan</th><th>Ce qu’il montre</th><th>Ce qu’il ne montre pas</th><th>Principaux utilisateurs</th></tr>
+    <tr><td><b>PFD</b> (schéma de procédé)</td><td>Les grands équipements et les principaux débits, pressions et températures</td><td>Petits robinets, purges, instruments de terrain</td><td>Ingénieurs procédés</td></tr>
+    <tr><td><b>P&amp;ID</b></td><td>Toutes les lignes, robinets, instruments, numéros de ligne et classes</td><td>Distances, cotes, position dans l’espace</td><td>Tous : études, exploitation, maintenance, montage</td></tr>
+    <tr><td><b>Implantation / 3D</b></td><td>L’emplacement de chaque équipement et le passage des lignes</td><td>Le détail de chaque ligne</td><td>Projeteurs, chefs de chantier</td></tr>
+    <tr><td><b>Isométrique</b></td><td>Une ligne en 3D, avec cotes, matériaux et soudures</td><td>Le reste de l’installation</td><td>Tuyauteurs, soudeurs, contrôle qualité</td></tr>
+  </table>
+  <div class="g2">
+    <div class="cmp"><span class="lab">Comparaison</span>le P&amp;ID est le plan du métro : il montre toutes les lignes, les stations et les correspondances, mais pas les distances réelles ni les courbes des tunnels. L’isométrique est le plan détaillé d’une seule station.</div>
+    <div class="box dica"><span class="lab">Astuce d’atelier</span>l’isométrique dit <b>comment</b> monter ; le P&amp;ID dit <b>pourquoi</b>. Quand l’isométrique comporte un robinet qui semble ne servir à rien, ouvrez le P&amp;ID et regardez sa fonction dans le système.</div>
+  </div>
+  <h2>Les symboles de base</h2>
+  <figure class="dgf w70">{{D:pid_simbolos}}<figcaption><b>Fig. #</b> Symboles les plus utilisés (base ISA 5.1 / ISO 10628). Chaque projet possède une feuille de légende : consultez-la toujours.</figcaption></figure>
+</section>
+
+<section class="page" data-k="Partie III · Lire la carte : le P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">Les codes : équipements, instruments et lignes</h2>
+  <div class="g3">
+    <div class="card t"><span class="pill">Équipements</span><h3>Lettre + numéro</h3><p><b>P</b>-101 pompe · <b>T</b>-101 réservoir · <b>E</b>-101 échangeur · <b>V</b>-101 capacité · <b>C</b>-101 compresseur · <b>K</b> ou <b>B</b> chaudière (selon le projet). Pompes en parallèle : <b>P-101A / P-101B</b> (l’une fonctionne, l’autre est en secours).</p></div>
+    <div class="card t"><span class="pill">Instruments</span><h3>Lettres + numéro de boucle</h3><p>Les lettres disent ce qui est mesuré et ce qui est fait (chap. 12). Le numéro est celui de la <b>boucle</b> : FT-104, FIC-104 et FV-104 travaillent ensemble. Cercle simple : sur le terrain. Avec un trait : en salle de contrôle.</p></div>
+    <div class="card t"><span class="pill">Lignes</span><h3>Diamètre-fluide-numéro-classe</h3><p><b>3"-W-1001-A1</b> : 3 pouces, eau (W), ligne 1001, classe A1. On peut y ajouter le calorifuge (IH, IC, IP) et le traçage.</p></div>
+  </div>
+  <h2>Les détails qui échappent le plus</h2>
+  <div class="g2">
+    <ul class="d">
+      <li><b>Changement de classe</b> : un trait avec les deux classes indiquées (par exemple A1 | B2), en général sur un robinet ou une bride. À partir de là, les matériaux changent.</li>
+      <li><b>Changement de diamètre</b> : le symbole de la réduction, avec les deux diamètres.</li>
+      <li><b>Limite de fourniture</b> : là où s’arrête le travail d’une entreprise et où commence celui d’une autre.</li>
+      <li><b>Notes</b> : « pente 1:100 », « sans poche », « 10 D droits minimum », « robinet plombé ouvert (CSO) ». Ce sont des ordres, pas des suggestions.</li>
+    </ul>
+    <ul class="d">
+      <li><b>Flèches de renvoi</b> : la ligne continue sur une autre feuille ; la flèche indique le numéro du plan.</li>
+      <li><b>Robinets normalement fermés (NC)</b> : dessinés pleins ou avec la mention NC. Purges, évents et by-pass sont généralement NC.</li>
+      <li><b>Ensembles</b> (<i>skids</i>) : équipements livrés montés d’usine, dans un rectangle en pointillé.</li>
+      <li><b>Révisions</b> : un triangle avec la lettre de révision marque ce qui a changé. Travaillez toujours avec la révision en vigueur.</li>
+    </ul>
+  </div>
+  <div class="box atencao"><span class="lab">Attention</span>un P&amp;ID périmé est dangereux : la maintenance isole le mauvais robinet, l’opérateur ouvre ce qui devait rester fermé. Quand le montage impose une modification, elle doit être reportée sur le P&amp;ID (<b>« tel que construit »</b>).</div>
+  <div class="g12">
+    <figure class="ph"><img src="../img/desenhos.jpg" style="height:52mm"><figcaption><b>Fig. #</b> Plans de projet sur l’établi : P&amp;ID, isométriques et fiches de supports travaillent ensemble.</figcaption></figure>
+    <div class="mentor"><div class="av">M</div><div><b class="who">Note du mentor</b>Quand vous recevez un P&amp;ID pour la première fois, faites comme moi : imprimez-le, prenez un surligneur et coloriez la ligne de procédé principale, du début à la fin. Puis coloriez, d’une autre couleur, les lignes qui y entrent et en sortent. En une demi-heure, vous connaîtrez le système mieux que bien des gens qui y travaillent depuis des années.</div></div>
+  </div>
+</section>
+
+<section class="page" data-k="Partie III · Lire la carte : le P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">Exemple résolu : l’eau de refroidissement</h2>
+  <p class="lead">Voici un P&amp;ID simplifié d’un circuit d’eau de refroidissement. Les numéros orange indiquent l’ordre dans lequel nous le lirons à la page suivante. Essayez d’abord de le lire seul.</p>
+  <figure class="dgf">{{D:pid_exemplo}}<figcaption><b>Fig. #</b> P&amp;ID pédagogique : réservoir, deux pompes en parallèle, échangeur avec PSV et régulation de débit.</figcaption></figure>
+  <div class="g2">
+    <div class="box obj"><span class="lab">Défi</span>avant de tourner la page, répondez : combien de pompes fonctionnent en même temps ? Où se trouve la protection contre la surpression ? Quel est le diamètre de la ligne qui sort du réservoir ? Que devient le débit si l’échangeur s’encrasse ?</div>
+    <div class="box dica"><span class="lab">Méthode</span>lisez toujours dans le même ordre : <b>1)</b> cartouche et légende, <b>2)</b> équipements, <b>3)</b> ligne principale dans le sens du fluide, <b>4)</b> robinets, <b>5)</b> instruments et boucles, <b>6)</b> purges, évents et notes.</div>
+  </div>
+  <h2>Les abréviations que vous trouverez près des robinets</h2>
+  <table class="t">
+    <tr><th>Sigle</th><th>Signification</th><th>En pratique</th></tr>
+    <tr><td><b>NO / NC</b></td><td>Normalement ouvert / normalement fermé</td><td>Position du robinet en marche normale</td></tr>
+    <tr><td><b>LO / LC</b></td><td>Cadenassé ouvert / cadenassé fermé</td><td>Ne se manœuvre qu’avec autorisation</td></tr>
+    <tr><td><b>CSO / CSC</b></td><td>Plombé ouvert / plombé fermé</td><td>Typique des robinets en amont et en aval des PSV</td></tr>
+    <tr><td><b>FC / FO / FL</b></td><td>Fermeture par manque / ouverture par manque / maintien en position</td><td>Ce que fait la vanne de régulation en cas de perte d’air ou d’énergie : on choisit la position la plus sûre</td></tr>
+    <tr><td><b>TYP.</b></td><td>Typique</td><td>Le détail se répète dans tous les cas identiques</td></tr>
+    <tr><td><b>SP / HLL / LLL</b></td><td>Point spécial / niveau haut / niveau bas</td><td>Notes de projet liées aux instruments et aux alarmes</td></tr>
+  </table>
+</section>
+
+<section class="page" data-k="Partie III · Lire la carte : le P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">La lecture, pas à pas</h2>
+  <table class="t">
+    <tr><th>N°</th><th>Ce que l’on voit</th><th>Ce que cela signifie</th></tr>
+    <tr><td><b>1</b></td><td>T-101, réservoir d’eau</td><td>L’origine du circuit. Il a un niveau de liquide : la pompe aspire par le bas.</td></tr>
+    <tr><td><b>2</b></td><td>Ligne 3"-W-1001-A1</td><td>Aspiration commune en 3", eau, classe A1 (acier carbone, Class 150). Tout sur cette ligne suit la classe A1.</td></tr>
+    <tr><td><b>3</b></td><td>P-101A et P-101B, chacune avec un robinet de sectionnement à l’aspiration</td><td>Deux pompes en parallèle : l’une fonctionne, l’autre est en secours. Les sectionnements permettent de déposer une pompe pendant que l’autre est en service.</td></tr>
+    <tr><td><b>4</b></td><td>Clapet + sectionnement au refoulement de chaque pompe</td><td>La disposition classique : le clapet empêche la pompe en service de renvoyer l’eau par la pompe à l’arrêt.</td></tr>
+    <tr><td><b>5</b></td><td>PI-102 sur le collecteur de refoulement</td><td>Manomètre local : l’opérateur voit la pression de refoulement.</td></tr>
+    <tr><td><b>6</b></td><td>E-101, échangeur, ligne 2"-W-1002-A1</td><td>L’eau refroidit le procédé. Après les pompes, la ligne se réduit en 2".</td></tr>
+    <tr><td><b>7</b></td><td>PSV-105 sur l’échangeur et TI-103 à la sortie</td><td>La PSV protège l’échangeur contre la surpression (par exemple si l’eau est bloquée et chauffe). Le TI indique la température de sortie.</td></tr>
+    <tr><td><b>8</b></td><td>FT-104 → FIC-104 → FV-104 (pointillé)</td><td>Boucle de régulation de débit : elle mesure, décide en salle de contrôle (cercle avec trait) et agit sur la vanne.</td></tr>
+    <tr><td><b>9</b></td><td>Sectionnements et by-pass à soupape autour de la FV-104</td><td>Le poste de régulation : il permet de réparer la vanne de régulation en réglant à la main sur le by-pass.</td></tr>
+    <tr><td><b>10</b></td><td>Purge au point bas de l’aspiration</td><td>Pour vidanger le collecteur d’aspiration et les pompes.</td></tr>
+  </table>
+  <div class="ex"><span class="pill g">Réponses au défi</span>
+    <p><b>Une seule</b> pompe fonctionne (A ou B) ; l’autre est en secours. La protection contre la surpression est la <b>PSV-105</b>. La ligne qui sort du réservoir est en <b>3"</b>. Si l’échangeur s’encrasse, la perte de charge augmente et le débit aurait tendance à baisser, mais le <b>FIC-104 ouvre davantage la FV-104</b> pour le maintenir, jusqu’à ce que la vanne soit grande ouverte. À ce moment-là, l’opérateur voit l’alarme et appelle la maintenance.</p></div>
+  <div class="g2">
+    <div class="box mais"><span class="lab">Ce que le tuyauteur en retient</span>les numéros des lignes à monter, la classe (matériaux), l’emplacement et le sens des clapets, les piquages pour PI, TI et FT, la position des purges et les brides pour déposer la FV-104 et la PSV.</div>
+    <div class="box atencao"><span class="lab">Ce que le P&amp;ID ne dit pas</span>longueurs, cotes, coudes, orientation des piquages et position des supports. Tout cela figure sur l’<b>isométrique</b> et les plans de supports. Ne montez jamais à partir du P&amp;ID.</div>
+  </div>
+  <div class="cmp"><span class="lab">Comparaison</span>la « fermeture par manque d’air » ressemble au frein de parc d’un camion à freinage pneumatique : si l’air vient à manquer, le frein se serre tout seul, car l’arrêt est la position sûre. Sur une ligne de combustible vers un brûleur, la vanne de régulation est FC pour la même raison.</div>
+  <div class="box obj"><span class="lab">Exercice</span>le client veut pouvoir déposer l’échangeur E-101 sans arrêter les pompes. Quels robinets ajouteriez-vous sur le P&amp;ID, et où ? (Indice : pensez à des sectionnements à l’entrée et à la sortie de l’échangeur et à un by-pass.)</div>
+</section>

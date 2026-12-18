@@ -1,0 +1,182 @@
+<section class="page part" data-parte="IV|Three real lines, from start to finish">
+  <div class="bg" style="background-image:url(img/vapor-isolado.jpg)"></div>
+  <div class="in">
+    <div class="pnum">IV</div>
+    <h1>Three real lines, from start to finish</h1>
+    <p>You already know the components. Now let us see how they come together in three lines you will find in almost every plant: steam, compressed air and chemicals. Notice that the general rules are the same; what changes is what the fluid demands.</p>
+    <ul>
+      <li><b>17</b>Steam and condensate: the fluid that changes along the way</li>
+      <li><b>18</b>Compressed air: the most expensive energy in the plant</li>
+      <li><b>19</b>Chemicals: when a leak is not an option</li>
+    </ul>
+  </div>
+</section>
+
+<section class="page" data-k="Part IV · Three real lines" data-g="17" data-cap="17|Steam and condensate">
+  <div class="chap"><span class="n">17</span><h1>Steam and condensate</h1></div>
+  <div class="box obj"><span class="lab">Objective</span>understand why a steam line is different from all the others and build a network that drains well, heats up quickly and is free of water hammer.</div>
+  <p class="lead">Steam is water that has picked up energy in the boiler. Along the line it loses heat and <b>turns back into water</b>: condensate. A steam line is therefore always a <b>two-phase</b> line, and the main task of design and installation is to <b>remove the water</b> without letting the steam out.</p>
+  <figure class="dgf">{{D:vapor}}<figcaption><b>Fig. #</b> Typical steam network: sloped main, drip legs with traps, branches from the top and condensate return.</figcaption></figure>
+  <div class="g2">
+    <div>
+      <h2>The five rules of steam</h2>
+      <ol class="s">
+        <li><b>Slope</b> the main by at least 1:100 in the direction of flow, so that water runs towards the drain points.</li>
+        <li><b>Drip legs</b> every 30–50 m, before every rise, before control valves and at the end of the line. The leg has the diameter of the main up to DN100 (above that, at least DN100), so that the water falls into it rather than passing over it.</li>
+        <li><b>Branches always from the top</b> of the main: that way only dry steam leaves, and the water stays at the bottom.</li>
+        <li>A <b>steam trap</b> at every drain point, with a strainer and isolation valves so that it can be repaired.</li>
+        <li><b>Insulate</b> everything, including flanges and valves, with metal cladding on the outside.</li>
+      </ol>
+    </div>
+    <div>
+      <div class="cmp"><span class="lab">Comparison</span>think of a road in the rain. If the road has no camber and no gutters, water collects and cars aquaplane. In steam, the gutters are the drip legs and the aquaplaning is water hammer: slugs of water driven at 30 m/s against a bend.</div>
+      <div class="box atencao"><span class="lab">Danger</span>water hammer in steam breaks valves, tears out supports and has killed people. The cause is almost always water left in the line: lack of drainage, a failed trap or a cold line opened too quickly.</div>
+    </div>
+  </div>
+  <div class="box mais"><span class="lab">Dry steam, wet steam</span>steam that carries water droplets is called <b>wet</b>: it heats less well (the water does not carry the latent heat), erodes valves and causes water hammer. A good main delivers <b>dry steam</b> to the consumers; when that is not enough, a <b>moisture separator</b> is added upstream of the equipment.</div>
+</section>
+
+<section class="page" data-k="Part IV · Three real lines" data-g="17">
+  <h2 style="font-size:14pt">The steam trap: the component that separates water from steam</h2>
+  <p>A steam trap is an automatic valve: it <b>opens when condensate</b> (or air) <b>arrives</b> and <b>closes when steam arrives</b>. There are four main families, and each one “senses” the difference between water and steam in its own way:</p>
+  <table class="t">
+    <tr><th>Type</th><th>How it tells water from steam</th><th>Where it is used</th><th>Precautions</th></tr>
+    <tr><td><b>Float</b> (mechanical)</td><td>Water lifts a float that opens the orifice</td><td>Heat exchangers and equipment with high condensate loads and temperature control</td><td>Continuous discharge; dislikes water hammer and frost</td></tr>
+    <tr><td><b>Inverted bucket</b> (mechanical)</td><td>A bucket filled with steam floats and closes; filled with water it sinks and opens</td><td>Mains, equipment with dirt</td><td>Robust; must keep water inside (water seal)</td></tr>
+    <tr><td><b>Thermodynamic</b></td><td>The velocity of steam under a disc closes it</td><td>Main drip legs, tracing lines</td><td>Small, cheap and tough; “ticks” as it works</td></tr>
+    <tr><td><b>Thermostatic</b></td><td>A temperature-sensitive element: cold opens, hot closes</td><td>Tracing, low-load heating, venting air at start-up</td><td>Holds back condensate until it cools slightly</td></tr>
+  </table>
+  <div class="g12">
+    <figure class="ph"><img src="img/vapor-isolado.jpg" style="height:66mm"><figcaption><b>Fig. #</b> Steam lines insulated with metal cladding. Note that the insulation covers the whole route.</figcaption></figure>
+    <div>
+      <h2>The complete drainage set</h2>
+      <ul class="d">
+        <li>Isolation valve at the inlet.</li>
+        <li><b>Y-strainer</b>: protects the trap’s small orifice.</li>
+        <li><b>Steam trap</b>, with the arrow in the right direction.</li>
+        <li>Sight glass or test valve to see whether it works.</li>
+        <li>Check valve (if the condensate rises to the return line) and isolation valve at the outlet.</li>
+      </ul>
+      <div class="box dica"><span class="lab">Workshop tip</span>a healthy trap is hot <b>upstream</b> and cooler <b>downstream</b>. If it is hot on both sides and whistling, it is passing steam: money going up the chimney.</div>
+      <div class="cmp"><span class="lab">Comparison</span>the steam trap is a nightclub doorman: it lets out those who no longer need to be there (condensate and air) and keeps in those who still have work to do (the steam).</div>
+    </div>
+  </div>
+  <div class="g2">
+    <div class="box mais"><span class="lab">Slow warm-up</span>never open a cold steam line all at once. First open the drains, then open the steam valve <b>little by little</b> (or via the small warm-up bypass valve), let the line heat up and the water drain, and only then open fully. On large lines this takes tens of minutes.</div>
+    <div class="box atencao"><span class="lab">Common mistakes</span>branches from the bottom of the main; traps without strainers; concentric reducers that form water pockets (use <b>eccentric reducers, flat side down</b>); condensate returns rising without a pump; uninsulated flanges and valves.</div>
+  </div>
+</section>
+
+<section class="page" data-k="Part IV · Three real lines" data-g="18" data-cap="18|Compressed air">
+  <div class="chap"><span class="n">18</span><h1>Compressed air</h1></div>
+  <div class="box obj"><span class="lab">Objective</span>build an air network that reaches every point with pressure, free of water and oil, and with a minimum of leaks.</div>
+  <p class="lead">Compressed air seems “free” because air costs nothing, but it is one of the <b>most expensive</b> forms of energy in a plant: only about 10 to 15 % of the compressor’s electricity reaches the tool as useful work. The rest becomes heat. So every leak and every pressure drop shows up on the electricity bill.</p>
+  <figure class="dgf w90">{{D:ar}}<figcaption><b>Fig. #</b> Compressed air network: production, treatment, ring main and points of use with FRL.</figcaption></figure>
+  <div class="g3">
+    <div class="card t"><span class="pill">1 · Produce</span><h3>Compressor and aftercooler</h3><p>The compressor draws in ambient air, compresses it to 7–8 bar and heats it. The aftercooler lowers the temperature and condenses much of the water, which leaves through the separator.</p></div>
+    <div class="card t"><span class="pill">2 · Treat</span><h3>Receiver, dryer, filters</h3><p>The receiver stores air, smooths out pulsations and lets more water drop out. The dryer removes the remaining moisture; the filters remove oil and particles.</p></div>
+    <div class="card t"><span class="pill">3 · Distribute</span><h3>Ring main, branches, FRL</h3><p>The ring main carries air from two directions. Branches leave from the top. At each machine, an FRL filters, regulates the pressure and, if required, lubricates.</p></div>
+  </div>
+  <div class="g2">
+    <figure class="ph"><img src="img/compressor.jpg" style="height:44mm"><figcaption><b>Fig. #</b> Compressor in a plant room: the start of the entire air network.</figcaption></figure>
+    <figure class="ph"><img src="img/ar-manometro.jpg" style="height:44mm"><figcaption><b>Fig. #</b> Pressure gauge on an air line: the pressure at the point of use is what matters.</figcaption></figure>
+  </div>
+</section>
+
+<section class="page" data-k="Part IV · Three real lines" data-g="18">
+  <h2 style="font-size:14pt">The rules of the air network</h2>
+  <div class="g2">
+    <ul class="d">
+      <li><b>Ring main</b> whenever possible: pressure arrives from two directions and the drop is smaller.</li>
+      <li><b>Velocity</b> of 6 to 10 m/s in the main. Total network pressure drop, from compressor to the furthest machine: <b>less than 0.5 bar</b> (ideally 0.1–0.2 bar).</li>
+      <li><b>Slope</b> of about 1:100 towards the low points, where there are <b>automatic drains</b>.</li>
+      <li><b>Branches from the top</b>, in a “swan neck”, so that any remaining water stays in the main.</li>
+      <li><b>Isolation valve</b> on each branch and on sections of the ring, so maintenance can be done without stopping the plant.</li>
+      <li><b>Materials</b>: galvanised steel, stainless steel or aluminium with push-fit connections. Avoid PVC: it can shatter under pressure.</li>
+    </ul>
+    <div>
+      <div class="cmp"><span class="lab">Comparison</span>a compressed air leak is like a dripping tap: nobody worries because it is “only a little”. But it drips 24 hours a day, 365 days a year, and at the end of the year the bill is huge.</div>
+      <div class="kpi" style="grid-template-columns:1fr;margin-top:3mm"><div><b>≈ 3 kW</b><span>power lost through a 3 mm hole at 6–7 bar (about 10 l/s of air). Over a year: more than 20,000 kWh.</span></div></div>
+    </div>
+  </div>
+  <div class="ex"><span class="pill g">Sizing example</span>
+    <p>A compressor delivers <b>300 m³/h of free air</b> and the network operates at <b>7 bar</b>. Compressed, the air occupies about 8 times less volume (7 bar + 1 bar atmospheric): 300 ÷ 8 = <b>37.5 m³/h</b> = 0.0104 m³/s. With v = 8 m/s: A = 0.0104 ÷ 8 = 0.0013 m² → d ≈ <b>41 mm</b>. <b>DN50</b> is chosen, leaving room for the plant to grow: in compressed air, one size up costs little and saves energy for years.</p></div>
+  <h2>Quick diagnosis: symptom, cause and remedy</h2>
+  <table class="t">
+    <tr><th>Symptom</th><th>Probable cause</th><th>What to do</th></tr>
+    <tr><td>Low pressure at the furthest machines</td><td>Undersized network, branch line instead of a ring, dirty filters</td><td>Measure the drop section by section; close the ring; replace filter elements</td></tr>
+    <tr><td>Water in the tools</td><td>Branches from the bottom, failed drains, dryer switched off</td><td>Rebuild branches from the top; test drains; check the dew point</td></tr>
+    <tr><td>Compressor running constantly, even at night</td><td>Leaks</td><td>Leak survey with an ultrasonic detector or soapy water</td></tr>
+    <tr><td>Oil in products or valves</td><td>Saturated coalescing filters</td><td>Replace filters; review compressor maintenance</td></tr>
+  </table>
+  <div class="g2">
+    <div class="mentor"><div class="av">M</div><div><b class="who">Mentor’s note</b>One Saturday when the plant was shut down, I heard the compressor start every ten minutes. We walked through the plant in silence and found the leaks by their sound: quick couplings, worn hoses, a drain stuck open. In two hours we cut consumption by almost a third.</div></div>
+    <div class="box atencao"><span class="lab">Safety</span>compressed air is not a toy. Never point an air gun at a person or use it to clean clothing or skin: air can enter the body. Always depressurise before loosening a connection.</div>
+  </div>
+</section>
+
+<section class="page" data-k="Part IV · Three real lines" data-g="19" data-cap="19|Chemicals">
+  <div class="chap"><span class="n">19</span><h1>Chemicals</h1></div>
+  <div class="box obj"><span class="lab">Objective</span>understand how the fluid dictates the choice of materials and the way of installing, and know the mandatory protections on a chemical line.</div>
+  <p class="lead">On a water line, a small leak is a nuisance. On a sulphuric acid, caustic soda or solvent line, a small leak can <b>burn, poison or ignite</b>. Here the first document to read is not the drawing: it is the product’s <b>safety data sheet</b> (SDS).</p>
+  <figure class="dgf">{{D:quimico}}<figcaption><b>Fig. #</b> Acid line: containment bund, double block and bleed, flange guards, slope for draining and emergency shower.</figcaption></figure>
+  <div class="g2">
+    <div>
+      <h2>What the fluid decides</h2>
+      <ul class="d">
+        <li><b>Pipe and gasket material</b>: depends on the product, its concentration and temperature. Concentrated sulphuric acid can be handled in carbon steel, but diluted it eats it away.</li>
+        <li><b>Type of connection</b>: welded or flanged; <b>no threads</b>, which are leak paths.</li>
+        <li><b>Routing</b>: no dead legs, where the product stagnates, concentrates or crystallises.</li>
+        <li><b>Total drainage</b>: slope so that everything can be emptied before any intervention.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="cmp"><span class="lab">Comparison</span>choosing a material without checking the compatibility chart is like taking a medicine without reading the leaflet: it may be fine for a while, but one day the reaction appears, and always at the worst moment.</div>
+      <figure class="ph"><img src="img/quimicos.jpg" style="height:62mm"><figcaption><b>Fig. #</b> Chemical unit: each line has its own material, colour and label.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="page" data-k="Part IV · Three real lines" data-g="19">
+  <h2 style="font-size:14pt">The most widely used materials and what for</h2>
+  <table class="t">
+    <tr><th>Material</th><th>Good for</th><th>Avoid with</th><th>Note</th></tr>
+    <tr><td><b>Carbon steel</b></td><td>Concentrated sulphuric acid (&gt; 93 %) when cold, cold caustic soda, hydrocarbons</td><td>Diluted acids, chlorides</td><td>Cheap; low velocities with sulphuric acid (&lt; 1 m/s)</td></tr>
+    <tr><td><b>316L stainless</b></td><td>Many organic acids, nitric acid, food products</td><td>Hot chlorides, hydrochloric acid</td><td>Chlorides cause pitting and cracking</td></tr>
+    <tr><td><b>PVC-U / PVC-C</b></td><td>Diluted acids and alkalis at low temperature and pressure</td><td>Solvents, high temperature</td><td>Light and cheap; needs many supports</td></tr>
+    <tr><td><b>PP / PVDF</b></td><td>Strong acids, chlorine, demineralised water</td><td>Some solvents (PP)</td><td>PVDF withstands higher temperatures</td></tr>
+    <tr><td><b>PTFE-lined steel</b></td><td>Almost everything: strong acids, chlorine, aggressive mixtures</td><td>Strong vacuum (risk of liner collapse), unless designed for it</td><td>Expensive; not welded on site: uses flanged spools</td></tr>
+  </table>
+  <div class="g2">
+    <div>
+      <h2>The protections on a chemical line</h2>
+      <ul class="c">
+        <li><b>Flange guards</b>: covers that, if the gasket fails, deflect the jet downwards instead of spraying it into someone’s face.</li>
+        <li><b>Double block and bleed</b> (DBB): two closed valves with an open bleed between them before opening the line.</li>
+        <li><b>Containment bund</b> under tanks and pumps, sized for the largest volume.</li>
+        <li><b>Safety shower and eyewash</b> within about 10 seconds’ walk, with no obstacles.</li>
+        <li><b>Colour, label and flow arrow</b> along the whole line, and hazard signage.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Before opening a line</h2>
+      <ol class="s">
+        <li>Permit to work and isolation (lock-out and tag-out).</li>
+        <li>Isolate with DBB or a blind flange; drain to a suitable place.</li>
+        <li>Flush with water or neutralise, as per the procedure.</li>
+        <li>PPE for the product: face shield, gloves and suit as specified in the SDS.</li>
+        <li>Open the flange carefully, starting on the side away from your body.</li>
+      </ol>
+      <div class="box atencao"><span class="lab">Caution</span>“it’s empty” is never a guarantee. Product always remains in valves, at low points and in gaskets.</div>
+    </div>
+  </div>
+  <h2>Summary: what changes from line to line</h2>
+  <table class="t">
+    <tr><th></th><th>Water</th><th>Steam</th><th>Compressed air</th><th>Chemicals</th></tr>
+    <tr><td><b>Main enemy</b></td><td>Air and water hammer</td><td>Water (condensate)</td><td>Leaks and water</td><td>Corrosion and leaks</td></tr>
+    <tr><td><b>Slope</b></td><td>Towards vents and drains</td><td>≥ 1:100 with the flow</td><td>~1:100 towards drains</td><td>To drain everything</td></tr>
+    <tr><td><b>Branches</b></td><td>Either way</td><td>From the top</td><td>From the top</td><td>No dead legs</td></tr>
+    <tr><td><b>Key component</b></td><td>Pump and check valve</td><td>Steam trap</td><td>Dryer and FRL</td><td>Material and DBB</td></tr>
+  </table>
+  <div class="box dica"><span class="lab">Mentor’s tip</span>the materials table above is only a starting point. The final decision always comes from the project’s <b>piping class</b> and the manufacturer’s compatibility charts, for the actual concentration and temperature.</div>
+</section>

@@ -1,0 +1,102 @@
+<section class="page part" data-parte="III|Reading the map: the P&amp;ID">
+  <div class="bg" style="background-image:url(../img/desenhos.jpg)"></div>
+  <div class="in">
+    <div class="pnum">III</div>
+    <h1>Reading the map: the P&amp;ID</h1>
+    <p>The P&amp;ID is the map of the plant. Whoever can read it understands the line before seeing it, and can find it among a thousand pipes.</p>
+    <ul><li><b>16</b>How to read a P&amp;ID: symbols, codes and a step-by-step worked example</li></ul>
+  </div>
+</section>
+
+<section class="page" data-k="Part III · Reading the map: the P&amp;ID" data-g="16" data-cap="16|How to read a P&amp;ID">
+  <div class="chap"><span class="n">16</span><h1>How to read a P&amp;ID</h1></div>
+  <div class="box obj"><span class="lab">Objective</span>distinguish the drawings of a project, recognise the symbols and read a P&amp;ID from beginning to end.</div>
+  <p class="lead"><b>P&amp;ID</b> stands for <i>Piping and Instrumentation Diagram</i>. It shows <b>all</b> the lines, valves, instruments and equipment and how they are connected, but it does <b>not</b> show distances, elevations or actual positions in space.</p>
+  <table class="t">
+    <tr><th>Drawing</th><th>What it shows</th><th>What it does not show</th><th>Main users</th></tr>
+    <tr><td><b>PFD</b> (process flow diagram)</td><td>The major equipment and the main flows, pressures and temperatures</td><td>Small valves, drains, field instruments</td><td>Process engineers</td></tr>
+    <tr><td><b>P&amp;ID</b></td><td>All lines, valves, instruments, line numbers and classes</td><td>Distances, elevations, position in space</td><td>Everyone: design, operation, maintenance, construction</td></tr>
+    <tr><td><b>Plot plan / 3D</b></td><td>Where each piece of equipment is and where the lines run</td><td>Detail of each line</td><td>Designers, supervisors</td></tr>
+    <tr><td><b>Isometric</b></td><td>One line in 3D, with dimensions, materials and welds</td><td>The rest of the plant</td><td>Pipefitters, welders, quality control</td></tr>
+  </table>
+  <div class="g2">
+    <div class="cmp"><span class="lab">Comparison</span>the P&amp;ID is the underground map: it shows all the lines, stations and connections, but not the real distances or the bends in the tunnels. The isometric is the detailed plan of a single station.</div>
+    <div class="box dica"><span class="lab">Workshop tip</span>the isometric tells you <b>how</b> to build; the P&amp;ID tells you <b>why</b>. When the isometric has a valve that seems to make no sense, open the P&amp;ID and look at its function in the system.</div>
+  </div>
+  <h2>The basic symbols</h2>
+  <figure class="dgf w70">{{D:pid_simbolos}}<figcaption><b>Fig. #</b> Most commonly used symbols (based on ISA 5.1 / ISO 10628). Every project has a legend sheet: always consult it.</figcaption></figure>
+</section>
+
+<section class="page" data-k="Part III · Reading the map: the P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">The codes: equipment, instruments and lines</h2>
+  <div class="g3">
+    <div class="card t"><span class="pill">Equipment</span><h3>Letter + number</h3><p><b>P</b>-101 pump · <b>T</b>-101 tank · <b>E</b>-101 heat exchanger · <b>V</b>-101 vessel · <b>C</b>-101 compressor · <b>K</b> or <b>B</b> boiler (depending on the project). Pumps in parallel: <b>P-101A / P-101B</b> (one runs, the other is on standby).</p></div>
+    <div class="card t"><span class="pill">Instruments</span><h3>Letters + loop number</h3><p>The letters say what is measured and what is done (ch. 12). The number is the <b>loop</b> number: FT-104, FIC-104 and FV-104 work together. Plain circle: in the field. With a line: in the control room.</p></div>
+    <div class="card t"><span class="pill">Lines</span><h3>Size-fluid-number-class</h3><p><b>3"-W-1001-A1</b>: 3 inches, water (W), line 1001, class A1. It may add the insulation (IH, IC, IP) and the tracing.</p></div>
+  </div>
+  <h2>The details most often missed</h2>
+  <div class="g2">
+    <ul class="d">
+      <li><b>Class change</b>: a mark with both classes shown (for example, A1 | B2), usually at a valve or flange. From that point on, the materials change.</li>
+      <li><b>Size change</b>: the reducer symbol, with both sizes.</li>
+      <li><b>Battery limit</b>: where one contractor’s scope ends and another’s begins.</li>
+      <li><b>Notes</b>: “slope 1:100”, “no pockets”, “minimum 10 D straight”, “car sealed open (CSO)”. They are orders, not suggestions.</li>
+    </ul>
+    <ul class="d">
+      <li><b>Continuation arrows</b>: the line continues on another sheet; the arrow gives the drawing number.</li>
+      <li><b>Normally closed valves (NC)</b>: drawn solid or marked NC. Drains, vents and bypasses are usually NC.</li>
+      <li><b>Packages</b> (<i>skids</i>): equipment that arrives factory-assembled, inside a dashed rectangle.</li>
+      <li><b>Revisions</b>: a triangle with the revision letter marks what has changed. Always work with the current revision.</li>
+    </ul>
+  </div>
+  <div class="box atencao"><span class="lab">Caution</span>an out-of-date P&amp;ID is dangerous: maintenance isolates the wrong valve, the operator opens what should be closed. When construction requires a change, it must go back into the P&amp;ID (<b>“as-built”</b>).</div>
+  <div class="g12">
+    <figure class="ph"><img src="../img/desenhos.jpg" style="height:52mm"><figcaption><b>Fig. #</b> Project drawings on the bench: P&amp;ID, isometrics and support sheets work together.</figcaption></figure>
+    <div class="mentor"><div class="av">M</div><div><b class="who">Mentor’s note</b>When you receive a P&amp;ID for the first time, do what I used to do: print it, take a highlighter and colour the main process line from start to finish. Then, in another colour, the lines that enter and leave it. In half an hour you will know the system better than many people who have worked there for years.</div></div>
+  </div>
+</section>
+
+<section class="page" data-k="Part III · Reading the map: the P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">Worked example: the cooling water</h2>
+  <p class="lead">This is a simplified P&amp;ID of a cooling water circuit. The orange numbers indicate the order in which we will read it on the next page. Try reading it on your own first.</p>
+  <figure class="dgf">{{D:pid_exemplo}}<figcaption><b>Fig. #</b> Teaching P&amp;ID: tank, two pumps in parallel, heat exchanger with PSV and flow control.</figcaption></figure>
+  <div class="g2">
+    <div class="box obj"><span class="lab">Challenge</span>before turning the page, answer: how many pumps run at the same time? Where is the overpressure protection? What is the size of the line leaving the tank? What happens to the flow if the heat exchanger fouls?</div>
+    <div class="box dica"><span class="lab">Method</span>always read in the same order: <b>1)</b> title block and legend, <b>2)</b> equipment, <b>3)</b> main line in the direction of flow, <b>4)</b> valves, <b>5)</b> instruments and loops, <b>6)</b> drains, vents and notes.</div>
+  </div>
+  <h2>Abbreviations you will find next to valves</h2>
+  <table class="t">
+    <tr><th>Abbreviation</th><th>Meaning</th><th>In practice</th></tr>
+    <tr><td><b>NO / NC</b></td><td>Normally open / normally closed</td><td>Valve position in normal operation</td></tr>
+    <tr><td><b>LO / LC</b></td><td>Locked open / locked closed (with padlock)</td><td>Only operated with authorisation</td></tr>
+    <tr><td><b>CSO / CSC</b></td><td>Car sealed open / car sealed closed</td><td>Typical on the valves upstream and downstream of PSVs</td></tr>
+    <tr><td><b>FC / FO / FL</b></td><td>Fail closed / fail open / fail locked</td><td>What the control valve does if air or power fails: the safest position is chosen</td></tr>
+    <tr><td><b>TYP.</b></td><td>Typical</td><td>The detail is repeated in all identical cases</td></tr>
+    <tr><td><b>SP / HLL / LLL</b></td><td>Special point / high liquid level / low liquid level</td><td>Design notes linked to instruments and alarms</td></tr>
+  </table>
+</section>
+
+<section class="page" data-k="Part III · Reading the map: the P&amp;ID" data-g="16">
+  <h2 style="font-size:14pt">The reading, step by step</h2>
+  <table class="t">
+    <tr><th>No.</th><th>What you see</th><th>What it means</th></tr>
+    <tr><td><b>1</b></td><td>T-101, water tank</td><td>The origin of the circuit. It has a liquid level: the pump draws from the bottom.</td></tr>
+    <tr><td><b>2</b></td><td>Line 3"-W-1001-A1</td><td>Common 3" suction, water, class A1 (carbon steel, Class 150). Everything on this line follows class A1.</td></tr>
+    <tr><td><b>3</b></td><td>P-101A and P-101B, each with an isolation valve on the suction</td><td>Two pumps in parallel: one runs, the other is on standby. The isolation valves allow one pump to be removed with the other in service.</td></tr>
+    <tr><td><b>4</b></td><td>Check valve + isolation valve on each pump discharge</td><td>The classic arrangement: the check valve prevents the running pump from pushing water back through the stopped pump.</td></tr>
+    <tr><td><b>5</b></td><td>PI-102 on the discharge header</td><td>Local pressure gauge: the operator sees the discharge pressure.</td></tr>
+    <tr><td><b>6</b></td><td>E-101, heat exchanger, line 2"-W-1002-A1</td><td>The water cools the process. After the pumps, the line reduces to 2".</td></tr>
+    <tr><td><b>7</b></td><td>PSV-105 on the heat exchanger and TI-103 at the outlet</td><td>The PSV protects the exchanger against overpressure (for example, if the water is trapped and heats up). The TI shows the outlet temperature.</td></tr>
+    <tr><td><b>8</b></td><td>FT-104 → FIC-104 → FV-104 (dashed)</td><td>Flow control loop: measures, decides in the control room (circle with a line) and acts on the valve.</td></tr>
+    <tr><td><b>9</b></td><td>Isolation valves and globe bypass around FV-104</td><td>The control station: allows the control valve to be repaired while regulating by hand on the bypass.</td></tr>
+    <tr><td><b>10</b></td><td>Drain at the low point of the suction</td><td>To empty the suction header and the pumps.</td></tr>
+  </table>
+  <div class="ex"><span class="pill g">Answers to the challenge</span>
+    <p><b>One</b> pump runs (A or B); the other is on standby. The overpressure protection is <b>PSV-105</b>. The line leaving the tank is <b>3"</b>. If the heat exchanger fouls, the pressure drop increases and the flow would tend to fall, but <b>FIC-104 opens FV-104 further</b> to maintain it, up to the point where the valve is fully open. At that stage the operator sees the alarm and calls maintenance.</p></div>
+  <div class="g2">
+    <div class="box mais"><span class="lab">What the pipefitter takes from this</span>the numbers of the lines to install, the class (materials), the location and direction of the check valves, the connections for PI, TI and FT, the position of the drains and the flanges for removing FV-104 and the PSV.</div>
+    <div class="box atencao"><span class="lab">What the P&amp;ID does not tell you</span>lengths, elevations, bends, branch orientation and support positions. That is in the <b>isometric</b> and the support drawings. Never build from the P&amp;ID.</div>
+  </div>
+  <div class="cmp"><span class="lab">Comparison</span>“fail closed” is like the parking brake on an air-braked lorry: if the air fails, the brake applies by itself, because stopped is the safe position. On a fuel line to a burner, the control valve is FC for the same reason.</div>
+  <div class="box obj"><span class="lab">Exercise</span>the client wants to be able to remove heat exchanger E-101 without stopping the pumps. Which valves would you add to the P&amp;ID, and where? (Hint: think of isolation valves at the exchanger inlet and outlet and a bypass.)</div>
+</section>
