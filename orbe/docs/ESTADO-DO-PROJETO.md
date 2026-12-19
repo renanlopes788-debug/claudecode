@@ -67,6 +67,13 @@ Este ficheiro resume o que foi feito e as regras combinadas, para continuarmos d
     esquemas novos em `diag2.py` (reutiliza `../guia-linhas/diag.py` em inglês), `python3 build.py` e depois
     `NODE_PATH=$(npm root -g) node render.cjs manual.html <saída>.pdf`.
   - Próximos passos possíveis: guia de bolso, áudio em inglês dos diálogos, simulações de conversa (Claude como encarregado holandês).
+- **Manual «Francês de obra para tubistas: aço carbono e inox»** (67 páginas, explicações PT-PT, conteúdo em francês técnico):
+  `OrbeTech-Frances-de-Obra-Tubista.pdf`. Mesma estrutura do manual de inglês, adaptada a França, Bélgica, Suíça e Luxemburgo.
+  - Melhorias face à versão inglesa: pronúncia, números 70–99 (septante/huitante/nonante), tu/vous, falsos amigos PT–FR
+    (serrer, salir, tirer, attendre…), segurança à francesa (plan de prévention, permis de feu, consignation, droit de retrait),
+    destacamento (A1, SIPSI, Limosa, ITM), gíria de obra, variantes belgas/suíças, glossário FR–PT automático (412 termos).
+  - Fonte em `fonte/frances-obra/`: `vocab_fr.py`, esquemas em francês em `diag3.py`, CSS partilhado com `../ingles-obra/io.css`;
+    mesmo processo de build (`python3 build.py` + `render.cjs`).
 
 ## Ideias em aberto para retomar
 
